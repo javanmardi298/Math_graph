@@ -27,7 +27,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1la0",
+          "id": "Lmwzw2lqr0",
           "name": "Layer 335",
           "enabled": true,
           "type": "function",
@@ -64,6 +64,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -172,6 +173,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -252,6 +254,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -359,6 +362,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -447,7 +452,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -456,6 +465,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -544,11 +555,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Fourier animation: how circles draw any shape ❤️🐱 #shorts",
@@ -645,7 +664,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · What Is a Derivative?",
@@ -671,7 +691,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1la0",
+          "id": "Lmwzw2lqr0",
           "name": "Layer 337",
           "enabled": true,
           "type": "function",
@@ -708,6 +728,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -816,6 +837,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -896,6 +918,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -1003,6 +1026,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1090,7 +1115,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1099,6 +1128,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1186,11 +1217,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Derivative animation: what the slope really means 📈 #shorts",
@@ -1287,7 +1326,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · What Is an Integral?",
@@ -1313,7 +1353,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1la0",
+          "id": "Lmwzw2lqr0",
           "name": "Layer 339",
           "enabled": true,
           "type": "function",
@@ -1350,6 +1390,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1458,6 +1499,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -1538,6 +1580,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -1651,6 +1694,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1745,7 +1790,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1754,6 +1803,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1844,11 +1895,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Integral animation: area under a curve 📊 #shorts",
@@ -1945,7 +2004,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Taylor Series",
@@ -1971,7 +2031,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1la0",
+          "id": "Lmwzw2lqr0",
           "name": "Layer 341",
           "enabled": true,
           "type": "function",
@@ -2008,6 +2068,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2116,6 +2177,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2196,6 +2258,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -2303,6 +2366,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2391,7 +2456,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -2400,6 +2469,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2488,11 +2559,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Taylor series animation: polynomials that become curves 〰️ #shorts",
@@ -2589,7 +2668,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · The Unit Circle",
@@ -2615,7 +2695,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1lb0",
+          "id": "Lmwzw2lqs0",
           "name": "Layer 343",
           "enabled": true,
           "type": "function",
@@ -2652,6 +2732,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2760,6 +2841,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2840,6 +2922,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -2946,6 +3029,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -3033,7 +3118,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -3042,6 +3131,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -3130,11 +3221,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Unit circle animation: sin, cos and tan explained 🔄 #shorts",
@@ -3231,7 +3330,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     }
   ]
 }

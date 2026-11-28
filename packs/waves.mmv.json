@@ -27,7 +27,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l30",
+          "id": "Lmwzw2lqg0",
           "name": "Layer 239",
           "enabled": true,
           "type": "function",
@@ -64,6 +64,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -172,6 +173,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -252,6 +254,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -358,6 +361,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -445,7 +450,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -454,6 +463,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -541,11 +552,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Why a string only plays certain notes 🎸 #shorts",
@@ -642,7 +661,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Wavelength and Frequency",
@@ -668,7 +688,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l30",
+          "id": "Lmwzw2lqg0",
           "name": "Layer 241",
           "enabled": true,
           "type": "function",
@@ -705,6 +725,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -813,6 +834,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -893,6 +915,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -999,6 +1022,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1086,7 +1111,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1095,6 +1124,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1183,11 +1214,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Wavelength and frequency in 30 seconds 🌊 #shorts",
@@ -1284,7 +1323,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Fourier Series",
@@ -1310,7 +1350,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l30",
+          "id": "Lmwzw2lqg0",
           "name": "Layer 243",
           "enabled": true,
           "type": "function",
@@ -1347,6 +1387,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1455,6 +1496,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -1535,6 +1577,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -1642,6 +1685,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1730,7 +1775,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1739,6 +1788,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1827,11 +1878,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Circles that draw a square wave 🔵 #shorts",
@@ -1928,7 +1987,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Beats",
@@ -1954,7 +2014,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l30",
+          "id": "Lmwzw2lqh0",
           "name": "Layer 245",
           "enabled": true,
           "type": "function",
@@ -1991,6 +2051,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2099,6 +2160,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2179,6 +2241,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -2285,6 +2348,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2372,7 +2437,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -2381,6 +2450,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2468,11 +2539,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "How to tune by ear: listen for beats 〰️ #shorts",
@@ -2569,7 +2648,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Intervals on a Scope",
@@ -2595,7 +2675,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l30",
+          "id": "Lmwzw2lqh0",
           "name": "Layer 247",
           "enabled": true,
           "type": "function",
@@ -2632,6 +2712,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2740,6 +2821,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2820,6 +2902,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -2926,6 +3009,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -3013,7 +3098,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -3022,6 +3111,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -3109,11 +3200,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "What musical intervals look like 🎹 #shorts",
@@ -3210,7 +3309,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · The Doppler Effect",
@@ -3236,7 +3336,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l30",
+          "id": "Lmwzw2lqh0",
           "name": "Layer 249",
           "enabled": true,
           "type": "function",
@@ -3273,6 +3373,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3381,6 +3482,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -3461,6 +3563,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -3567,6 +3670,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -3654,7 +3759,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -3663,6 +3772,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -3750,11 +3861,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "The Doppler effect, then a sonic boom 🚑 #shorts",
@@ -3851,7 +3970,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     }
   ]
 }

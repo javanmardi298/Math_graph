@@ -154,6 +154,7 @@ export function sceneAnimatable(state) {
       if (kind === 'r') out.push({ ...(step >= 1 ? STEP : NUM)(path, label, a, b), group });
       else if (kind === 's') out.push({ ...CHOICE(path, label, Object.keys(a || {})), group });
       else if (kind === 't') out.push({ ...CHOICE(path, label, [false, true]), group });
+      else if (kind === 'c') out.push({ ...COL(path, label), group });
     }
   }
   return out;

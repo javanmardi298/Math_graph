@@ -27,7 +27,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1lt0",
+          "id": "Lmwzw2lrd0",
           "name": "Layer 435",
           "enabled": true,
           "type": "function",
@@ -64,6 +64,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -172,6 +173,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -252,6 +254,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -360,6 +363,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -449,7 +454,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -458,6 +467,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -545,7 +556,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -554,6 +569,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -643,7 +660,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -652,6 +673,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -739,11 +762,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "The circle of fifths, step by step 🎹 #shorts",
@@ -840,7 +871,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Roots of Unity",
@@ -866,7 +898,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1lt0",
+          "id": "Lmwzw2lrd0",
           "name": "Layer 437",
           "enabled": true,
           "type": "function",
@@ -903,6 +935,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1011,6 +1044,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -1091,6 +1125,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -1199,6 +1234,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1289,7 +1326,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1298,6 +1339,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1387,7 +1430,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1396,6 +1443,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1486,7 +1535,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1495,6 +1548,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1584,7 +1639,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1593,6 +1652,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1682,11 +1743,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Roots of unity and complex numbers, step by step 🔢 #shorts",
@@ -1783,7 +1852,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Chords on the Wheel",
@@ -1809,7 +1879,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1lt0",
+          "id": "Lmwzw2lrd0",
           "name": "Layer 439",
           "enabled": true,
           "type": "function",
@@ -1846,6 +1916,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1954,6 +2025,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2034,6 +2106,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -2143,6 +2216,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2234,7 +2309,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -2243,6 +2322,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2334,11 +2415,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Chord progressions on the circle of fifths 🎶 #shorts",
@@ -2435,7 +2524,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Complex Rotation",
@@ -2461,7 +2551,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1lt0",
+          "id": "Lmwzw2lrd0",
           "name": "Layer 441",
           "enabled": true,
           "type": "function",
@@ -2498,6 +2588,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2606,6 +2697,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2686,6 +2778,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -2795,6 +2888,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2885,7 +2980,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -2894,6 +2993,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -2984,7 +3085,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -2993,6 +3098,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -3082,11 +3189,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Multiplying complex numbers is turning ↻ #shorts",
@@ -3183,7 +3298,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     }
   ]
 }

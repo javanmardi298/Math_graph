@@ -27,7 +27,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1ll0",
+          "id": "Lmwzw2lr60",
           "name": "Layer 397",
           "enabled": true,
           "type": "function",
@@ -64,6 +64,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -172,6 +173,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -252,6 +254,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -357,6 +360,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -443,7 +448,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -452,6 +461,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -538,11 +549,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "A polygon with more sides becomes a circle 🔷 #shorts",
@@ -639,7 +658,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · The Shrinking Arena",
@@ -665,7 +685,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1ll0",
+          "id": "Lmwzw2lr60",
           "name": "Layer 399",
           "enabled": true,
           "type": "function",
@@ -702,6 +722,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -810,6 +831,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -890,6 +912,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -996,6 +1019,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1083,7 +1108,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1092,6 +1121,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1180,11 +1211,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "The arena shrinks with every bounce ⭕ #shorts",
@@ -1281,7 +1320,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Billiard Angles",
@@ -1307,7 +1347,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1ll0",
+          "id": "Lmwzw2lr60",
           "name": "Layer 401",
           "enabled": true,
           "type": "function",
@@ -1344,6 +1384,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1452,6 +1493,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -1532,6 +1574,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -1637,6 +1680,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1723,7 +1768,11 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           },
           {
@@ -1732,6 +1781,8 @@
             "withPrev": false,
             "start": 0,
             "end": 0,
+            "opacity": 1,
+            "blend": "normal",
             "cfg": {
               "start": 0,
               "end": 0,
@@ -1818,11 +1869,19 @@
                 }
               },
               "layers": [],
-              "combine": "sequence"
+              "combine": "sequence",
+              "opacity": 1,
+              "blend": "normal",
+              "transition": "fade",
+              "transitionSecs": 0.45
             }
           }
         ],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "A billiard ball draws with angles 🎱 #shorts",
@@ -1919,7 +1978,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     }
   ]
 }

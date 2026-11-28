@@ -25,6 +25,7 @@ export const PACKS = [
   { id: 'spirograph', name: 'Spirograph & guilloche', about: 'Toothed wheels, petals and turns, the pen hole, cycloids, gears in gears, engraved patterns', load: () => import('./spirograph.js').then((m) => m.SPIRO_LESSONS) },
   { id: 'motion', name: 'Motion, sync & numbers', about: 'Fireflies in step, the Shepard scale, three bodies, double pendulums, prime spirals, the fastest slide', load: () => import('./motion.js').then((m) => m.MOTION_LESSONS) },
   { id: 'fractal-lab', name: 'Fractal workshop & graph scenes', about: 'Mandelbrot, Julia, Newton, Buddhabrot, Lyapunov, the chaos game; shapes as waves, derivatives, a wall of lights', load: () => import('./fractal-lab.js').then((m) => m.FRACTAL_LAB_LESSONS) },
+  { id: 'number-music', name: 'Numbers & rhythm you can hear', about: 'Collatz, Recamán, Fibonacci mod m, digits as melodies, Euclidean rhythms, 3 against 2', load: () => import('./number-music.js').then((m) => m.NUMBER_MUSIC_LESSONS) },
   { id: 'battles', name: 'Circle: battles & formulas', about: 'Rock paper scissors, predator & prey, blades, knives, formula spike', load: () => import('./circle-patterns.js').then((m) => m.BATTLES) },
 ];
 

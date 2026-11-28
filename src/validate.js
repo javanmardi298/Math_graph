@@ -34,7 +34,7 @@ function unknownKeys(obj, shape, base, out, skip = FREE) {
   if (!isObj(obj) || !isObj(shape)) return;
   for (const k of Object.keys(obj)) {
     const path = base ? `${base}.${k}` : k;
-    if (skip.has(path) || (!base && META.has(k))) continue;
+    if (skip.has(path) || (!base && (META.has(k) || k.startsWith('$')))) continue; // $shelf, $category …: library bookkeeping
     if (!(k in shape)) { out.push(path); continue; }
     unknownKeys(obj[k], shape[k], path, out, skip);
   }
@@ -178,7 +178,7 @@ export function describeScene(rule) {
     use: `mmv.set('mode', 'circle'); mmv.set('circle.rule', '${rule}'); mmv.set('circle.lab.${rule}', { … })`,
     settings: (sc.controls || []).filter(Boolean).map(([key, label, kind, x, y, step]) => ({
       key, label, path: `circle.lab.${rule}.${key}`, default: sc.defaults?.[key],
-      ...(kind === 'r' ? { type: 'number', min: x, max: y, step } : kind === 's' ? { type: 'choice', options: Object.keys(x || {}) } : kind === 't' ? { type: 'switch' } : { type: 'text' }),
+      ...(kind === 'r' ? { type: 'number', min: x, max: y, step } : kind === 's' ? { type: 'choice', options: Object.keys(x || {}) } : kind === 't' ? { type: 'switch' } : kind === 'c' ? { type: 'color' } : { type: 'text' }),
       keyframes: kind !== 'x',
     })),
     stage: 'circle.look (palette, zoom, dx, dy, glow, counter …), circle.sound (instrument, volume, length …), circle.opacity, circle.blend',

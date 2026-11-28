@@ -27,6 +27,7 @@ import { spirograph, guilloche } from './spirograph.js';
 import { MOTION_SCENES } from './motion.js';
 import { SHAPES_LAB } from './shapes-lab.js';
 import { FRACTAL_LAB } from './fractal-lab.js';
+import { NUMBER_MUSIC } from './number-music.js';
 
 const TAU = Math.PI * 2;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -1149,6 +1150,7 @@ export const SCENES = {
   ...MOTION_SCENES,
   ...SHAPES_LAB,
   ...FRACTAL_LAB,
+  ...NUMBER_MUSIC,
 };
 
 /** Settings of a scene: its defaults, overridden by what the user / preset set. */

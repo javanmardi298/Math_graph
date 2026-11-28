@@ -17,7 +17,7 @@ Circle Lab scene with its parameter ranges) is `docs/AGENT_GUIDE.md`; the user-f
 | Published as | claude.ai Artifact **https://claude.ai/artifact/PK3ZcQ5Q2Y5d1yG9GZ25DQ** (version 59). To update it from a new conversation pass this URL as `url` after reading it once. |
 | Tech | Vanilla ES modules, **no build step**. three.js r170 (vendored) for 2D/3D, Canvas 2D for the Circle Lab, a private WebGL shader for fractals, Web Audio for sound, WebCodecs/ffmpeg for MP4. Works offline. |
 | Run | `npm start` → http://localhost:5173 · `npm test` (214 tests, `node:test`) |
-| Size | 574 built-in presets on 42 shelves, 21 lesson packs (122 lessons), 76 Circle Lab scenes, 56 instruments, 160 scales |
+| Size | 594 built-in presets on 43 shelves, 22 lesson packs (125 lessons), 78 Circle Lab scenes, 56 instruments, 160 scales |
 
 ### Owner's standing rules (do not break)
 
@@ -158,6 +158,8 @@ docs/                  HANDOFF.md (this), AGENT_GUIDE.md (full reference)
 - Never run `pkill -f` in the sandbox shell (it kills the shell).
 
 ## 6. State of the work (last session)
+
+**MathWaves series (latest)**: 20 presets for the channel brief on shelf *MathWaves series* (`presets-src/mathwaves.js`), new scenes `numseq` and `rhythmwheel` (`src/circle/number-music.js`); see `docs/AGENT_GUIDE.md` section 11. Not listened to; checked by stills through `mmv.renderStill`.
 
 **Control upgrade (latest session)**, all in `docs/AGENT_GUIDE.md` section 10:
 - Batch render: list-typed `youtube.tags / title / description` are normalized on load and accepted by the export code (the real cause of “`.trim is not a function`”); one broken preset is listed in `FAILED.txt` instead of stopping the batch; `record.batchVideosOnly` puts only the MP4s in the zip.

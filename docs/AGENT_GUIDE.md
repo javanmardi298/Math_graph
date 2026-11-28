@@ -479,6 +479,20 @@ Scenes that are a function of time (the fractals) follow keys exactly. Scenes wi
 
 ---
 
+## 11. MathWaves series (the channel brief of November 2026)
+
+- Shelf **MathWaves series** (`presets-src/mathwaves.js`): the 20 Shorts of the brief, each preset named exactly as the video title with its Part number (series A “What does ___ sound like?” 1–10, B “Guess the shape” 1–4, C “Why music works” 1–6). Each carries the hook (first-second text), the YouTube title / description in the brief’s template and tags, and an About box with what the video shows and the result line. The result line is not drawn on the video (standing rule: explanations stay in the panel).
+- Sound follows the owner’s rules: legato, ping-pong delay, chorus, octave harmony and pan on formula layers, low register (MIDI 36–60), iwato-family scales (insen, kumoi, hirajoshi, iwato) unless the scale is the subject. The four R versions (A2, A4, A9, C3) are faster (120 / 96 BPM) with a kick on every hit.
+- Length 30 s (A7 pendulum wave 60 s) pending the owner’s decision: change `transport.duration`.
+- Guess videos (B1, B3, B4): three hidden shapes stacked at 17 / 41 / 65 % of the height (above the Shorts caption area), played one after another in 7 s windows, revealed at 21 s (`visual.hideUntil`). The rows are 2.4 units apart and the note range is 50 semitones over the 10-unit view, so each row is played an octave the other way and all three sound in the same register.
+- B4 orbits are `ode` layers whose z is the eccentric anomaly (dz/ds = 1/(1 − e cos z)): the pen keeps Kepler’s timing.
+- New scenes (`src/circle/number-music.js`, lesson pack *Numbers & rhythm you can hear*):
+  - `numseq`: `mode` collatz (`start`) · recaman (`terms`) · fibmod (`mod`, `terms`; Pisano period) · digits (`consts` from pi, sqrt2, 1/7, e, phi; `per` notes each; `reveal` hides the names until all have played); `nps` notes per beat; `color`, `color2`.
+  - `rhythmwheel`: `mode` euclid (`rhythms` like `'3/8 5/8'`, `loops`, `spb` steps per beat) · clocks (`a`, `b` laps per `cycle` beats).
+- Scene controls of kind `'c'` are colour pickers (and keyframeable colours).
+
+---
+
 # Appendix A — Circle Lab scenes and their `lab` parameters (generated)
 
 Use as `circle: { rule: '<id>', lab: { '<id>': { …keys… } } }`. Ranges are the slider limits; `∈ {…}` are the allowed choices; "(formula)" fields take a math expression; unspecified keys keep their defaults (see `SCENES[id].defaults` in `src/circle/scenes.js`).

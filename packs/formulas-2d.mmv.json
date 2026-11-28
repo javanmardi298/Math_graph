@@ -27,7 +27,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -64,6 +64,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -98,7 +99,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -135,6 +136,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -169,7 +171,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -206,6 +208,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -314,6 +317,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -394,6 +398,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -489,7 +494,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Amplitude: the height of a wave 📈 #shorts",
@@ -632,7 +641,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Frequency",
@@ -658,7 +668,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -695,6 +705,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -729,7 +740,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -766,6 +777,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -800,7 +812,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -837,6 +849,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -945,6 +958,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -1025,6 +1039,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -1120,7 +1135,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Frequency: how many waves fit 〰️ #shorts",
@@ -1263,7 +1282,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Phase Shift",
@@ -1289,7 +1309,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -1326,6 +1346,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1360,7 +1381,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -1397,6 +1418,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1431,7 +1453,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -1468,6 +1490,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1576,6 +1599,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -1656,6 +1680,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -1751,7 +1776,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Phase shift: sine and cosine are the same wave 🔁 #shorts",
@@ -1894,7 +1923,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Adding Waves",
@@ -1920,7 +1950,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -1957,6 +1987,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1991,7 +2022,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -2028,6 +2059,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2062,7 +2094,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -2099,6 +2131,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2207,6 +2240,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2287,6 +2321,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -2382,7 +2417,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Add two waves, get a new one ➕ #shorts",
@@ -2525,7 +2564,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Square Wave from Sines",
@@ -2551,7 +2591,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -2588,6 +2628,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2622,7 +2663,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -2659,6 +2700,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2693,7 +2735,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -2730,6 +2772,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2838,6 +2881,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -2918,6 +2962,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -3013,7 +3058,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Smooth sines add up to a square wave ⬛ #shorts",
@@ -3156,7 +3205,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Lines and Slopes",
@@ -3182,7 +3232,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -3219,6 +3269,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3253,7 +3304,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -3290,6 +3341,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3324,7 +3376,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -3361,6 +3413,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3469,6 +3522,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -3549,6 +3603,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -3644,7 +3699,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Slope: how fast a line climbs 📐 #shorts",
@@ -3787,7 +3846,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Parabolas",
@@ -3813,7 +3873,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -3850,6 +3910,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3884,7 +3945,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -3921,6 +3982,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3955,7 +4017,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -3992,6 +4054,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -4100,6 +4163,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -4180,6 +4244,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -4275,7 +4340,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Parabolas: move and flip a U 🎢 #shorts",
@@ -4418,7 +4487,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Growth and Decay",
@@ -4444,7 +4514,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -4481,6 +4551,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -4515,7 +4586,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -4552,6 +4623,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -4586,7 +4658,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -4623,6 +4695,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -4731,6 +4804,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -4811,6 +4885,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -4906,7 +4981,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Exponential growth and decay 📉 #shorts",
@@ -5049,7 +5128,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Absolute Value",
@@ -5075,7 +5155,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -5112,6 +5192,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5146,7 +5227,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -5183,6 +5264,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5217,7 +5299,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -5254,6 +5336,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5362,6 +5445,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -5442,6 +5526,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -5537,7 +5622,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Absolute value: flip the negatives ⤴️ #shorts",
@@ -5680,7 +5769,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · The Sound of a Formula",
@@ -5706,7 +5796,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -5743,6 +5833,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5777,7 +5868,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -5814,6 +5905,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5848,7 +5940,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -5885,6 +5977,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5993,6 +6086,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -6073,6 +6167,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -6168,7 +6263,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Listen to a graph: height = pitch 🎵 #shorts",
@@ -6311,7 +6410,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Saw, Square, Triangle",
@@ -6337,7 +6437,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "function",
@@ -6374,6 +6474,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -6408,7 +6509,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "function",
@@ -6445,6 +6546,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -6479,7 +6581,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "function",
@@ -6516,6 +6618,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -6624,6 +6727,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -6704,6 +6808,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -6799,7 +6904,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Sawtooth, square, triangle: the synth waves 🎛️ #shorts",
@@ -6942,7 +7051,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Polar Curves",
@@ -6968,7 +7078,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lqk0",
           "name": "Step 1",
           "enabled": true,
           "type": "polar",
@@ -7005,6 +7115,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7039,7 +7150,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lqk1",
           "name": "Step 2",
           "enabled": true,
           "type": "polar",
@@ -7076,6 +7187,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7110,7 +7222,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lqk2",
           "name": "Step 3",
           "enabled": true,
           "type": "polar",
@@ -7147,6 +7259,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7255,6 +7368,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -7335,6 +7449,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -7430,7 +7545,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Polar curves: circles, hearts and spirals 🌀 #shorts",
@@ -7573,7 +7692,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Rose Curves",
@@ -7599,7 +7719,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lql0",
           "name": "Step 1",
           "enabled": true,
           "type": "polar",
@@ -7636,6 +7756,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7670,7 +7791,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lql1",
           "name": "Step 2",
           "enabled": true,
           "type": "polar",
@@ -7707,6 +7828,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7741,7 +7863,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lql2",
           "name": "Step 3",
           "enabled": true,
           "type": "polar",
@@ -7778,6 +7900,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7886,6 +8009,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -7966,6 +8090,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -8061,7 +8186,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Rose curves: count the petals 🌹 #shorts",
@@ -8204,7 +8333,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     },
     {
       "name": "Lesson · Parametric Curves",
@@ -8230,7 +8360,7 @@
       },
       "layers": [
         {
-          "id": "Lmwb5o1l70",
+          "id": "Lmwzw2lql0",
           "name": "Step 1",
           "enabled": true,
           "type": "parametric",
@@ -8267,6 +8397,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -8301,7 +8432,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l71",
+          "id": "Lmwzw2lql1",
           "name": "Step 2",
           "enabled": true,
           "type": "parametric",
@@ -8338,6 +8469,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -8372,7 +8504,7 @@
           "hidden": false
         },
         {
-          "id": "Lmwb5o1l72",
+          "id": "Lmwzw2lql2",
           "name": "Step 3",
           "enabled": true,
           "type": "parametric",
@@ -8409,6 +8541,7 @@
           "harmony": "off",
           "detune": 0,
           "zMap": "volume",
+          "volExpr": "",
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -8517,6 +8650,7 @@
         "follow": false,
         "punch": 0,
         "track": 0,
+        "trackLayer": 0,
         "trackSpeed": 0.06,
         "roll": 0,
         "zoom": 1,
@@ -8597,6 +8731,7 @@
         "subframes": 1,
         "gpuEncoder": false,
         "engine": "auto",
+        "batchVideosOnly": false,
         "hook": {
           "enabled": true,
           "teaser": 0.8,
@@ -8692,7 +8827,11 @@
         },
         "lab": {},
         "layers": [],
-        "combine": "sequence"
+        "combine": "sequence",
+        "opacity": 1,
+        "blend": "normal",
+        "transition": "fade",
+        "transitionSecs": 0.45
       },
       "youtube": {
         "title": "Parametric curves: circle, ellipse, Lissajous ➰ #shorts",
@@ -8835,7 +8974,8 @@
       "keyframes": {
         "tracks": {},
         "autoKey": false
-      }
+      },
+      "markers": []
     }
   ]
 }
