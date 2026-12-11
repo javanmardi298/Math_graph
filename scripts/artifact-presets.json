@@ -25,6 +25,7 @@
  "presets/shelves/bounce.json",
  "presets/shelves/classic.json",
  "presets/shelves/classroom.json",
+ "presets/shelves/daily.json",
  "presets/shelves/fill.json",
  "presets/shelves/formulas-2d.json",
  "presets/shelves/formulas-3d.json",
