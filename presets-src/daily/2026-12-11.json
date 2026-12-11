@@ -1,0 +1,455 @@
+[
+ {
+  "name": "The Maurer Rose · 2026-12-11",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 96
+  },
+  "view": {
+   "xMin": -1.15,
+   "xMax": 1.15,
+   "yMin": -2.04,
+   "yMax": 2.04
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/16",
+   "gate": 0.85,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Maurer rose",
+    "type": "parametric",
+    "exprs": {
+     "x": "sin(6*71*pi/180*floor(s))*cos(71*pi/180*floor(s))",
+     "y": "sin(6*71*pi/180*floor(s))*sin(71*pi/180*floor(s))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 361
+    },
+    "samples": 7220,
+    "width": 1.1,
+    "colorMode": "gradient",
+    "color": "#ffd166",
+    "color2": "#ff5c8a",
+    "wave": "strings-bowed",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": -0.3,
+    "zMap": "none",
+    "caption": "r = sin 6θ,  θ = 71° · k"
+   },
+   {
+    "name": "The rose underneath",
+    "type": "polar",
+    "exprs": {
+     "r": "sin(6*theta)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2832
+    },
+    "samples": 2000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#2a6f9a",
+    "color2": "#2a6f9a",
+    "wave": "glass-pad",
+    "volume": 0.45,
+    "octave": -1,
+    "pan": 0.35,
+    "zMap": "none",
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.22,
+    "radius": 0.3,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Jump 71° each time. Watch."
+  },
+  "youtube": {
+   "title": "What does a Maurer rose sound like?",
+   "description": "What does a Maurer rose sound like?\n\nWalk round the rose r = sin 6θ in jumps of 71° and join the dots: 360 jumps later a star made of straight lines appears.\n\nFormula: r = sin(6θ), θ = 71° × k, k = 0 … 360\nSeries: Daily new formulas\n\n#math #mathsounds #maurerrose",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, maurer rose, rose curve, polar curves, geometry"
+  },
+  "about": {
+   "title": "The Maurer Rose",
+   "math": "Points of the rose r = sin(6θ) at θ = 71°·k for k = 0 … 360, joined by straight lines; the rose itself underneath. Each jump is one sixteenth note.",
+   "aha": "71 and 360 share no factor, so the jumps visit 360 different points before they come back: the straight lines weave a star.",
+   "sources": [
+    {
+     "label": "Peter M. Maurer, A Rose is a Rose…, American Mathematical Monthly, 1987",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Snail-Shell Curve · 2026-12-11",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -0.6,
+   "xMax": 1.1,
+   "yMin": -1.26,
+   "yMax": 1.26
+  },
+  "layers": [
+   {
+    "name": "Cochleoid",
+    "type": "polar",
+    "exprs": {
+     "r": "sin(theta)/(theta + 0.000001)",
+     "z": "0"
+    },
+    "range": {
+     "min": 1e-06,
+     "max": 37.6991
+    },
+    "samples": 9000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#ffb347",
+    "color2": "#c58cff",
+    "wave": "ney-breath",
+    "volume": 0.8,
+    "harmony": "fifth",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "r = sin θ / θ"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.65,
+    "radius": 0.4,
+    "threshold": 0.12
+   },
+   "trail": {
+    "enabled": true,
+    "count": 160,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "zoom": 1.05
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "One fraction draws a snail shell"
+  },
+  "youtube": {
+   "title": "What does a snail-shell curve sound like?",
+   "description": "What does a snail-shell curve sound like?\n\nr = sin θ / θ: the further it turns, the smaller it gets, so the loops spiral into the centre and the melody sinks with them.\n\nFormula: r = sin(θ)/θ\nSeries: Daily new formulas\n\n#math #mathsounds #cochleoid",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, cochleoid, snail curve, polar curves, spiral"
+  },
+  "about": {
+   "title": "The Snail-Shell Curve (cochleoid)",
+   "math": "Polar curve r = sin(θ)/θ for θ from 0 to 12π. It starts at r = 1; every turn the loops shrink like 1/θ.",
+   "aha": "The same function, sin x / x, is the shape of light through a slit and of a plucked sound's spectrum: here it is wound round a circle.",
+   "sources": []
+  }
+ },
+ {
+  "name": "A Curve Wrapped Round a Sphere · 2026-12-11",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.4,
+   "xMax": 2.4,
+   "yMin": -2.4,
+   "yMax": 2.4
+  },
+  "layers": [
+   {
+    "name": "Clelia curve",
+    "type": "parametric",
+    "exprs": {
+     "x": "sin(s)*cos(5*s/3)",
+     "y": "sin(s)*sin(5*s/3)",
+     "z": "cos(s)"
+    },
+    "range": {
+     "min": 0,
+     "max": 18.8496
+    },
+    "samples": 6000,
+    "width": 3.4,
+    "colorMode": "gradient",
+    "color": "#5ee0ff",
+    "color2": "#ff7ad9",
+    "wave": "glass-pad",
+    "volume": 0.8,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "θ = t,  φ = 5t/3  on a sphere"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.5,
+    "radius": 0.4,
+    "threshold": 0.15
+   },
+   "trail": {
+    "enabled": true,
+    "count": 160,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Wind a thread round a ball, 5 : 3"
+  },
+  "youtube": {
+   "title": "What does a curve wrapped round a sphere sound like?",
+   "description": "What does a curve wrapped round a sphere sound like?\n\nGo down the sphere at speed 1 and round it at speed 5/3: after three trips the thread closes into a knot-like flower. Its depth moves the sound left and right.\n\nFormula: x = sin t cos(5t/3), y = sin t sin(5t/3), z = cos t\nSeries: Daily new formulas\n\n#math #mathsounds #sphere",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, clelia curve, sphere, 3d curve, spherical curves"
+  },
+  "about": {
+   "title": "A Curve Wrapped Round a Sphere (Clelia curve)",
+   "math": "Clelia curve with ratio 5/3: polar angle θ = t, azimuth φ = 5t/3, t from 0 to 6π. The height y is the pitch; the depth z pans the sound.",
+   "aha": "Because 5/3 is a fraction, the curve closes after 3 turns down and 5 turns round. An irrational ratio would cover the whole sphere and never close.",
+   "sources": [
+    {
+     "label": "Guido Grandi, 1728 (named after Clelia Borromeo)",
+     "url": ""
+    }
+   ]
+  }
+ }
+]

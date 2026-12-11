@@ -6,6 +6,10 @@
  *   node scripts/daily-render.mjs                 today (UTC date), 3 videos
  *   node scripts/daily-render.mjs 2026-12-12      that date
  *   node scripts/daily-render.mjs --dry           only print the picks
+ *   --shelves                                      ignore the day's new presets, pick from the shelves
+ *
+ * When presets-src/daily/<date>.json exists (the day's brand-new presets, see presets-src/daily.js),
+ * those are rendered. Otherwise:
  *   --count 3  --fps 30  --size 1080x1920
  *
  * The three slots of a day lean on formulas that look good and sound good:
@@ -86,7 +90,11 @@ async function waitForServer(url, tries = 60) {
 
 async function main() {
   const history = existsSync(HISTORY) ? JSON.parse(await readFile(HISTORY, 'utf8')) : [];
-  const picks = await plan(DATE, history.filter((h) => h.date !== DATE));
+  // the day's own new presets (presets-src/daily/<date>.json) when there are any, else picks from the shelves
+  const dayFile = join(ROOT, 'presets-src', 'daily', `${DATE}.json`);
+  const picks = existsSync(dayFile) && !args.includes('--shelves')
+    ? JSON.parse(await readFile(dayFile, 'utf8')).map((preset) => ({ slot: 'New today', source: preset.name, shelf: 'daily', preset, remixed: false }))
+    : await plan(DATE, history.filter((h) => h.date !== DATE));
   console.log(`Daily videos for ${DATE}:`);
   picks.forEach((p, i) => console.log(`  ${i + 1}. [${p.slot}] ${p.preset.name}${p.remixed ? ` (remix of ${p.source})` : ''} · ${p.preset.transport?.duration}s`));
   if (DRY) return;

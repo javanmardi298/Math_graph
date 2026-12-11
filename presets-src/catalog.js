@@ -30,6 +30,7 @@ import { SCIENCE2_PRESETS } from './science2.js';
 import { CLASSROOM_PRESETS } from './classroom.js';
 import { FRACTAL_PRESETS, TEXTBOOK_PRESETS } from './fractals.js';
 import { MATHWAVES_PRESETS } from './mathwaves.js';
+import { DAILY_PRESETS } from './daily.js';
 
 /** Shelves in library order: [id, name, section]. */
 export const SHELVES = [
@@ -64,6 +65,7 @@ export const SHELVES = [
   ['formulas-cinematic', 'Formulas · Cinematic (glitch, string art, laser web)', 'Formulas'],
   ['showcase-films', '★ Showcase films (everything the app can do)', 'Picks'],
   ['classroom', 'Classroom · 5-minute lessons (16:9)', 'Picks'],
+  ['daily', '★ Daily · New formulas (a new set every day)', 'Picks'],
   ['mathwaves', 'MathWaves series · What does ___ sound like?, Guess the shape, Why music works', 'Picks'],
   ['textbook', 'Textbook · Paper graphs, fills, live numbers, waves, lights', 'Picks'],
   ['fractals', 'Fractals · Explorer, Buddhabrot, Lyapunov, chaos game', 'Fractals'],
@@ -86,7 +88,7 @@ const GROUP_SHELF = {
   Pi: 'math-pi', Fractals: 'math-fractals', 'Music theory': 'music-theory', 'Complex numbers': 'math-complex', Harmonograph: 'math-harmonograph', Spirograph: 'math-spirograph', 'Motion & sync': 'science-motion', Numbers: 'science-numbers',
 };
 /** Older explicit categories → shelf. */
-const CATEGORY_SHELF = { 'Formulas · Sound of a graph': 'sound-graph', 'Formulas · Guess & compare': 'sound-quiz', 'Sound · Showcase': 'sound-showcase', 'Sound · Shapes in moods': 'sound-shapes', 'Sound · Melodic shapes': 'sound-curves', 'Sound · Layered shows': 'sound-layers', 'Music · Circle of fifths': 'music-theory', 'Math · Complex numbers': 'math-complex', 'Math · Harmonograph': 'math-harmonograph', 'Math · Spirograph': 'math-spirograph', 'Formulas · Cinematic': 'formulas-cinematic', 'Science · Chaos & attractors': 'science-chaos', 'Science · Shapes in 3D': 'science-shapes', 'Science · Numbers': 'science-numbers', 'Science · Motion & sync': 'science-motion', 'Science · Nature & life': 'science-life', 'Mood · Psychedelic': 'mood-psychedelic', 'Mood · Satisfying': 'mood-satisfying', 'Mood · ASMR': 'mood-asmr', 'Mood · Minimal': 'mood-minimal', 'Showcase · Films': 'showcase-films', 'Classroom · Lessons (16:9, 5 min)': 'classroom', Textbook: 'textbook', Fractals: 'fractals', 'MathWaves series': 'mathwaves' };
+const CATEGORY_SHELF = { 'Formulas · Sound of a graph': 'sound-graph', 'Formulas · Guess & compare': 'sound-quiz', 'Sound · Showcase': 'sound-showcase', 'Sound · Shapes in moods': 'sound-shapes', 'Sound · Melodic shapes': 'sound-curves', 'Sound · Layered shows': 'sound-layers', 'Music · Circle of fifths': 'music-theory', 'Math · Complex numbers': 'math-complex', 'Math · Harmonograph': 'math-harmonograph', 'Math · Spirograph': 'math-spirograph', 'Formulas · Cinematic': 'formulas-cinematic', 'Science · Chaos & attractors': 'science-chaos', 'Science · Shapes in 3D': 'science-shapes', 'Science · Numbers': 'science-numbers', 'Science · Motion & sync': 'science-motion', 'Science · Nature & life': 'science-life', 'Mood · Psychedelic': 'mood-psychedelic', 'Mood · Satisfying': 'mood-satisfying', 'Mood · ASMR': 'mood-asmr', 'Mood · Minimal': 'mood-minimal', 'Showcase · Films': 'showcase-films', 'Classroom · Lessons (16:9, 5 min)': 'classroom', Textbook: 'textbook', Fractals: 'fractals', 'MathWaves series': 'mathwaves', 'Daily · New formulas': 'daily' };
 
 /** The shelf of a preset. */
 export function shelfOf(p) {
@@ -106,7 +108,7 @@ export const START_HERE = [
 ];
 
 /** Every built-in preset, in source order. */
-const SOURCES = [...FORMULA_PRESETS, ...CIRCLE_PRESETS, ...LAB_PRESETS, ...TOPIC_PRESETS, ...SOUND_PRESETS, ...STACK_PRESETS, ...SOUND_SHAPE_PRESETS, ...SHOWCASE_PRESETS, ...CURVE_PRESETS, ...LAYER_PRESETS, ...THEORY_PRESETS, ...HARMONOGRAPH_PRESETS, ...SPIRO_PRESETS, ...CINEMATIC_PRESETS, ...CINEMATIC2_PRESETS, ...SCIENCE_PRESETS, ...MOOD_PRESETS, ...SCIENCE2_PRESETS, ...CLASSROOM_PRESETS, ...FRACTAL_PRESETS, ...TEXTBOOK_PRESETS, ...MATHWAVES_PRESETS];
+const SOURCES = [...FORMULA_PRESETS, ...CIRCLE_PRESETS, ...LAB_PRESETS, ...TOPIC_PRESETS, ...SOUND_PRESETS, ...STACK_PRESETS, ...SOUND_SHAPE_PRESETS, ...SHOWCASE_PRESETS, ...CURVE_PRESETS, ...LAYER_PRESETS, ...THEORY_PRESETS, ...HARMONOGRAPH_PRESETS, ...SPIRO_PRESETS, ...CINEMATIC_PRESETS, ...CINEMATIC2_PRESETS, ...SCIENCE_PRESETS, ...MOOD_PRESETS, ...SCIENCE2_PRESETS, ...CLASSROOM_PRESETS, ...FRACTAL_PRESETS, ...TEXTBOOK_PRESETS, ...MATHWAVES_PRESETS, ...DAILY_PRESETS];
 // a typo in lengths.js must not pass silently
 for (const n of Object.keys(LENGTHS)) if (!SOURCES.some((p) => p.name === n)) throw new Error(`lengths.js: no preset called "${n}"`);
 export const ALL_PRESETS = SOURCES.map(withLength);

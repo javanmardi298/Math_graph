@@ -493,6 +493,15 @@ Scenes that are a function of time (the fractals) follow keys exactly. Scenes wi
 
 ---
 
+## 12. Daily new presets (scheduled every day)
+
+- Each day the scheduled task writes **three brand-new presets** to `presets-src/daily/<YYYY-MM-DD>.json` (an array of presets; partial states are fine). They appear on the shelf **★ Daily · New formulas**, newest day first, each named `<Title> · <date>`.
+- Rules for a daily preset: a formula (or scene setting) that no other preset in the library uses; 9:16; English text only; `hook.text`; `youtube` title / description (question, the fact the video shows, `Formula:`, `Series: Daily new formulas`, hashtags) / tags; an `about` box; the owner's sound (legato, delay, chorus, low register MIDI 36–60, iwato-family scales) with a different instrument and colours from day to day.
+- `node scripts/daily-check.mjs <date> --stills` must say "all good" (validate.js, formulas compile, name and date, 9:16, no Persian, formulas not already used) and its stills (daily-renders/<date>/stills/) are looked at before rendering. `--used` lists every formula the library has.
+- `node scripts/daily-render.mjs <date>` renders the day's file (or, with `--shelves` / no file, three picks from the shelves) to `daily-renders/<date>/*.mp4` with a .txt each, and records `daily-renders/history.json`.
+
+---
+
 # Appendix A — Circle Lab scenes and their `lab` parameters (generated)
 
 Use as `circle: { rule: '<id>', lab: { '<id>': { …keys… } } }`. Ranges are the slider limits; `∈ {…}` are the allowed choices; "(formula)" fields take a math expression; unspecified keys keep their defaults (see `SCENES[id].defaults` in `src/circle/scenes.js`).
