@@ -4,3 +4,4 @@ node_modules/
 renders/
 exports/
 out/
+daily-renders/*/
