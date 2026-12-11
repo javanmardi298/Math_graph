@@ -130,6 +130,17 @@ async function main() {
       await rm(dir, { recursive: true, force: true });
       await rm(`${dir}.zip`, { force: true });
     }
+    // detailed scenes (fractals) can come out at 150 MB+: bring anything over 45 MB down to a Shorts-friendly bitrate
+    for (const f of made) {
+      if ((await stat(f)).size <= 45 * 1024 ** 2) continue;
+      const tmp = f.replace(/\.mp4$/, '.small.mp4');
+      await new Promise((ok, fail) => {
+        const p = spawn('ffmpeg', ['-v', 'error', '-y', '-i', f, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '12M', '-bufsize', '24M', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', tmp], { stdio: 'inherit' });
+        p.on('close', (code) => (code === 0 ? ok() : fail(new Error(`ffmpeg re-encode exited with ${code}`))));
+      });
+      await rename(tmp, f);
+      console.log(`re-encoded ${f}: ${Math.round((await stat(f)).size / 1024 ** 2)} MB`);
+    }
     const failed = picks.filter((p) => !names.includes(p.preset.name));
     if (failed.length) console.log(`FAILED: ${failed.map((p) => p.preset.name).join(', ')}`);
     const rendered = picks.filter((p) => names.includes(p.preset.name));
