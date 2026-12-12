@@ -43,7 +43,7 @@ async function library() {
 /** The formulas of a preset: layer expressions and formula-type scene settings. */
 function formulas(p) {
   const out = [];
-  for (const l of p.layers || []) for (const [k, v] of Object.entries(l.exprs || {})) if (v && !['0', '1'].includes(norm(v))) out.push(`${k}=${norm(v)}`);
+  for (const l of p.layers || []) for (const [k, v] of Object.entries(l.exprs || {})) if (v && !/^(-?[\d.]+|[a-z])$/.test(norm(v))) out.push(`${k}=${norm(v)}`);
   for (const cfg of [p.circle, ...(p.circle?.layers || []).map((x) => x.cfg)].filter(Boolean)) {
     for (const [rule, lab] of Object.entries(cfg.lab || {})) for (const [k, v] of Object.entries(lab || {})) if (typeof v === 'string' && /[a-z]\(|\^|\*/.test(v)) out.push(`${rule}.${k}=${norm(v)}`);
   }
