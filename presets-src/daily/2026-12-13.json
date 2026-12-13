@@ -1,0 +1,426 @@
+[
+ {
+  "name": "The Seashell Equation · 2026-12-13",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -21,
+   "xMax": 21,
+   "yMin": -21,
+   "yMax": 21
+  },
+  "layers": [
+   {
+    "name": "Seashell",
+    "type": "psurface",
+    "exprs": {
+     "x": "exp(0.1*u)*(1 + 0.6*cos(v))*cos(u)",
+     "y": "exp(0.1*u)*(1.4 + 0.6*sin(v)) - 6",
+     "z": "exp(0.1*u)*(1 + 0.6*cos(v))*sin(u)",
+     "pv": "2.5*u + 1.2"
+    },
+    "range": {
+     "min": 0,
+     "max": 18.85
+    },
+    "surf": {
+     "vMin": 0,
+     "vMax": 6.2832,
+     "nu": 160,
+     "nv": 36,
+     "solid": 0.1,
+     "wire": 0.35
+    },
+    "samples": 4000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#ffd9b3",
+    "color2": "#e86a92",
+    "wave": "ney",
+    "volume": 0.8,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "r = e^(0.1u) · (1 + 0.6 cos v)"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.3,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.012
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 42
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 5,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "One equation grows a seashell"
+  },
+  "youtube": {
+   "title": "What does a seashell sound like as an equation?",
+   "description": "What does a seashell sound like as an equation?\n\nA tube that turns around an axis while growing by the same factor every turn: e^(0.1u). That constant growth is why real shells (nautilus, snails) keep the same shape as they get bigger.\n\nFormula: x = e^(0.1u)(1 + 0.6 cos v) cos u, y = e^(0.1u)(1.4 + 0.6 sin v), z = e^(0.1u)(1 + 0.6 cos v) sin u\nSeries: Daily new formulas\n\n#math #mathsounds #seashell",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, seashell, logarithmic spiral, parametric surface, 3d math"
+  },
+  "about": {
+   "title": "The Seashell Equation",
+   "math": "A circle of radius 0.6 (angle v) swept round an axis (angle u, three turns) while everything grows by e^(0.1u). The pen spirals round the tube (v = 2.5u + 1.2); its height is the pitch and its depth pans the sound.",
+   "aha": "Growing by a constant factor per turn is self-similar: the shell looks the same at every size, the logarithmic spiral of shells and of the nautilus.",
+   "sources": [
+    {
+     "label": "D'Arcy Thompson, On Growth and Form (1917)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Hanging Chain · 2026-12-13",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.1,
+   "xMax": 2.1,
+   "yMin": -1.95,
+   "yMax": 5.52
+  },
+  "layers": [
+   {
+    "name": "Hanging chain",
+    "type": "function",
+    "exprs": {
+     "y": "cosh(x)",
+     "z": "0"
+    },
+    "range": {
+     "min": -2,
+     "max": 2
+    },
+    "samples": 1600,
+    "width": 4,
+    "colorMode": "gradient",
+    "color": "#9ad0ff",
+    "color2": "#e9f2ff",
+    "wave": "flute-synth",
+    "volume": 0.8,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": -0.45,
+    "zMap": "none",
+    "caption": "chain:  y = cosh x"
+   },
+   {
+    "name": "Galileo's guess",
+    "type": "function",
+    "exprs": {
+     "y": "1 + x^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": -2,
+     "max": 2
+    },
+    "samples": 1600,
+    "width": 3,
+    "style": "dashed",
+    "colorMode": "solid",
+    "color": "#ffb86b",
+    "color2": "#ffb86b",
+    "wave": "strings",
+    "volume": 0.6,
+    "octave": 0,
+    "pan": 0.45,
+    "zMap": "none",
+    "caption": "guess:  y = 1 + x²/2"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.5,
+    "radius": 0.4,
+    "threshold": 0.15
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 0,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A chain or a parabola? Listen."
+  },
+  "youtube": {
+   "title": "Is a hanging chain a parabola? Listen.",
+   "description": "Is a hanging chain a parabola? Listen.\n\nGalileo guessed a parabola. In the middle the two curves almost agree and the two voices sound together; towards the ends the chain rises faster and the voices split. Leibniz, Huygens and Johann Bernoulli found the true curve, y = cosh x, in 1691.\n\nFormula: y = cosh x (chain) vs y = 1 + x²/2 (parabola)\nSeries: Daily new formulas\n\n#math #mathsounds #catenary",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, catenary, hanging chain, parabola, cosh, history of math"
+  },
+  "about": {
+   "title": "The Hanging Chain (catenary)",
+   "math": "A chain hanging under its own weight takes the shape y = cosh x = (eˣ + e⁻ˣ)/2. The dashed curve is the parabola 1 + x²/2, which has the same bottom and the same curvature there.",
+   "aha": "cosh x = 1 + x²/2 + x⁴/24 + …: the parabola is only its first two terms, so the two agree near the bottom and part ways towards the ends.",
+   "sources": [
+    {
+     "label": "Leibniz, Huygens, Joh. Bernoulli, Acta Eruditorum, June 1691",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "A Heart Made of Lights · 2026-12-13",
+  "mode": "circle",
+  "transport": {
+   "duration": 30,
+   "bpm": 72
+  },
+  "visual": {
+   "aspect": "9:16"
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   }
+  },
+  "circle": {
+   "rule": "dotmatrix",
+   "lab": {
+    "dotmatrix": {
+     "mode": "region",
+     "region": "((x/(1 - 0.08*abs(sin(3.77*t))))^2 + (1.25*y/(1 - 0.08*abs(sin(3.77*t))) - 0.2)^2 - 0.5)^3 - (x/(1 - 0.08*abs(sin(3.77*t))))^2*(1.25*y/(1 - 0.08*abs(sin(3.77*t))) - 0.2)^3",
+     "cols": 34,
+     "style": "led",
+     "color": "magenta",
+     "scan": true,
+     "scanSpeed": 3
+    }
+   },
+   "look": {
+    "palette": "candy",
+    "background": "#05060c",
+    "ambience": false,
+    "counter": false,
+    "sparks": false,
+    "trail": "lines",
+    "ringPulse": false,
+    "comet": false
+   },
+   "sound": {
+    "instrument": "church-organ",
+    "pitch": "angle",
+    "volume": 0.6,
+    "length": 0.8,
+    "drum": "off",
+    "maxRate": 12
+   },
+   "text": {
+    "formula": "(x² + y² − 1)³ − x²y³ < 0",
+    "counter": "",
+    "show": "formula"
+   }
+  },
+  "hook": {
+   "text": "Light every point where this is negative"
+  },
+  "youtube": {
+   "title": "What does a heart made of lights sound like?",
+   "description": "What does a heart made of lights sound like?\n\nLight up every point (x, y) where (x² + y² − 1)³ − x²y³ is below zero and a heart appears. Shrinking and growing x and y 72 times a minute makes it beat; a scan line plays every lit light like a music box.\n\nFormula: (x² + y² − 1)³ − x²y³ < 0\nSeries: Daily new formulas\n\n#math #mathsounds #heartcurve",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, heart curve, implicit curve, math art, valentine math"
+  },
+  "about": {
+   "title": "A Heart Made of Lights",
+   "math": "A wall of 34 lights across; each is lit where (x² + y² − 1)³ − x²y³ < 0 (stretched and moved a little to sit in the frame). x and y are scaled by 1 − 0.08·|sin(3.77t)|, a beat of 72 per minute; a scan line plays the lit lights.",
+   "aha": "An inequality is a shape: the sign of one expression decides, for every point, light or dark.",
+   "sources": []
+  }
+ }
+]
