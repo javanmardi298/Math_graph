@@ -1,0 +1,472 @@
+[
+ {
+  "name": "The Chaotic Circuit · 2026-12-14",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "layers": [
+   {
+    "name": "Chua's circuit",
+    "type": "ode",
+    "exprs": {
+     "x": "15.6*(y - x - (-0.714*x + 0.5*(-1.143 + 0.714)*(abs(x + 1) - abs(x - 1))))",
+     "y": "x - y + z",
+     "z": "-28*y"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0.7,
+     "y0": 0,
+     "z0": 0,
+     "dt": 0.008,
+     "skip": 300,
+     "scale": 0.4,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "z",
+     "alpha": 0.35
+    },
+    "samples": 9000,
+    "width": 2,
+    "colorMode": "gradient",
+    "color": "#5cf2c8",
+    "color2": "#ffd23d",
+    "wave": "vibrato-lead",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "x′ = α(y − x − f(x)),  y′ = x − y + z,  z′ = −βy"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fx": {
+    "style": "comet",
+    "tail": 0.5,
+    "intensity": 1.1
+   }
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 7,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A real electric circuit. Listen to it."
+  },
+  "youtube": {
+   "title": "What does a chaotic electric circuit sound like?",
+   "description": "What does a chaotic electric circuit sound like?\n\nChua's circuit is three parts and one diode-like element with a kinked response f(x). Its voltages never repeat and jump between two spirals at random-looking moments: the double scroll. It was the first circuit proven to be chaotic.\n\nFormula: x′ = 15.6(y − x − f(x)), y′ = x − y + z, z′ = −28y, f(x) = −0.714x + 0.5(−1.143 + 0.714)(|x+1| − |x−1|)\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, chua circuit, double scroll, chaos theory, electronics"
+  },
+  "about": {
+   "title": "Chua's Circuit",
+   "math": "x′ = 15.6(y − x − f(x)), y′ = x − y + z, z′ = −28y with the kinked f(x) = −0.714x − 0.2145(|x+1| − |x−1|). Drawn as x across and z up; pitch is the height, the hidden y pans the sound.",
+   "aha": "Leon Chua built it in 1983; a chaotic attractor was seen in it the same year and proven (with a computer) in 1986: chaos you can solder.",
+   "sources": [
+    {
+     "label": "T. Matsumoto, A chaotic attractor from Chua's circuit (1984)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Tinkerbell Map · 2026-12-14",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/8",
+   "gate": 0.9,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Tinkerbell",
+    "type": "map",
+    "exprs": {
+     "x": "x^2 - y^2 + 0.9*x - 0.6013*y",
+     "y": "2*x*y + 2*x + 0.5*y",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": -0.72,
+     "y0": -0.64,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 50,
+     "scale": 1.6,
+     "cx": -0.4,
+     "cy": -0.55,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.8
+    },
+    "samples": 60000,
+    "width": 2,
+    "colorMode": "gradient",
+    "color": "#b8f2ff",
+    "color2": "#e070ff",
+    "wave": "brass",
+    "volume": 0.65,
+    "harmony": "fifth",
+    "detune": 5,
+    "pan": -0.2,
+    "zMap": "none",
+    "caption": "x ← x² − y² + ax + by,   y ← 2xy + cx + dy"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.5,
+    "radius": 0.4,
+    "threshold": 0.1
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 11,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Two lines of algebra draw a fairy"
+  },
+  "youtube": {
+   "title": "What does the Tinkerbell map sound like?",
+   "description": "What does the Tinkerbell map sound like?\n\nSquare a point, add a little of itself, repeat. Each new point lands somewhere unpredictable, yet the cloud they make is always the same delicate shape: a strange attractor.\n\nFormula: x ← x² − y² + 0.9x − 0.6013y, y ← 2xy + 2x + 0.5y\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, tinkerbell map, strange attractor, chaotic map, fractal"
+  },
+  "about": {
+   "title": "The Tinkerbell Map",
+   "math": "Iterate x ← x² − y² + 0.9x − 0.6013y, y ← 2xy + 2x + 0.5y from (−0.72, −0.64). Every point is drawn; on each eighth note the pen's height is the pitch.",
+   "aha": "x² − y² and 2xy are the real and imaginary parts of z²: it is a squaring map like the Mandelbrot set's, with a twist that keeps the orbit on a strange attractor.",
+   "sources": []
+  }
+ },
+ {
+  "name": "The Breather Surface · 2026-12-14",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -15,
+   "xMax": 15,
+   "yMin": -15,
+   "yMax": 15
+  },
+  "layers": [
+   {
+    "name": "Breather",
+    "type": "psurface",
+    "exprs": {
+     "x": "-u + 2*0.84*cosh(0.4*u)*sinh(0.4*u)/(0.4*((0.916515*cosh(0.4*u))^2 + (0.4*sin(0.916515*v))^2))",
+     "y": "2*0.916515*cosh(0.4*u)*(-(0.916515*cos(v)*cos(0.916515*v)) - sin(v)*sin(0.916515*v))/(0.4*((0.916515*cosh(0.4*u))^2 + (0.4*sin(0.916515*v))^2))",
+     "z": "2*0.916515*cosh(0.4*u)*(-(0.916515*sin(v)*cos(0.916515*v)) + cos(v)*sin(0.916515*v))/(0.4*((0.916515*cosh(0.4*u))^2 + (0.4*sin(0.916515*v))^2))",
+     "pv": "2.2*u - 4"
+    },
+    "range": {
+     "min": -13.2,
+     "max": 13.2
+    },
+    "surf": {
+     "vMin": -37.4,
+     "vMax": 37.4,
+     "nu": 120,
+     "nv": 200,
+     "solid": 0.08,
+     "wire": 0.3
+    },
+    "samples": 5000,
+    "width": 2.4,
+    "colorMode": "gradient",
+    "color": "#ffe9a8",
+    "color2": "#ff6f61",
+    "wave": "drone",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "breather soliton surface,  a = 0.4"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.22,
+    "radius": 0.3,
+    "threshold": 0.35
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.015
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A wave that breathes, frozen in 3D"
+  },
+  "youtube": {
+   "title": "What does a breathing wave look and sound like?",
+   "description": "What does a breathing wave look and sound like?\n\nThe breather is a solution of the sine-Gordon wave equation that pulses in place without spreading out. Drawn as a surface of constant negative curvature, its pulses become these nested shells.\n\nFormula: Breather surface, a = 0.4 (sine-Gordon equation)\nSeries: Daily new formulas\n\n#math #mathsounds #soliton",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, breather surface, soliton, sine-gordon, differential geometry, 3d math"
+  },
+  "about": {
+   "title": "The Breather Surface",
+   "math": "The pseudospherical surface of the sine-Gordon breather with a = 0.4 (w = √(1 − a²)), u from −13.2 to 13.2 and v from −37.4 to 37.4; the pen runs along it (v = 2.2u − 4), height is the pitch, depth pans.",
+   "aha": "A soliton keeps its shape forever; the breather is one that oscillates in place, and its surface has the same curvature everywhere, like a saddle on every point.",
+   "sources": [
+    {
+     "label": "Ablowitz, Kaup, Newell & Segur (1973); surface: K. Weierstrass / R. Steuerwald",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
