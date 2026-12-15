@@ -1,0 +1,649 @@
+[
+ {
+  "name": "Order and Chaos on One Map · 2026-12-15",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.4,
+   "xMax": 1.4,
+   "yMin": -2.49,
+   "yMax": 2.49
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/8",
+   "gate": 0.9,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Start 1",
+    "type": "map",
+    "exprs": {
+     "x": "mod(x + y + 0.971635*sin(x), 2*pi)",
+     "y": "mod(y + 0.971635*sin(x), 2*pi)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0.1,
+     "y0": 0.2,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.4,
+     "cx": 3.14159,
+     "cy": 3.14159,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#ff6b6b",
+    "color2": "#ff6b6b",
+    "wave": "sine",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "θ ← θ + p + K sin θ,   p ← p + K sin θ   (mod 2π)"
+   },
+   {
+    "name": "Start 2",
+    "type": "map",
+    "exprs": {
+     "x": "mod(x + y + 0.971635*sin(x), 2*pi)",
+     "y": "mod(y + 0.971635*sin(x), 2*pi)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 3.14,
+     "y0": 0.4,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.4,
+     "cx": 3.14159,
+     "cy": 3.14159,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#ffd166",
+    "color2": "#ffd166",
+    "wave": "sine",
+    "volume": 0,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Start 3",
+    "type": "map",
+    "exprs": {
+     "x": "mod(x + y + 0.971635*sin(x), 2*pi)",
+     "y": "mod(y + 0.971635*sin(x), 2*pi)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 3.14,
+     "y0": 1.6,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.4,
+     "cx": 3.14159,
+     "cy": 3.14159,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#06d6a0",
+    "color2": "#06d6a0",
+    "wave": "sine",
+    "volume": 0,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Start 4",
+    "type": "map",
+    "exprs": {
+     "x": "mod(x + y + 0.971635*sin(x), 2*pi)",
+     "y": "mod(y + 0.971635*sin(x), 2*pi)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 1.0,
+     "y0": 3.14,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.4,
+     "cx": 3.14159,
+     "cy": 3.14159,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#4cc9f0",
+    "color2": "#4cc9f0",
+    "wave": "sine",
+    "volume": 0,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Start 5",
+    "type": "map",
+    "exprs": {
+     "x": "mod(x + y + 0.971635*sin(x), 2*pi)",
+     "y": "mod(y + 0.971635*sin(x), 2*pi)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 3.14,
+     "y0": 4.6,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.4,
+     "cx": 3.14159,
+     "cy": 3.14159,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#b8a1ff",
+    "color2": "#b8a1ff",
+    "wave": "sine",
+    "volume": 0,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Start 6",
+    "type": "map",
+    "exprs": {
+     "x": "mod(x + y + 0.971635*sin(x), 2*pi)",
+     "y": "mod(y + 0.971635*sin(x), 2*pi)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0.5,
+     "y0": 5.6,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.4,
+     "cx": 3.14159,
+     "cy": 3.14159,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#ff9ff3",
+    "color2": "#ff9ff3",
+    "wave": "sine",
+    "volume": 0,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Start 7",
+    "type": "map",
+    "exprs": {
+     "x": "mod(x + y + 0.971635*sin(x), 2*pi)",
+     "y": "mod(y + 0.971635*sin(x), 2*pi)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 3.14,
+     "y0": 2.3,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.4,
+     "cx": 3.14159,
+     "cy": 3.14159,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#f8f9fa",
+    "color2": "#f8f9fa",
+    "wave": "sine",
+    "volume": 0,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.35,
+    "threshold": 0.15
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 10,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Seven starts, one rule. Who stays calm?"
+  },
+  "youtube": {
+   "title": "Order or chaos? Seven starts on the standard map",
+   "description": "Order or chaos? Seven starts on the standard map\n\nA kicked rotor: spin, get a kick, repeat. From some starts the points stay on smooth closed curves (order); from others they scatter over a whole region (chaos). At K ≈ 0.9716 the last unbroken curve across the map is just about to break.\n\nFormula: θ ← θ + p + K sin θ, p ← p + K sin θ (mod 2π), K = 0.9716\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, standard map, chirikov, hamiltonian chaos, kam theorem"
+  },
+  "about": {
+   "title": "The Chirikov Standard Map",
+   "math": "Iterate p ← p + K sin θ, θ ← θ + p (both mod 2π) with K = 0.971635 from seven starting points, one colour each; the first one plays (one note per eighth).",
+   "aha": "KAM theory: weak kicks leave most orbits on smooth curves; as K grows they break one by one, and above K ≈ 0.9716 none crosses the whole map.",
+   "sources": [
+    {
+     "label": "B. V. Chirikov, A universal instability of many-dimensional oscillator systems (1979)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Dupin Cyclide · 2026-12-15",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -3,
+   "xMax": 3,
+   "yMin": -3,
+   "yMax": 3
+  },
+  "layers": [
+   {
+    "name": "Dupin cyclide",
+    "type": "psurface",
+    "exprs": {
+     "x": "(0.3*(0.199 - 1*cos(u)*cos(v)) + 0.9604*cos(u))/(1 - 0.199*cos(u)*cos(v))",
+     "y": "0.98*sin(u)*(1 - 0.3*cos(v))/(1 - 0.199*cos(u)*cos(v))",
+     "z": "0.98*sin(v)*(0.199*cos(u) - 0.3)/(1 - 0.199*cos(u)*cos(v))",
+     "pv": "5*u + 0.7"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2832
+    },
+    "surf": {
+     "vMin": 0,
+     "vMax": 6.2832,
+     "nu": 96,
+     "nv": 64,
+     "solid": 0.14,
+     "wire": 0.4
+    },
+    "samples": 5000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#7ef9ff",
+    "color2": "#5b6cff",
+    "wave": "triangle",
+    "volume": 0.8,
+    "harmony": "fifth",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "Dupin cyclide  (a, b, c, d) = (1, 0.98, 0.199, 0.3)"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.3,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 5,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A doughnut that is thin on one side"
+  },
+  "youtube": {
+   "title": "What does a Dupin cyclide sound like?",
+   "description": "What does a Dupin cyclide sound like?\n\nA Dupin cyclide is a torus seen through inversion: thin on one side, fat on the other. Every curvature line on it is a circle, which is why architects and CAD programs use it to blend pipes.\n\nFormula: x = (d(c − a cos u cos v) + b² cos u)/(a − c cos u cos v), y = b sin u (a − d cos v)/(…), z = b sin v (c cos u − d)/(…)\nSeries: Daily new formulas\n\n#math #mathsounds #geometry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, dupin cyclide, torus, differential geometry, 3d surface"
+  },
+  "about": {
+   "title": "The Dupin Cyclide",
+   "math": "Parametric cyclide with a = 1, b = 0.98, c = 0.199, d = 0.3, u and v from 0 to 2π. The pen winds round it (v = 5u + 0.7); height is the pitch, depth pans.",
+   "aha": "Charles Dupin (1822): all its lines of curvature are circles. Invert a torus in a sphere and you get one.",
+   "sources": [
+    {
+     "label": "Charles Dupin, Applications de géométrie (1822)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "A Flower Unrolled Into a Wave · 2026-12-15",
+  "mode": "circle",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "visual": {
+   "aspect": "9:16"
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   }
+  },
+  "circle": {
+   "rule": "shapewave",
+   "lab": {
+    "shapewave": {
+     "rows": "circle formula",
+     "formula": "0.72 + 0.28*cos(5*theta)",
+     "speed": 0.18,
+     "cycles": 3,
+     "part": "y",
+     "notes": 2,
+     "title": ""
+    }
+   },
+   "look": {
+    "palette": "pastel",
+    "background": "#05060c",
+    "ambience": false,
+    "counter": false,
+    "sparks": false,
+    "trail": "lines",
+    "ringPulse": false,
+    "comet": false
+   },
+   "sound": {
+    "instrument": "lead-saw",
+    "pitch": "angle",
+    "volume": 0.55,
+    "length": 0.9,
+    "drum": "off",
+    "maxRate": 10
+   },
+   "text": {
+    "formula": "r = 0.72 + 0.28 cos 5θ",
+    "counter": "",
+    "show": "formula"
+   }
+  },
+  "hook": {
+   "text": "Unroll a flower. What wave comes out?"
+  },
+  "youtube": {
+   "title": "What wave does a five-petal flower make?",
+   "description": "What wave does a five-petal flower make?\n\nRun a point round a circle and its height is a pure sine wave. Give the circle five petals, r = 0.72 + 0.28 cos 5θ, and the same height gains small ripples: the petals add harmonics 4 and 6 to the plain sine.\n\nFormula: r(θ) = 0.72 + 0.28 cos(5θ), wave = height of the point\nSeries: Daily new formulas\n\n#math #mathsounds #fourier",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, fourier, harmonics, polar curves, sine wave"
+  },
+  "about": {
+   "title": "A Flower Unrolled Into a Wave",
+   "math": "Two rows: a circle and the flower r = 0.72 + 0.28 cos 5θ. A point runs round each (0.18 turns a second) and its height is drawn as a wave beside it; the notes follow the height.",
+   "aha": "y = r sin θ = 0.72 sin θ + 0.14 (sin 6θ − sin 4θ): five petals turn into harmonics 4 and 6 riding on the fundamental.",
+   "sources": []
+  }
+ }
+]
