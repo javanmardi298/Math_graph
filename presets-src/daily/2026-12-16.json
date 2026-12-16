@@ -1,0 +1,572 @@
+[
+ {
+  "name": "Kuen's Surface · 2026-12-16",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -4,
+   "xMax": 4,
+   "yMin": -4,
+   "yMax": 4
+  },
+  "layers": [
+   {
+    "name": "Kuen surface",
+    "type": "psurface",
+    "exprs": {
+     "x": "2*cosh(v)*(cos(u) + u*sin(u))/(cosh(v)^2 + u^2)",
+     "y": "v - 2*sinh(v)*cosh(v)/(cosh(v)^2 + u^2)",
+     "z": "2*cosh(v)*(-u*cos(u) + sin(u))/(cosh(v)^2 + u^2)",
+     "pv": "0.9*u + 0.4"
+    },
+    "range": {
+     "min": -4.3,
+     "max": 4.3
+    },
+    "surf": {
+     "vMin": -3.6,
+     "vMax": 3.6,
+     "nu": 110,
+     "nv": 90,
+     "solid": 0.12,
+     "wire": 0.35
+    },
+    "samples": 5000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#c1ff72",
+    "color2": "#00b4d8",
+    "wave": "supersaw",
+    "volume": 0.6,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "Kuen's surface  (curvature K = −1 everywhere)"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.28,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 0,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Every point of it is a saddle"
+  },
+  "youtube": {
+   "title": "What does Kuen's surface sound like?",
+   "description": "What does Kuen's surface sound like?\n\nKuen's surface has the same negative curvature, K = −1, at every point: every spot is bent like a saddle by exactly the same amount. Theodor Kuen found it in 1884, and its plaster model stands in many university math collections.\n\nFormula: x = 2 cosh v (cos u + u sin u)/(cosh²v + u²), z = 2 cosh v (sin u − u cos u)/(cosh²v + u²), y = v − 2 sinh v cosh v/(cosh²v + u²)\nSeries: Daily new formulas\n\n#math #mathsounds #geometry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, kuen surface, negative curvature, pseudospherical surface, differential geometry"
+  },
+  "about": {
+   "title": "Kuen's Surface",
+   "math": "Kuen's surface for u from −4.3 to 4.3 and v from −3.6 to 3.6, its axis upright. The pen crosses it (v = 0.9u + 0.4); height is the pitch, depth pans.",
+   "aha": "Constant negative curvature everywhere (like a saddle at each point): the same geometry as the hyperbolic plane, here bent into space.",
+   "sources": [
+    {
+     "label": "Theodor Kuen, 1884; plaster models by Martin Schilling",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Gumowski–Mira Bird · 2026-12-16",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/8",
+   "gate": 0.9,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Gumowski–Mira",
+    "type": "map",
+    "exprs": {
+     "x": "y + 0.008*(1 - 0.05*y^2)*y + (-0.7*(x) + 3.40*(x)^2/(1 + (x)^2))",
+     "y": "-x + (-0.7*(y + 0.008*(1 - 0.05*y^2)*y + (-0.7*(x) + 3.40*(x)^2/(1 + (x)^2))) + 3.40*(y + 0.008*(1 - 0.05*y^2)*y + (-0.7*(x) + 3.40*(x)^2/(1 + (x)^2)))^2/(1 + (y + 0.008*(1 - 0.05*y^2)*y + (-0.7*(x) + 3.40*(x)^2/(1 + (x)^2)))^2))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0.1,
+     "y0": 0,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 20,
+     "scale": 0.074,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 1
+    },
+    "samples": 60000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#ffb3c6",
+    "color2": "#8338ec",
+    "wave": "sawtooth",
+    "volume": 0.5,
+    "harmony": "octave",
+    "detune": 7,
+    "pan": 0.2,
+    "zMap": "none",
+    "caption": "F(x) = μx + 2(1 − μ)x²/(1 + x²),  μ = −0.7"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.6,
+    "radius": 0.4,
+    "threshold": 0.05
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 3,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A CERN formula that draws a bird"
+  },
+  "youtube": {
+   "title": "What does the Gumowski–Mira map sound like?",
+   "description": "What does the Gumowski–Mira map sound like?\n\nIgor Gumowski and Christian Mira made this map at CERN in 1980 to model particles in an accelerator. Iterated, its points fill shapes that look like birds, fish and flowers; change μ a little and a different creature appears.\n\nFormula: x ← y + a(1 − 0.05y²)y + F(x), y ← −x + F(new x), F(x) = μx + 2(1 − μ)x²/(1 + x²), a = 0.008, μ = −0.7\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, gumowski mira, chaotic map, strange attractor, math art"
+  },
+  "about": {
+   "title": "The Gumowski–Mira Map",
+   "math": "x ← y + 0.008(1 − 0.05y²)y + F(x), y ← −x + F(x_new), F(x) = −0.7x + 3.4x²/(1 + x²), from (0.1, 0). Every point is drawn; on each eighth note the pen's height is the pitch.",
+   "aha": "A model of particle beams at CERN turned into an art form: tiny changes of μ give completely different figures.",
+   "sources": [
+    {
+     "label": "I. Gumowski & C. Mira, Recurrences and Discrete Dynamic Systems (1980)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Chemical Clock · 2026-12-16",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "layers": [
+   {
+    "name": "Start 1",
+    "type": "ode",
+    "exprs": {
+     "x": "1 - 4*x + x^2*y",
+     "y": "3*x - x^2*y",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 1.0,
+     "y0": 1.0,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.42,
+     "cx": 1.9,
+     "cy": 2.35,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.35
+    },
+    "samples": 3000,
+    "width": 2.6,
+    "colorMode": "solid",
+    "color": "#ffd166",
+    "color2": "#ffd166",
+    "wave": "reese",
+    "volume": 0.7,
+    "octave": 0,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "none",
+    "caption": "x′ = 1 − 4x + x²y,   y′ = 3x − x²y"
+   },
+   {
+    "name": "Start 2",
+    "type": "ode",
+    "exprs": {
+     "x": "1 - 4*x + x^2*y",
+     "y": "3*x - x^2*y",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0.4,
+     "y0": 4.6,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.42,
+     "cx": 1.9,
+     "cy": 2.35,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.35
+    },
+    "samples": 3000,
+    "width": 2.6,
+    "colorMode": "solid",
+    "color": "#4cc9f0",
+    "color2": "#4cc9f0",
+    "wave": "warm-pad",
+    "volume": 0.3,
+    "octave": 1,
+    "harmony": "off",
+    "detune": 6,
+    "pan": -0.6,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Start 3",
+    "type": "ode",
+    "exprs": {
+     "x": "1 - 4*x + x^2*y",
+     "y": "3*x - x^2*y",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 3.6,
+     "y0": 0.8,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.42,
+     "cx": 1.9,
+     "cy": 2.35,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.35
+    },
+    "samples": 3000,
+    "width": 2.6,
+    "colorMode": "solid",
+    "color": "#f15bb5",
+    "color2": "#f15bb5",
+    "wave": "warm-pad",
+    "volume": 0.3,
+    "octave": 1,
+    "harmony": "off",
+    "detune": 6,
+    "pan": 0.6,
+    "zMap": "none",
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Three starts. Where do they end up?"
+  },
+  "youtube": {
+   "title": "Can a chemical reaction keep time? Listen.",
+   "description": "Can a chemical reaction keep time? Listen.\n\nThe Brusselator is a model of reactions like Belousov–Zhabotinsky that change colour back and forth like a clock. From any start, the amounts of the two chemicals settle onto the same loop: the same rhythm, whatever you began with.\n\nFormula: x′ = 1 − 4x + x²y, y′ = 3x − x²y (a = 1, b = 3)\nSeries: Daily new formulas\n\n#math #mathsounds #chemistry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, brusselator, chemical clock, limit cycle, belousov zhabotinsky"
+  },
+  "about": {
+   "title": "The Brusselator (a chemical clock)",
+   "math": "x′ = a − (b + 1)x + x²y, y′ = bx − x²y with a = 1, b = 3, from three starts. b > 1 + a², so the steady state (1, 3) is unstable and every path winds onto one limit cycle.",
+   "aha": "Prigogine and Lefever (Brussels, 1968) showed chemistry far from equilibrium can oscillate on its own: a clock with no pendulum.",
+   "sources": [
+    {
+     "label": "I. Prigogine & R. Lefever, J. Chem. Phys. 48 (1968)",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
