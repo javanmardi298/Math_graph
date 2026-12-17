@@ -1,0 +1,502 @@
+[
+ {
+  "name": "Scherk's Soap Film · 2026-12-17",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -6.5,
+   "xMax": 6.5,
+   "yMin": -6.5,
+   "yMax": 6.5
+  },
+  "layers": [
+   {
+    "name": "Scherk surface",
+    "type": "psurface",
+    "exprs": {
+     "x": "u",
+     "y": "clamp(log(abs(cos(v)), e) - log(abs(cos(u)), e), -2.6, 2.6)",
+     "z": "v",
+     "pv": "0.6*u + 0.2"
+    },
+    "range": {
+     "min": -1.52,
+     "max": 1.52
+    },
+    "surf": {
+     "vMin": -1.52,
+     "vMax": 1.52,
+     "nu": 90,
+     "nv": 90,
+     "solid": 0.16,
+     "wire": 0.4
+    },
+    "samples": 5000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#a0e7ff",
+    "color2": "#ff8fab",
+    "wave": "glass-pad",
+    "volume": 0.75,
+    "harmony": "fifth",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "z = ln( cos y / cos x )"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.28,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.5,
+   "fov": 42
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 6,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "The shape a soap film chooses"
+  },
+  "youtube": {
+   "title": "What does Scherk's soap-film surface sound like?",
+   "description": "What does Scherk's soap-film surface sound like?\n\nDip a wire frame in soap and the film takes the least area it can: a minimal surface. Heinrich Scherk found this one in 1834, z = ln(cos y / cos x); it repeats like a chessboard of saddles, each one with zero mean curvature.\n\nFormula: z = ln(cos y / cos x)\nSeries: Daily new formulas\n\n#math #mathsounds #minimalsurface",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, scherk surface, minimal surface, soap film, differential geometry"
+  },
+  "about": {
+   "title": "Scherk's First Surface",
+   "math": "One cell of z = ln(cos y / cos x) for |x|, |y| < 1.52 (cut at |z| = 2.6 near the edges, where it climbs to infinity). The pen crosses it (y = 0.6x + 0.2); its height is the pitch, depth pans.",
+   "aha": "At every point the two principal curvatures cancel (mean curvature 0): that is what a soap film does to use the least area.",
+   "sources": [
+    {
+     "label": "H. F. Scherk, 1834",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Bedhead Attractor · 2026-12-17",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/8",
+   "gate": 0.9,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Bedhead",
+    "type": "map",
+    "exprs": {
+     "x": "sin(x*y/-0.92)*y + cos(-0.81*x - y)",
+     "y": "x + sin(y)/-0.92",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 1,
+     "y0": 1,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 50,
+     "scale": 0.62,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.85
+    },
+    "samples": 60000,
+    "width": 2.2,
+    "colorMode": "gradient",
+    "color": "#ffbe0b",
+    "color2": "#fb5607",
+    "wave": "psy-lead",
+    "volume": 0.5,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": -0.2,
+    "zMap": "none",
+    "caption": "x ← sin(xy/b)·y + cos(ax − y),   y ← x + sin(y)/b"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.55,
+    "radius": 0.4,
+    "threshold": 0.08
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 1,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Two lines of trig grow messy hair"
+  },
+  "youtube": {
+   "title": "What does the Bedhead attractor sound like?",
+   "description": "What does the Bedhead attractor sound like?\n\nA sine and a cosine fed back into themselves, a = −0.81, b = −0.92. The points never repeat, yet they always comb into the same tangled shape, like hair in the morning.\n\nFormula: x ← sin(xy/b)·y + cos(ax − y), y ← x + sin(y)/b, a = −0.81, b = −0.92\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, bedhead attractor, strange attractor, chaotic map, generative art"
+  },
+  "about": {
+   "title": "The Bedhead Attractor",
+   "math": "Iterate x ← sin(xy/b)·y + cos(ax − y), y ← x + sin(y)/b with a = −0.81, b = −0.92 from (1, 1). Every point is drawn; on each eighth note the pen's height is the pitch.",
+   "aha": "Small changes of a and b give completely different 'hairstyles': a strange attractor is fragile in its look but stable for one setting.",
+   "sources": [
+    {
+     "label": "Generative art attractor, after Ivan Emrich's 'Bedhead' (2010s)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "From Egg to Infinity · 2026-12-17",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.6,
+   "xMax": 1.6,
+   "yMin": -2.84,
+   "yMax": 2.84
+  },
+  "params": {
+   "a": 0.2,
+   "b": 1,
+   "c": 1,
+   "d": 1
+  },
+  "layers": [
+   {
+    "name": "Cassini oval",
+    "type": "polar",
+    "exprs": {
+     "r": "sqrt(a^2*cos(2*theta) + sqrt(1 - a^4*sin(2*theta)^2))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159
+    },
+    "samples": 4000,
+    "width": 3,
+    "colorMode": "gradient",
+    "color": "#e0aaff",
+    "color2": "#48cae4",
+    "wave": "square",
+    "volume": 0.5,
+    "harmony": "octave",
+    "detune": 7,
+    "pan": 0.15,
+    "zMap": "none",
+    "caption": "r⁴ − 2a²r² cos 2θ + a⁴ = 1"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "full",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "aurora",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 8,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "keyframes": {
+   "tracks": {
+    "params.a": [
+     {
+      "time": 0,
+      "value": 0.2,
+      "ease": "smooth"
+     },
+     {
+      "time": 27,
+      "value": 0.999,
+      "ease": "smooth"
+     }
+    ]
+   },
+   "autoKey": false
+  },
+  "hook": {
+   "text": "Watch the egg pinch into ∞"
+  },
+  "youtube": {
+   "title": "When does an egg become an infinity sign?",
+   "description": "When does an egg become an infinity sign?\n\nCassini ovals are the points whose distances to two fixed points multiply to the same number. With the points close together you get an egg; move them apart and it pinches, until at a = 1 it becomes the infinity sign, the lemniscate of Bernoulli.\n\nFormula: r⁴ − 2a²r² cos 2θ + a⁴ = 1 (Cassini oval, a from 0.2 to 1)\nSeries: Daily new formulas\n\n#math #mathsounds #cassini",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, cassini oval, lemniscate, polar curves, geometry"
+  },
+  "about": {
+   "title": "Cassini Ovals",
+   "math": "Points whose distances to (−a, 0) and (a, 0) multiply to 1: r² = a² cos 2θ + √(1 − a⁴ sin² 2θ). a is keyframed from 0.2 to 0.999 over the video; the pen goes round five times.",
+   "aha": "Giovanni Cassini (1680) thought planets might move on these. At a = 1 the curve is the lemniscate of Bernoulli; beyond that it splits into two ovals.",
+   "sources": [
+    {
+     "label": "G. D. Cassini, 1680",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
