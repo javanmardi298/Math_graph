@@ -1,0 +1,436 @@
+[
+ {
+  "name": "The Hopalong Attractor · 2026-12-18",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/8",
+   "gate": 0.9,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Hopalong",
+    "type": "map",
+    "exprs": {
+     "x": "y - sign(x)*sqrt(abs(1*x - 0))",
+     "y": "0.4 - x",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0,
+     "y0": 0,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 0.5,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.85
+    },
+    "samples": 60000,
+    "width": 2,
+    "colorMode": "rainbow",
+    "color": "#80ffdb",
+    "color2": "#ff70a6",
+    "wave": "warm-pad",
+    "volume": 0.75,
+    "harmony": "fifth",
+    "detune": 6,
+    "pan": 0.2,
+    "zMap": "none",
+    "caption": "x ← y − sign(x)·√|x|,   y ← 0.4 − x"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.5,
+    "radius": 0.4,
+    "threshold": 0.1
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 10,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "One square root, hopping forever"
+  },
+  "youtube": {
+   "title": "What does the Hopalong attractor sound like?",
+   "description": "What does the Hopalong attractor sound like?\n\nBarry Martin's map: take a square root, flip the sign, swap the numbers. The points hop from ring to ring and slowly lay down a woven pattern that never closes.\n\nFormula: x ← y − sign(x)√|bx − c|, y ← a − x, a = 0.4, b = 1, c = 0\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, hopalong attractor, barry martin, chaotic map, generative art"
+  },
+  "about": {
+   "title": "The Hopalong Attractor",
+   "math": "Iterate x ← y − sign(x)·√|x|, y ← 0.4 − x from (0, 0) (Barry Martin's map with a = 0.4, b = 1, c = 0). Every point is drawn in rainbow order; on each eighth note the pen's height is the pitch.",
+   "aha": "Published by A. K. Dewdney in Scientific American (1986): a map so simple a pocket calculator can run it, with patterns that look woven by hand.",
+   "sources": [
+    {
+     "label": "A. K. Dewdney, Computer Recreations, Scientific American, Sept. 1986",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Monkey Saddle · 2026-12-18",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -7,
+   "xMax": 7,
+   "yMin": -7,
+   "yMax": 7
+  },
+  "layers": [
+   {
+    "name": "Monkey saddle",
+    "type": "psurface",
+    "exprs": {
+     "x": "u",
+     "y": "0.25*(u^3 - 3*u*v^2)",
+     "z": "v",
+     "pv": "1.2*sin(2.5*u)"
+    },
+    "range": {
+     "min": -1.6,
+     "max": 1.6
+    },
+    "surf": {
+     "vMin": -1.6,
+     "vMax": 1.6,
+     "nu": 80,
+     "nv": 80,
+     "solid": 0.16,
+     "wire": 0.4
+    },
+    "samples": 4000,
+    "width": 2.8,
+    "colorMode": "gradient",
+    "color": "#ffd6a5",
+    "color2": "#ff5d8f",
+    "wave": "choir",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "z = x³ − 3xy²"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.3,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 3,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A saddle with room for a tail"
+  },
+  "youtube": {
+   "title": "Why is this called a monkey saddle?",
+   "description": "Why is this called a monkey saddle?\n\nA horse saddle goes up twice and down twice around the middle. z = x³ − 3xy² goes up three times and down three times: two dips for the legs and one for the tail. At the centre it is perfectly flat, yet neither a top nor a bottom.\n\nFormula: z = x³ − 3xy² (the real part of (x + iy)³)\nSeries: Daily new formulas\n\n#math #mathsounds #geometry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, monkey saddle, saddle point, 3d surface, calculus"
+  },
+  "about": {
+   "title": "The Monkey Saddle",
+   "math": "z = x³ − 3xy² on −1.6 ≤ x, y ≤ 1.6 (drawn 0.25 times as tall). The pen wiggles across it (y = 1.2 sin 2.5x); its height is the pitch, depth pans.",
+   "aha": "It is Re (x + iy)³: around the centre it rises and falls three times, a degenerate saddle point where the slope and the curvature are both zero.",
+   "sources": []
+  }
+ },
+ {
+  "name": "A String Plucked in the Middle · 2026-12-18",
+  "mode": "circle",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "visual": {
+   "aspect": "9:16"
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 7,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   }
+  },
+  "circle": {
+   "rule": "string",
+   "lab": {
+    "string": {
+     "modes": "1 2 3 4 5 6 7",
+     "every": 6,
+     "formula": "4*sin(n*pi/2)/n^2*sin(n*pi*x)*cos(2.5*n*t)",
+     "amp": 1,
+     "base": 36,
+     "labels": true
+    }
+   },
+   "look": {
+    "palette": "ocean",
+    "background": "#05060c",
+    "ambience": false,
+    "counter": false,
+    "sparks": false,
+    "trail": "lines",
+    "ringPulse": false,
+    "comet": false
+   },
+   "sound": {
+    "instrument": "harp",
+    "pitch": "angle",
+    "volume": 0.7,
+    "length": 1.6,
+    "drum": "off",
+    "maxRate": 8
+   },
+   "text": {
+    "formula": "y = (4 / n²) sin(nπ/2) sin(nπx) cos(nt)",
+    "counter": "",
+    "show": "formula"
+   }
+  },
+  "hook": {
+   "text": "Pluck it in the middle. Which notes vanish?"
+  },
+  "youtube": {
+   "title": "Why does a string plucked in the middle skip notes?",
+   "description": "Why does a string plucked in the middle skip notes?\n\nPluck a string at its centre and you only excite the harmonics that move there: 1, 3, 5, 7. The even ones have a still point (a node) right where you plucked, so they stay silent, and the loud ones fade as 1/n².\n\nFormula: y = (4/n²) sin(nπ/2) sin(nπx) cos(nt), n = 1 … 7\nSeries: Daily new formulas\n\n#math #mathsounds #harmonics",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, harmonics, plucked string, standing waves, physics of music"
+  },
+  "about": {
+   "title": "A String Plucked in the Middle",
+   "math": "A string plucked at its middle is the sum of its harmonics with sizes (4/n²)·sin(nπ/2): mode n = 1 … 7 shown one after another, each with its own note. sin(nπ/2) is 0 for every even n.",
+   "aha": "Where you pluck chooses the timbre: plucking at the middle removes every harmonic with a node there; plucking near the bridge keeps them all, which sounds brighter.",
+   "sources": []
+  }
+ }
+]
