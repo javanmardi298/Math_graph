@@ -1,0 +1,505 @@
+[
+ {
+  "name": "The Lozi Attractor · 2026-12-19",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/8",
+   "gate": 0.9,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Lozi",
+    "type": "map",
+    "exprs": {
+     "x": "1 - 1.7*abs(x) + y",
+     "y": "0.5*x",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0,
+     "y0": 0,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 20,
+     "scale": 0.82,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 50000,
+    "width": 2.4,
+    "colorMode": "gradient",
+    "color": "#9bf6ff",
+    "color2": "#ffc6ff",
+    "wave": "flute-synth",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": -0.15,
+    "zMap": "none",
+    "caption": "x ← 1 − 1.7|x| + y,   y ← 0.5x"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.3,
+    "radius": 0.3,
+    "threshold": 0.35
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "zoom": 1
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Replace x² with |x|. Chaos with corners."
+  },
+  "youtube": {
+   "title": "What does the Lozi attractor sound like?",
+   "description": "What does the Lozi attractor sound like?\n\nRené Lozi (1978) took the Hénon map and replaced x² with |x|. Every piece is a straight line, yet the points still never repeat: a strange attractor made of sharp corners, and one of the few whose chaos has been proven exactly.\n\nFormula: x ← 1 − a|x| + y, y ← bx, a = 1.7, b = 0.5\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, lozi map, henon map, strange attractor, chaos theory"
+  },
+  "about": {
+   "title": "The Lozi Attractor",
+   "math": "Iterate x ← 1 − 1.7|x| + y, y ← 0.5x from (0, 0). Every point is drawn; on each eighth note the pen's height is the pitch.",
+   "aha": "Because the map is made of straight pieces, Michał Misiurewicz could prove in 1980 that its attractor really is strange, something still open for the curved Hénon map.",
+   "sources": [
+    {
+     "label": "R. Lozi, Un attracteur étrange (?) du type attracteur de Hénon (1978)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Boy's Surface · 2026-12-19",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -5,
+   "xMax": 5,
+   "yMin": -5,
+   "yMax": 5
+  },
+  "layers": [
+   {
+    "name": "Boy's surface",
+    "type": "psurface",
+    "exprs": {
+     "x": "(sqrt(2)*cos(v)^2*cos(2*u) + cos(u)*sin(2*v))/(2 - sqrt(2)*sin(3*u)*sin(2*v))",
+     "y": "3*cos(v)^2/(2 - sqrt(2)*sin(3*u)*sin(2*v)) - 1",
+     "z": "(sqrt(2)*cos(v)^2*sin(2*u) - sin(u)*sin(2*v))/(2 - sqrt(2)*sin(3*u)*sin(2*v))",
+     "pv": "1.3*u + 0.2"
+    },
+    "range": {
+     "min": 0,
+     "max": 3.1416
+    },
+    "surf": {
+     "vMin": 0,
+     "vMax": 3.1416,
+     "nu": 110,
+     "nv": 80,
+     "solid": 0.15,
+     "wire": 0.38
+    },
+    "samples": 4000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#ffadad",
+    "color2": "#bdb2ff",
+    "wave": "strings-bowed",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "Boy's surface  (Apéry, 1986)"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.28,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 0,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A surface with only one side"
+  },
+  "youtube": {
+   "title": "What does a surface with one side sound like?",
+   "description": "What does a surface with one side sound like?\n\nBoy's surface is the projective plane built in 3D without any pinch points: like a Möbius strip, it has only one side. Hilbert thought it could not be done; his student Werner Boy found it in 1901.\n\nFormula: x = (√2 cos²v cos 2u + cos u sin 2v)/D, y = (√2 cos²v sin 2u − sin u sin 2v)/D, z = 3 cos²v/D, D = 2 − √2 sin 3u sin 2v\nSeries: Daily new formulas\n\n#math #mathsounds #topology",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, boy's surface, projective plane, topology, one-sided surface"
+  },
+  "about": {
+   "title": "Boy's Surface",
+   "math": "Apéry's parametrization with u, v from 0 to π. The pen runs over it (v = 1.3u + 0.2); its height is the pitch, depth pans.",
+   "aha": "It has threefold symmetry and a single triple point where three sheets cross; there is a giant model of it in front of the Oberwolfach research institute.",
+   "sources": [
+    {
+     "label": "W. Boy (1901); F. Apéry, Models of the Real Projective Plane (1987)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Folium of Descartes · 2026-12-19",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.4,
+   "xMax": 2.4,
+   "yMin": -4.27,
+   "yMax": 4.27
+  },
+  "layers": [
+   {
+    "name": "Folium",
+    "type": "parametric",
+    "exprs": {
+     "x": "3*s/(1 + s^3)",
+     "y": "3*s^2/(1 + s^3)",
+     "z": "0"
+    },
+    "range": {
+     "min": -0.62,
+     "max": 24
+    },
+    "samples": 6000,
+    "width": 3.2,
+    "colorMode": "gradient",
+    "color": "#fdffb6",
+    "color2": "#ff9f1c",
+    "wave": "ney-breath",
+    "volume": 0.8,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": -0.2,
+    "zMap": "none",
+    "caption": "x³ + y³ = 3xy"
+   },
+   {
+    "name": "The asymptote",
+    "type": "function",
+    "exprs": {
+     "y": "-1 - x",
+     "z": "0"
+    },
+    "range": {
+     "min": -2.4,
+     "max": 2.4
+    },
+    "samples": 400,
+    "width": 2,
+    "style": "dashed",
+    "colorMode": "solid",
+    "color": "#7d8fb8",
+    "color2": "#7d8fb8",
+    "wave": "warm-pad",
+    "volume": 0.3,
+    "octave": -1,
+    "pan": 0.4,
+    "zMap": "none",
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A leaf that runs off to infinity"
+  },
+  "youtube": {
+   "title": "What does the folium of Descartes sound like?",
+   "description": "What does the folium of Descartes sound like?\n\nx³ + y³ = 3xy draws a leaf, then its two ends run off along the line x + y = −1 without ever touching it. Descartes sent it to Fermat in 1638 as a challenge: find its tangent at any point. Fermat did, easily.\n\nFormula: x³ + y³ = 3xy (x = 3t/(1 + t³), y = 3t²/(1 + t³))\nSeries: Daily new formulas\n\n#math #mathsounds #folium",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, folium of descartes, algebraic curve, descartes, asymptote"
+  },
+  "about": {
+   "title": "The Folium of Descartes",
+   "math": "x³ + y³ = 3xy, drawn as x = 3t/(1 + t³), y = 3t²/(1 + t³) for t from −0.62 to 24 (the leaf and one arm). The dashed line is the asymptote x + y = −1.",
+   "aha": "The leaf's area is exactly 3/2, and so is the area between the arms and the asymptote.",
+   "sources": [
+    {
+     "label": "Descartes to Mersenne / Fermat, 1638",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
