@@ -1,0 +1,458 @@
+[
+ {
+  "name": "The Rabinovich–Fabrikant Flow · 2026-12-20",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.4,
+   "xMax": 2.4,
+   "yMin": -2.4,
+   "yMax": 2.4
+  },
+  "layers": [
+   {
+    "name": "Rabinovich–Fabrikant",
+    "type": "ode",
+    "exprs": {
+     "x": "y*(z - 1 + x^2) + 0.87*x",
+     "y": "x*(3*z + 1 - x^2) + 0.87*y",
+     "z": "-2*z*(1.1 + x*y)"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": -1,
+     "y0": 0,
+     "z0": 0.5,
+     "dt": 0.003,
+     "skip": 0,
+     "scale": 1,
+     "cx": -0.7,
+     "cy": 0.6,
+     "cz": 0.6,
+     "up": "z",
+     "alpha": 0.35
+    },
+    "samples": 12000,
+    "width": 2.2,
+    "colorMode": "gradient",
+    "color": "#ff99c8",
+    "color2": "#a9def9",
+    "wave": "theremin",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "x′ = y(z − 1 + x²) + γx,  y′ = x(3z + 1 − x²) + γy,  z′ = −2z(α + xy)"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.02
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 11,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A model of plasma waves that never repeats"
+  },
+  "youtube": {
+   "title": "What does the Rabinovich–Fabrikant system sound like?",
+   "description": "What does the Rabinovich–Fabrikant system sound like?\n\nMikhail Rabinovich and Anatoly Fabrikant wrote these three equations in 1979 to model waves in a plasma. With α = 1.1 and γ = 0.87 the path loops round two lobes in an order nobody can predict.\n\nFormula: x′ = y(z − 1 + x²) + γx, y′ = x(3z + 1 − x²) + γy, z′ = −2z(α + xy), α = 1.1, γ = 0.87\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, rabinovich fabrikant, strange attractor, chaos theory, plasma physics"
+  },
+  "about": {
+   "title": "The Rabinovich–Fabrikant System",
+   "math": "x′ = y(z − 1 + x²) + 0.87x, y′ = x(3z + 1 − x²) + 0.87y, z′ = −2z(1.1 + xy), solved step by step from (−1, 0, 0.5); z is drawn upright. Height is the pitch, depth pans.",
+   "aha": "Unlike most famous attractors it depends delicately on α and γ: nudge them and the attractor changes shape or disappears.",
+   "sources": [
+    {
+     "label": "M. I. Rabinovich & A. L. Fabrikant, Sov. Phys. JETP 50 (1979)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Witch Is Not a Bell · 2026-12-20",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -3,
+   "xMax": 3,
+   "yMin": -4.33,
+   "yMax": 6.33
+  },
+  "sequence": {
+   "enabled": false,
+   "past": "keep"
+  },
+  "layers": [
+   {
+    "name": "Witch of Agnesi",
+    "type": "function",
+    "exprs": {
+     "y": "3/(1 + x^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": -3,
+     "max": 3
+    },
+    "samples": 1600,
+    "width": 3.6,
+    "colorMode": "gradient",
+    "color": "#caffbf",
+    "color2": "#9bf6ff",
+    "wave": "vibrato-lead",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": -0.45,
+    "zMap": "none",
+    "caption": "witch:  y = 3 / (1 + x²)"
+   },
+   {
+    "name": "Bell curve",
+    "type": "function",
+    "exprs": {
+     "y": "3*exp(-x^2/2.6)",
+     "z": "0"
+    },
+    "range": {
+     "min": -3,
+     "max": 3
+    },
+    "samples": 1600,
+    "width": 2.6,
+    "style": "dashed",
+    "colorMode": "solid",
+    "color": "#ffadad",
+    "color2": "#ffadad",
+    "wave": "drone",
+    "volume": 0.45,
+    "octave": 0,
+    "pan": 0.45,
+    "zMap": "none",
+    "caption": "bell:  y = 3 e^(−x²/2.6)"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 5,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Two humps. Only one is a bell."
+  },
+  "youtube": {
+   "title": "Is the witch of Agnesi a bell curve? Listen.",
+   "description": "Is the witch of Agnesi a bell curve? Listen.\n\nMaria Agnesi studied y = 1/(1 + x²) in 1748; a mistranslation of 'versiera' turned it into 'witch'. Near the top it looks like the bell curve, but its tails fall so slowly that its average does not exist: the two voices split far from the middle.\n\nFormula: y = 3/(1 + x²) (witch) vs y = 3e^(−x²/2.6) (bell)\nSeries: Daily new formulas\n\n#math #mathsounds #agnesi",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, witch of agnesi, cauchy distribution, bell curve, history of math"
+  },
+  "about": {
+   "title": "The Witch Is Not a Bell",
+   "math": "The witch of Agnesi y = 3/(1 + x²) and a bell curve y = 3e^(−x²/2.6) with the same height and almost the same width, drawn together from x = −3 to 3; each plays its own voice.",
+   "aha": "As a probability distribution the witch is the Cauchy distribution: its tails are so heavy that it has no mean and no variance, while the bell's tails vanish faster than any power.",
+   "sources": [
+    {
+     "label": "Maria Gaetana Agnesi, Instituzioni analitiche (1748)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Gosper Flowsnake · 2026-12-20",
+  "mode": "circle",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "visual": {
+   "aspect": "9:16"
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   }
+  },
+  "circle": {
+   "rule": "lsystem",
+   "lab": {
+    "lsystem": {
+     "curve": "gosper",
+     "steps": "0 1 2 3 4",
+     "every": 8,
+     "draw": 0.8,
+     "notes": 3
+    }
+   },
+   "look": {
+    "palette": "aurora",
+    "background": "#05060c",
+    "ambience": false,
+    "counter": false,
+    "sparks": false,
+    "trail": "lines",
+    "ringPulse": false,
+    "comet": false
+   },
+   "sound": {
+    "instrument": "church-organ",
+    "pitch": "angle",
+    "volume": 0.55,
+    "length": 0.8,
+    "drum": "off",
+    "maxRate": 10
+   },
+   "text": {
+    "formula": "A → A−B−−B+A++AA+B−,  B → +A−BB−−B−A++A+B",
+    "counter": "",
+    "show": "formula"
+   }
+  },
+  "hook": {
+   "text": "Seven copies of itself, again and again"
+  },
+  "youtube": {
+   "title": "What does the Gosper flowsnake sound like?",
+   "description": "What does the Gosper flowsnake sound like?\n\nBill Gosper's curve replaces every step with seven smaller steps. Repeat it and the line fills a region with a fractal coastline, and seven of those regions tile one bigger copy of themselves.\n\nFormula: A → A−B−−B+A++AA+B−, B → +A−BB−−B−A++A+B (60° turns)\nSeries: Daily new formulas\n\n#math #mathsounds #fractal",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, gosper curve, flowsnake, space filling curve, l-system"
+  },
+  "about": {
+   "title": "The Gosper Flowsnake",
+   "math": "An L-system with turns of 60°: A → A−B−−B+A++AA+B−, B → +A−BB−−B−A++A+B, rewritten 0 to 4 times, one rewrite every 8 beats; the pen's height plays the notes.",
+   "aha": "Each step is √7 times smaller than the one before, so the curve fills its 'Gosper island' completely; the island's boundary is itself a fractal of dimension ≈ 1.13.",
+   "sources": [
+    {
+     "label": "Bill Gosper (1973); M. Gardner, Scientific American, Dec. 1976",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
