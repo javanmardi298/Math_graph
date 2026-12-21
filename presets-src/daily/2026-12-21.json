@@ -1,0 +1,622 @@
+[
+ {
+  "name": "The Tusi Couple · 2026-12-21",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "layers": [
+   {
+    "name": "Dot 1",
+    "type": "parametric",
+    "exprs": {
+     "x": "1.000000*cos(s - 0.000000)",
+     "y": "0.000000*cos(s - 0.000000)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#ff595e",
+    "color2": "#ff595e",
+    "wave": "glass-pad",
+    "volume": 0.42,
+    "octave": 0,
+    "harmony": "off",
+    "pan": -0.8,
+    "zMap": "none",
+    "caption": "dot k:  x = cos φₖ · cos(t − φₖ),  y = sin φₖ · cos(t − φₖ)"
+   },
+   {
+    "name": "Dot 2",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.923880*cos(s - 0.392699)",
+     "y": "0.382683*cos(s - 0.392699)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#ff924c",
+    "color2": "#ff924c",
+    "wave": "glass-pad",
+    "volume": 0.12,
+    "octave": 0,
+    "harmony": "off",
+    "pan": -0.6,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Dot 3",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.707107*cos(s - 0.785398)",
+     "y": "0.707107*cos(s - 0.785398)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#ffca3a",
+    "color2": "#ffca3a",
+    "wave": "glass-pad",
+    "volume": 0.12,
+    "octave": 0,
+    "harmony": "off",
+    "pan": -0.4,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Dot 4",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.382683*cos(s - 1.178097)",
+     "y": "0.923880*cos(s - 1.178097)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#8ac926",
+    "color2": "#8ac926",
+    "wave": "glass-pad",
+    "volume": 0.12,
+    "octave": 0,
+    "harmony": "off",
+    "pan": -0.2,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Dot 5",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.000000*cos(s - 1.570796)",
+     "y": "1.000000*cos(s - 1.570796)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#52a675",
+    "color2": "#52a675",
+    "wave": "glass-pad",
+    "volume": 0.42,
+    "octave": 1,
+    "harmony": "off",
+    "pan": 0.0,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Dot 6",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.382683*cos(s - 1.963495)",
+     "y": "0.923880*cos(s - 1.963495)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#1982c4",
+    "color2": "#1982c4",
+    "wave": "glass-pad",
+    "volume": 0.12,
+    "octave": 1,
+    "harmony": "off",
+    "pan": 0.2,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Dot 7",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.707107*cos(s - 2.356194)",
+     "y": "0.707107*cos(s - 2.356194)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#4267ac",
+    "color2": "#4267ac",
+    "wave": "glass-pad",
+    "volume": 0.12,
+    "octave": 1,
+    "harmony": "off",
+    "pan": 0.4,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Dot 8",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.923880*cos(s - 2.748894)",
+     "y": "0.382683*cos(s - 2.748894)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.699
+    },
+    "samples": 4000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#6a4c93",
+    "color2": "#6a4c93",
+    "wave": "glass-pad",
+    "volume": 0.12,
+    "octave": 1,
+    "harmony": "off",
+    "pan": 0.6,
+    "zMap": "none",
+    "caption": "-"
+   },
+   {
+    "name": "Rolling circle",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.5*cos(1.25663*t) + 0.5*cos(s)",
+     "y": "0.5*sin(1.25663*t) + 0.5*sin(s)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 94.25
+    },
+    "samples": 3000,
+    "width": 1.6,
+    "colorMode": "solid",
+    "color": "#e9ecef",
+    "color2": "#e9ecef",
+    "wave": "glass-pad",
+    "volume": 0.0001,
+    "zMap": "none",
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 26,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 6,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Every dot moves in a straight line"
+  },
+  "youtube": {
+   "title": "Eight dots in straight lines make a rolling circle?",
+   "description": "Eight dots in straight lines make a rolling circle?\n\nEach dot only slides back and forth on its own straight line. Shift each one's timing by its angle and together they form a circle rolling inside a circle twice its size: the Tusi couple, found by Nasir al-Din al-Tusi in 1247 to model planets without leaving circular motion.\n\nFormula: dot k: x = cos φₖ cos(t − φₖ), y = sin φₖ cos(t − φₖ), φₖ = kπ/8\nSeries: Daily new formulas\n\n#math #mathsounds #tusicouple",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, tusi couple, nasir al-din tusi, optical illusion, history of math"
+  },
+  "about": {
+   "title": "The Tusi Couple",
+   "math": "Eight dots, dot k on the line at angle φₖ = kπ/8 through the centre: x = cos φₖ cos(t − φₖ), y = sin φₖ cos(t − φₖ). All eight lie on one small circle that rolls inside the unit circle.",
+   "aha": "A circle rolling inside one twice its size: every point of it moves in a straight line. Copernicus used the same construction three centuries later.",
+   "sources": [
+    {
+     "label": "Nasir al-Din al-Tusi, Tahrir al-Majisti (1247)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Catalan's Arches · 2026-12-21",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -11,
+   "xMax": 11,
+   "yMin": -11,
+   "yMax": 11
+  },
+  "layers": [
+   {
+    "name": "Catalan surface",
+    "type": "psurface",
+    "exprs": {
+     "x": "u - sin(u)*cosh(v) - 3.1416",
+     "y": "1 - cos(u)*cosh(v)",
+     "z": "4*sin(u/2)*sinh(v/2)",
+     "pv": "1.1*sin(1.5*u)"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2832
+    },
+    "surf": {
+     "vMin": -1.6,
+     "vMax": 1.6,
+     "nu": 160,
+     "nv": 40,
+     "solid": 0.14,
+     "wire": 0.4
+    },
+    "samples": 5000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#ffe5ec",
+    "color2": "#ff8fa3",
+    "wave": "strings",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "x = u − sin u cosh v,  y = 1 − cos u cosh v,  z = 4 sin(u/2) sinh(v/2)"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.28,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 20,
+    "smoothing": 0.25,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.015
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.5,
+   "fov": 42
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 8,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "A soap film hung on a cycloid"
+  },
+  "youtube": {
+   "title": "What does Catalan's minimal surface sound like?",
+   "description": "What does Catalan's minimal surface sound like?\n\nEugène Catalan (1855) found a soap-film surface that contains a cycloid, the curve a point on a rolling wheel draws, as a straight-down slice. The result is a row of arches with zero mean curvature everywhere.\n\nFormula: x = u − sin u cosh v, y = 1 − cos u cosh v, z = 4 sin(u/2) sinh(v/2)\nSeries: Daily new formulas\n\n#math #mathsounds #minimalsurface",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, catalan surface, minimal surface, cycloid, differential geometry"
+  },
+  "about": {
+   "title": "Catalan's Minimal Surface",
+   "math": "x = u − sin u cosh v, y = 1 − cos u cosh v, z = 4 sin(u/2) sinh(v/2) for u from 0 to 2π (one arch) and v from −1.6 to 1.6. The pen wiggles along it (v = 1.1 sin 1.5u); height is the pitch, depth pans.",
+   "aha": "At v = 0 the surface is exactly the cycloid x = u − sin u, y = 1 − cos u, and every vertical slice through the middle of an arch is a straight line.",
+   "sources": [
+    {
+     "label": "E. Catalan, 1855",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Arrowhead That Draws a Triangle · 2026-12-21",
+  "mode": "circle",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "visual": {
+   "aspect": "9:16"
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 1,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3600,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   }
+  },
+  "circle": {
+   "rule": "lsystem",
+   "lab": {
+    "lsystem": {
+     "curve": "arrowhead",
+     "steps": "1 2 3 4 5 6",
+     "every": 7,
+     "draw": 0.8,
+     "notes": 3
+    }
+   },
+   "look": {
+    "palette": "sunset",
+    "background": "#05060c",
+    "ambience": false,
+    "counter": false,
+    "sparks": false,
+    "trail": "lines",
+    "ringPulse": false,
+    "comet": false
+   },
+   "sound": {
+    "instrument": "flute-breath",
+    "pitch": "angle",
+    "volume": 0.6,
+    "length": 0.8,
+    "drum": "off",
+    "maxRate": 10
+   },
+   "text": {
+    "formula": "A → B−A−B,   B → A+B+A   (60° turns)",
+    "counter": "",
+    "show": "formula"
+   }
+  },
+  "hook": {
+   "text": "One unbroken line draws a triangle full of holes"
+  },
+  "youtube": {
+   "title": "Can one unbroken line draw the Sierpiński triangle?",
+   "description": "Can one unbroken line draw the Sierpiński triangle?\n\nReplace every step with three smaller steps that zig-zag at 60°, again and again. The line never crosses itself and never lifts the pen, yet after a few rounds it traces the Sierpiński triangle, holes and all.\n\nFormula: A → B−A−B, B → A+B+A (60° turns)\nSeries: Daily new formulas\n\n#math #mathsounds #fractal",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, sierpinski arrowhead, sierpinski triangle, l-system, fractal curve"
+  },
+  "about": {
+   "title": "The Sierpiński Arrowhead Curve",
+   "math": "An L-system with turns of 60°: A → B−A−B, B → A+B+A, rewritten 1 to 6 times, one rewrite every 7 beats; the pen's height plays the notes.",
+   "aha": "Each round triples the number of steps and halves their length, so the curve's length grows as (3/2)ⁿ forever while it stays inside one triangle: dimension log 3 / log 2 ≈ 1.585.",
+   "sources": [
+    {
+     "label": "Wacław Sierpiński (1915); arrowhead curve, Mandelbrot, The Fractal Geometry of Nature (1982)",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
