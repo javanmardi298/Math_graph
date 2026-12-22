@@ -1,0 +1,475 @@
+[
+ {
+  "name": "The Rucklidge Attractor · 2026-12-22",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -18,
+   "xMax": 18,
+   "yMin": -18,
+   "yMax": 18
+  },
+  "layers": [
+   {
+    "name": "Rucklidge",
+    "type": "ode",
+    "exprs": {
+     "x": "-2*x + 6.7*y - y*z",
+     "y": "x",
+     "z": "-z + y^2"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 1,
+     "y0": 0,
+     "z0": 4.5,
+     "dt": 0.01,
+     "skip": 400,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 7,
+     "up": "z",
+     "alpha": 0.35
+    },
+    "samples": 9000,
+    "width": 2.2,
+    "colorMode": "gradient",
+    "color": "#64dfdf",
+    "color2": "#f72585",
+    "wave": "supersaw",
+    "volume": 0.55,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "x′ = −2x + 6.7y − yz,   y′ = x,   z′ = −z + y²"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.4,
+    "threshold": 0.2
+   },
+   "trail": {
+    "enabled": true,
+    "count": 140,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2,
+   "fog": {
+    "enabled": true,
+    "density": 0.01
+   }
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3400,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Left wing or right wing? Nobody can say."
+  },
+  "youtube": {
+   "title": "What does the Rucklidge attractor sound like?",
+   "description": "What does the Rucklidge attractor sound like?\n\nAlastair Rucklidge wrote these three equations in 1992 for convection in a fluid layer with a magnetic field. The path circles one wing, then jumps to the other; the rule is exact, yet the order of the jumps cannot be predicted far ahead.\n\nFormula: x′ = −2x + 6.7y − yz, y′ = x, z′ = −z + y²\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, rucklidge attractor, strange attractor, chaos theory, convection"
+  },
+  "about": {
+   "title": "The Rucklidge Attractor",
+   "math": "x′ = −κx + λy − yz, y′ = x, z′ = −z + y² with κ = 2, λ = 6.7, solved step by step (Runge–Kutta); z is drawn upright. Height is the pitch, depth pans.",
+   "aha": "Swap (x, y) for (−x, −y) and the equations stay the same: that is why the two wings mirror each other, as in the Lorenz attractor.",
+   "sources": [
+    {
+     "label": "A. M. Rucklidge, Chaos in models of double convection, J. Fluid Mech. 237 (1992)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Curve of the Stubborn Dog · 2026-12-22",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.1,
+   "xMax": 2.05,
+   "yMin": -1.5,
+   "yMax": 4.1
+  },
+  "layers": [
+   {
+    "name": "Tractrix",
+    "type": "parametric",
+    "exprs": {
+     "x": "1/cosh(s)",
+     "y": "s - tanh(s)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 3.6
+    },
+    "samples": 2400,
+    "width": 4,
+    "colorMode": "gradient",
+    "color": "#ffb703",
+    "color2": "#fb8500",
+    "wave": "ney",
+    "volume": 0.8,
+    "harmony": "octave",
+    "detune": 5,
+    "pan": 0.4,
+    "zMap": "none",
+    "caption": "dog:  (1/cosh t,  t − tanh t)"
+   },
+   {
+    "name": "The walker",
+    "type": "parametric",
+    "exprs": {
+     "x": "0",
+     "y": "s",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 3.6
+    },
+    "samples": 600,
+    "width": 2,
+    "colorMode": "solid",
+    "color": "#8ecae6",
+    "color2": "#8ecae6",
+    "wave": "warm-pad",
+    "volume": 0.4,
+    "octave": -1,
+    "pan": -0.4,
+    "zMap": "none",
+    "caption": "walker:  (0, t)"
+   },
+   {
+    "name": "The leash",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.5 + 0.5*tri(s))/cosh(0.12*t)",
+     "y": "0.12*t - (0.5 + 0.5*tri(s))*tanh(0.12*t)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 60
+    },
+    "samples": 2400,
+    "width": 1.8,
+    "colorMode": "solid",
+    "color": "#ffffff",
+    "color2": "#ffffff",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "zMap": "none",
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.4,
+    "threshold": 0.2
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3400,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Walk straight. What path does the dog take?"
+  },
+  "youtube": {
+   "title": "What curve does a stubborn dog on a leash draw?",
+   "description": "What curve does a stubborn dog on a leash draw?\n\nYou walk in a straight line; the dog leans back and is dragged behind on a tight leash. Its path is the tractrix: the leash always touches the curve as a tangent, and the dog gets ever closer to your line without reaching it.\n\nFormula: x = 1/cosh t, y = t − tanh t\nSeries: Daily new formulas\n\n#math #mathsounds #tractrix",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, tractrix, pursuit curve, hyperbolic functions, calculus"
+  },
+  "about": {
+   "title": "The Tractrix",
+   "math": "The walker goes up the line x = 0 at height t; the dog is at (1/cosh t, t − tanh t). The leash between them always has length 1 and is always tangent to the dog's path.",
+   "aha": "Spin the tractrix round the walker's line and you get the pseudosphere, a surface of constant negative curvature.",
+   "sources": [
+    {
+     "label": "Posed by Claude Perrault with a pocket watch on a chain; studied by Huygens (1692)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Where Is the Hill Steepest? · 2026-12-22",
+  "mode": "circle",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "visual": {
+   "aspect": "9:16"
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3400,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   }
+  },
+  "circle": {
+   "rule": "derivgraph",
+   "lab": {
+    "derivgraph": {
+     "f": "exp(-x^2/2)",
+     "xmin": -3.2,
+     "xmax": 3.2,
+     "period": 15,
+     "second": true,
+     "tangent": true,
+     "textF": "f(x) = e^(−x²/2)",
+     "textD": "f′ = −x·f,   f″ = (x² − 1)·f",
+     "title": "",
+     "notes": 3
+    }
+   },
+   "look": {
+    "palette": "candy",
+    "background": "#05060c",
+    "ambience": false,
+    "counter": false,
+    "sparks": false,
+    "trail": "lines",
+    "ringPulse": false,
+    "comet": false
+   },
+   "sound": {
+    "instrument": "choir",
+    "pitch": "angle",
+    "volume": 0.65,
+    "length": 0.9,
+    "drum": "off",
+    "maxRate": 10
+   },
+   "text": {
+    "formula": "f(x) = e^(−x²/2)",
+    "counter": "",
+    "show": "formula"
+   }
+  },
+  "hook": {
+   "text": "Where is the bell curve steepest?"
+  },
+  "youtube": {
+   "title": "Where is the bell curve steepest?",
+   "description": "Where is the bell curve steepest?\n\nNot halfway down: exactly at x = −1 and x = 1, one standard deviation from the middle. There the slope below reaches its peak and its valley, and the second derivative crosses zero.\n\nFormula: f(x) = e^(−x²/2), f′ = −x f, f″ = (x² − 1) f\nSeries: Daily new formulas\n\n#math #mathsounds #calculus",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, bell curve, derivative, inflection point, standard deviation"
+  },
+  "about": {
+   "title": "The Steepest Point of the Bell Curve",
+   "math": "f(x) = e^(−x²/2) with its first and second derivative underneath, f′ = −x·f and f″ = (x² − 1)·f. One point runs along all three graphs; the notes follow the slope.",
+   "aha": "f″ = 0 exactly where x² = 1: the inflection points of the bell curve sit one standard deviation from the mean.",
+   "sources": []
+  }
+ }
+]
