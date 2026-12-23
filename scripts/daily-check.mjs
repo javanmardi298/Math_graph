@@ -98,22 +98,20 @@ async function stills(day) {
   const browser = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   try {
     for (let i = 0; i < 60; i++) { try { if ((await fetch(`http://localhost:${PORT}/`)).ok) break; } catch { /* starting */ } await new Promise((ok) => setTimeout(ok, 500)); }
-    const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
-    page.on('pageerror', (e) => console.log('  page error:', e.message));
-    await page.goto(`http://localhost:${PORT}/`);
-    await page.waitForFunction(() => window.mmv, null, { timeout: 30000 });
-    for (const [i, p] of day.entries()) {
+    // one page per preset, all at once: each draws its own stills
+    await Promise.all(day.map(async (p, i) => {
+      const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
+      page.on('pageerror', (e) => console.log(`  page error (${p.name}):`, e.message));
+      await page.goto(`http://localhost:${PORT}/`);
+      await page.waitForFunction(() => window.mmv, null, { timeout: 60000 });
       const shots = await page.evaluate(async (p) => {
         const m = window.mmv; m.load(p);
         const D = m.get('transport.duration');
         return [0.2, 0.55, 0.95].map((k) => m.renderStill(D * k, { width: 540, height: 960, lead: 1 }));
       }, p);
-      for (const [j, s] of shots.entries()) {
-        const f = join(out, `${i + 1}-${j + 1}.png`);
-        await writeFile(f, Buffer.from(s.split(',')[1], 'base64'));
-      }
+      for (const [j, s] of shots.entries()) await writeFile(join(out, `${i + 1}-${j + 1}.png`), Buffer.from(s.split(',')[1], 'base64'));
       console.log(`  stills: ${join(out, `${i + 1}-*.png`)}`);
-    }
+    }));
   } finally {
     await browser.close();
     server.kill();

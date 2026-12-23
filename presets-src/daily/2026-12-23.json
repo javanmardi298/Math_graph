@@ -1,0 +1,450 @@
+[
+ {
+  "name": "The Spiral Tree · 2026-12-23",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -3.4,
+   "xMax": 3.4,
+   "yMin": -3.4,
+   "yMax": 3.4
+  },
+  "layers": [
+   {
+    "name": "Conical spiral",
+    "type": "parametric",
+    "exprs": {
+     "x": "1.25*(1 - s/75.4)*(1 + 0.05*sin(9.3*s))*cos(s)",
+     "y": "-1.15 + 2.9*s/75.4",
+     "z": "1.25*(1 - s/75.4)*(1 + 0.05*sin(9.3*s))*sin(s)"
+    },
+    "range": {
+     "min": 0,
+     "max": 75.4
+    },
+    "samples": 9000,
+    "width": 3,
+    "colorMode": "gradient",
+    "color": "#2dc653",
+    "color2": "#ffe066",
+    "wave": "glass-pad",
+    "volume": 0.8,
+    "harmony": "fifth",
+    "detune": 6,
+    "pan": 0,
+    "zMap": "pan",
+    "caption": "r = 1 − t,  height = t,  12 turns"
+   },
+   {
+    "name": "Star",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.045*(4*sin(s) - sin(4*s))",
+     "y": "1.93 + 0.045*(4*cos(s) + cos(4*s))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 94.25
+    },
+    "samples": 3000,
+    "width": 2.4,
+    "colorMode": "solid",
+    "color": "#ffd60a",
+    "color2": "#ffd60a",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "zMap": "none",
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.45,
+    "radius": 0.4,
+    "threshold": 0.18
+   },
+   "trail": {
+    "enabled": true,
+    "count": 160,
+    "size": 4
+   },
+   "marker": {
+    "shape": "star",
+    "size": 24,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "stars",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.7,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 7,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "One line. No branches. Still a tree."
+  },
+  "youtube": {
+   "title": "Can one single line draw a Christmas tree?",
+   "description": "Can one single line draw a Christmas tree?\n\nWalk round a pole, climb at a steady rate and step inwards at a steady rate. From the side it is a tree; from above it is a flat Archimedean spiral with evenly spaced rings.\n\nFormula: x = (1 − t) cos(24πt), z = (1 − t) sin(24πt), height = t\nSeries: Daily new formulas\n\n#math #mathsounds #christmas",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, conical spiral, archimedean spiral, christmas math, 3d curve"
+  },
+  "about": {
+   "title": "The Spiral Tree (conical spiral)",
+   "math": "Twelve turns of a spiral on a cone: the radius shrinks and the height grows at a constant rate, with a small ripple of 5 % for the garland. The star on top is a five-cusped hypocycloid. Height is the pitch, so the melody climbs; depth pans.",
+   "aha": "Seen from above, the same curve is an Archimedean spiral: every ring is the same distance from the next.",
+   "sources": []
+  }
+ },
+ {
+  "name": "The Chaotic Snowflake · 2026-12-23",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.3,
+   "xMax": 1.3,
+   "yMin": -2.31,
+   "yMax": 2.31
+  },
+  "rhythm": {
+   "enabled": true,
+   "division": "1/8",
+   "gate": 0.9,
+   "swing": 0,
+   "showGrid": false
+  },
+  "layers": [
+   {
+    "name": "Symmetric icon",
+    "type": "map",
+    "exprs": {
+     "x": "(-2.7 + 5*hypot(x,y)^2 + 1.5*hypot(x,y)^6*cos(6*atan2(y,x)))*x + hypot(x,y)^5*cos(5*atan2(y,x))",
+     "y": "(-2.7 + 5*hypot(x,y)^2 + 1.5*hypot(x,y)^6*cos(6*atan2(y,x)))*y - hypot(x,y)^5*sin(5*atan2(y,x))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "sim": {
+     "x0": 0.1,
+     "y0": 0.05,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 100,
+     "scale": 1.4,
+     "cx": 0,
+     "cy": -0.15,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.8
+    },
+    "samples": 60000,
+    "width": 1.8,
+    "colorMode": "gradient",
+    "color": "#e0fbfc",
+    "color2": "#4895ef",
+    "wave": "strings-bowed",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 6,
+    "pan": -0.15,
+    "zMap": "none",
+    "caption": "z ← (λ + α|z|² + β Re z⁶) z + γ z̄⁵"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5a6380",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.35,
+    "radius": 0.35,
+    "threshold": 0.25
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 12,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "backdropMotion": "drift",
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.12,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Pure chaos draws a perfect snowflake"
+  },
+  "youtube": {
+   "title": "Can chaos draw a perfect snowflake?",
+   "description": "Can chaos draw a perfect snowflake?\n\nEach point jumps unpredictably, but the rule itself does not change when you turn it by 60°. After thousands of jumps the cloud shows the hidden order: six identical arms.\n\nFormula: z ← (λ + α|z|² + β Re z⁶) z + γ z̄⁵, λ = −2.7, α = 5, β = 1.5, γ = 1\nSeries: Daily new formulas\n\n#math #mathsounds #snowflake",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, symmetric chaos, symmetric icon, strange attractor, snowflake math"
+  },
+  "about": {
+   "title": "The Chaotic Snowflake (a symmetric icon)",
+   "math": "z ← (−2.7 + 5|z|² + 1.5 Re z⁶) z + z̄⁵ from z = 0.1 + 0.05i. Every point is drawn; on each eighth note the pen's height is the pitch.",
+   "aha": "The rule commutes with rotations by 60° and with mirror images, so the attractor inherits the symmetry even though no single orbit step shows it.",
+   "sources": [
+    {
+     "label": "M. Field & M. Golubitsky, Symmetry in Chaos (1992)",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Why a Clarinet Sounds Hollow · 2026-12-23",
+  "mode": "circle",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "visual": {
+   "aspect": "9:16"
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 0,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 40,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "delay": {
+    "time": 0.375,
+    "feedback": 0.36,
+    "mix": 0.26,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.32
+   },
+   "reverb": {
+    "decay": 4,
+    "mix": 0.34,
+    "tone": 0.6,
+    "preDelay": 0.02
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 3200,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   }
+  },
+  "circle": {
+   "rule": "string",
+   "lab": {
+    "string": {
+     "modes": "1 3 5 7",
+     "every": 10,
+     "formula": "cos(n*pi*x/2)*cos(2.5*n*t)",
+     "amp": 0.7,
+     "base": 36,
+     "labels": false
+    }
+   },
+   "look": {
+    "palette": "gold",
+    "background": "#05060c",
+    "ambience": false,
+    "counter": false,
+    "sparks": false,
+    "trail": "lines",
+    "ringPulse": false,
+    "comet": false
+   },
+   "sound": {
+    "instrument": "square",
+    "pitch": "angle",
+    "volume": 0.5,
+    "length": 2.4,
+    "drum": "off",
+    "maxRate": 8
+   },
+   "text": {
+    "formula": "p = cos(nπx/2) cos(nωt),   n = 1, 3, 5, 7",
+    "counter": "",
+    "show": "formula"
+   }
+  },
+  "hook": {
+   "text": "Close one end of a pipe. Half the notes vanish."
+  },
+  "youtube": {
+   "title": "Why does a clarinet sound hollow?",
+   "description": "Why does a clarinet sound hollow?\n\nA clarinet is closed at the reed and open at the bell. The pressure must swing freely at the closed end and stay still at the open one, and only the odd harmonics 1, 3, 5, 7 fit. A flute, open at both ends, has them all.\n\nFormula: p(x, t) = cos(nπx/2) cos(nωt), n = 1, 3, 5, 7\nSeries: Daily new formulas\n\n#math #mathsounds #acoustics",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, clarinet, harmonics, standing waves, physics of music"
+  },
+  "about": {
+   "title": "The Pipe Closed at One End",
+   "math": "Pressure waves cos(nπx/2)·cos(nωt) in a pipe closed on the left (x = 0) and open on the right (x = 1), for n = 1, 3, 5, 7 in turn; each plays its own harmonic of C2.",
+   "aha": "The third harmonic is an octave and a fifth up: that is why a clarinet overblows to the twelfth while a flute jumps an octave.",
+   "sources": [
+    {
+     "label": "An ideal cylinder; a real clarinet has weak even harmonics too",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
