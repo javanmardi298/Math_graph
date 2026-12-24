@@ -17,7 +17,7 @@ import { tryCompile } from '../math/parser.js';
 
 export const COORDS = { off: 'Off', cartesian: 'Graph paper (x, y)', polar: 'Polar (r, θ)', complex: 'Complex plane', triangular: 'Triangular (60°)', parabolic: 'Parabolic', field: 'Direction field', sphere: 'Sphere (3D)' };
 /** strength 0 … 1; step 0 = automatic; floor and size (3D): height of the floor and half its width, 0 size = from the view. */
-export const COORDS_DEFAULTS = { type: 'off', strength: 0.6, labels: true, step: 0, fx: '', fy: '', floor: null, size: 0 };
+export const COORDS_DEFAULTS = { type: 'off', strength: 0.6, labels: true, step: 0, fx: '', fy: '', names: '', floor: null, size: 0 };
 
 const TAU = Math.PI * 2;
 export function niceStep(span, target = 8) {
@@ -47,6 +47,7 @@ export function planeCoords(type, box, o = {}) {
   const each = (lo, hi, s, fn) => { const a = Math.ceil(lo / s - 1e-9), b = Math.floor(hi / s + 1e-9); if (b - a < 2000) for (let i = a; i <= b; i++) fn(i * s, i); };
   const circle = (arr, r) => { const n = 180; for (let i = 0; i < n; i++) { const a = (i / n) * TAU, b = ((i + 1) / n) * TAU; put(arr, r * Math.cos(a), r * Math.sin(a), r * Math.cos(b), r * Math.sin(b)); } };
   const axes = (names = ['', '']) => {
+    if (o.names) names = String(o.names).split(',').map((s) => s.trim()); // e.g. 'w, v'
     const tick = step * 0.09;
     put(out.axes, x0, 0, x1, 0, 0, y0, 0, y1);
     each(x0, x1, step, (x) => put(out.axes, x, -tick, x, tick));

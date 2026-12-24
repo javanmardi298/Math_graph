@@ -27,7 +27,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hyl0",
+          "id": "Lmy1ypagj0",
           "name": "Layer 355",
           "enabled": true,
           "type": "function",
@@ -65,6 +65,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -157,6 +169,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -221,6 +244,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -691,7 +718,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hyl0",
+          "id": "Lmy1ypagj0",
           "name": "Layer 357",
           "enabled": true,
           "type": "function",
@@ -729,6 +756,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -821,6 +860,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -885,6 +935,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -1358,7 +1412,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hyl0",
+          "id": "Lmy1ypagj0",
           "name": "Layer 359",
           "enabled": true,
           "type": "function",
@@ -1396,6 +1450,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1488,6 +1554,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -1552,6 +1629,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,

@@ -1,0 +1,599 @@
+[
+ {
+  "name": "The Curve That Cuts Angles in Three · 2026-12-24",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.5,
+   "xMax": 3.6,
+   "yMin": -4.4,
+   "yMax": 3.6
+  },
+  "layers": [
+   {
+    "name": "Trisectrix",
+    "type": "parametric",
+    "exprs": {
+     "x": "3 - 4*sin(s)^2",
+     "y": "(3 - 4*sin(s)^2)*tan(s)",
+     "z": "0"
+    },
+    "range": {
+     "min": -1.27,
+     "max": 1.27
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 2400,
+    "width": 4.5,
+    "colorMode": "gradient",
+    "color": "#ff9e00",
+    "color2": "#ff4d8d",
+    "wave": "theremin",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell"
+    },
+    "caption": "x = 3 − 4 sin²φ,   y = x tan φ"
+   },
+   {
+    "name": "Ray at angle φ",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.5 + 0.5*tri(s))*(3 - 4*sin(0.08467*t - 1.27)^2)",
+     "y": "(0.5 + 0.5*tri(s))*(3 - 4*sin(0.08467*t - 1.27)^2)*tan(0.08467*t - 1.27)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 60
+    },
+    "zMap": "none",
+    "pan": 0,
+    "color": "#7ae582",
+    "color2": "#7ae582",
+    "samples": 2400,
+    "width": 1.8,
+    "colorMode": "solid",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Ray at angle 3φ",
+    "type": "parametric",
+    "exprs": {
+     "x": "2 + (0.5 + 0.5*tri(s))*((3 - 4*sin(0.08467*t - 1.27)^2) - 2)",
+     "y": "(0.5 + 0.5*tri(s))*(3 - 4*sin(0.08467*t - 1.27)^2)*tan(0.08467*t - 1.27)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 60
+    },
+    "zMap": "none",
+    "pan": 0,
+    "color": "#ffffff",
+    "color2": "#ffffff",
+    "samples": 2400,
+    "width": 1.8,
+    "colorMode": "solid",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#6f86c9",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "polar",
+    "strength": 0.5,
+    "step": 1
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.42,
+    "rate": 0.08
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Ruler and compass cannot do this. A curve can."
+  },
+  "youtube": {
+   "title": "Can one curve cut any angle into three equal parts?",
+   "description": "Can one curve cut any angle into three equal parts?\n\nYes. The white line from the point 2 makes three times the angle of the green line from the centre, and they always meet on this curve. With ruler and compass alone it cannot be done for every angle.\n\nFormula: x = 3 − 4 sin²φ, y = x tan φ (Maclaurin's trisectrix)\nSeries: Daily new formulas\n\n#math #mathsounds #geometry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, trisectrix of maclaurin, angle trisection, famous curves, geometry"
+  },
+  "about": {
+   "title": "The Trisectrix of Maclaurin",
+   "math": "Green line: from the origin at angle φ. White line: from the point (2, 0) at angle 3φ. The law of sines puts their meeting point at distance 2 sin 3φ / sin 2φ from the origin, which is the curve x = 3 − 4 sin²φ, y = x tan φ.",
+   "aha": "Draw any angle at the point (2, 0), see where its side meets the curve, and join that point to the origin: the new angle is one third.",
+   "sources": [
+    {
+     "label": "Colin Maclaurin studied it in 1742; Pierre Wantzel proved in 1837 that ruler and compass are not enough",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Seam of a Tennis Ball · 2026-12-24",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.1,
+   "xMax": 2.1,
+   "yMin": -2.35,
+   "yMax": 1.85
+  },
+  "layers": [
+   {
+    "name": "Seam",
+    "type": "parametric",
+    "exprs": {
+     "x": "(2*cos(s) + cos(3*s))/3",
+     "y": "(2*sqrt(2)/3)*sin(2*s)",
+     "z": "(2*sin(s) - sin(3*s))/3"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.28319
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 3000,
+    "width": 5,
+    "colorMode": "gradient",
+    "color": "#d9ff3f",
+    "color2": "#2ee6a6",
+    "wave": "flute-synth",
+    "volume": 0.7,
+    "harmony": "fifth",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "kalimba",
+     "vibrato": 0.3
+    },
+    "caption": "x = (2 cos s + cos 3s)/3\ny = (2√2/3) sin 2s\nz = (2 sin s − sin 3s)/3"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5f8f86",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "sphere",
+    "strength": 0.55,
+    "size": 0.995,
+    "floor": -1.01
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.9,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 7,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.42,
+    "rate": 0.06
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "One line splits a ball into two twins"
+  },
+  "youtube": {
+   "title": "What curve is the seam of a tennis ball?",
+   "description": "What curve is the seam of a tennis ball?\n\nOne closed line that never leaves the sphere and cuts it into two pieces of exactly the same shape and size. That is how two flat pieces of felt can cover a ball.\n\nFormula: x = (2 cos s + cos 3s)/3, y = (2√2/3) sin 2s, z = (2 sin s − sin 3s)/3\nSeries: Daily new formulas\n\n#math #mathsounds #geometry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, tennis ball curve, spherical curve, sphere, baseball seam"
+  },
+  "about": {
+   "title": "The Tennis Ball Curve",
+   "math": "With a = 2/3 and b = 1/3: x = a cos s + b cos 3s, z = a sin s − b sin 3s, y = 2√(ab) sin 2s. Squaring and adding gives (a + b)² = 1 for every s, so the curve lies on the unit sphere. Height is the pitch.",
+   "aha": "A quarter turn followed by a flip upside down maps the curve to itself and swaps the two pieces, so they have equal areas. A real ball's seam is a close relative of this formula, not exactly it.",
+   "sources": [
+    {
+     "label": "See also V. I. Arnold's tennis ball theorem: such a curve has at least four inflection points",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "How a Nerve Cell Fires · 2026-12-24",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.05,
+   "xMax": 2.35,
+   "yMin": -3.55,
+   "yMax": 2.75
+  },
+  "layers": [
+   {
+    "name": "Nerve cell",
+    "type": "ode",
+    "exprs": {
+     "x": "0.08*(y + 0.7 - 0.8*x)",
+     "y": "y - y^3/3 - x + 0.5",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": -0.12,
+     "y0": -0.75,
+     "z0": 0,
+     "dt": 0.0125,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 9000,
+    "width": 4.5,
+    "colorMode": "gradient",
+    "color": "#4cc9f0",
+    "color2": "#f72585",
+    "wave": "psy-lead",
+    "volume": 0.6,
+    "harmony": "octave",
+    "detune": 6,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "bend": 0.25
+    },
+    "caption": "v′ = v − v³/3 − w + 0.5\nw′ = 0.08 (v + 0.7 − 0.8 w)"
+   },
+   {
+    "name": "Another start",
+    "type": "ode",
+    "exprs": {
+     "x": "0.08*(y + 0.7 - 0.8*x)",
+     "y": "y - y^3/3 - x + 0.5",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": 2.1,
+     "y0": 0.6,
+     "z0": 0,
+     "dt": 0.0125,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 9000,
+    "width": 2,
+    "colorMode": "solid",
+    "color": "#ffd166",
+    "color2": "#ffd166",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5b6fae",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "field",
+    "strength": 0.55,
+    "names": "w, v"
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.42,
+    "rate": 0.1
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "This is a nerve cell. It cannot stay quiet."
+  },
+  "youtube": {
+   "title": "What does a firing nerve cell look like as a formula?",
+   "description": "What does a firing nerve cell look like as a formula?\n\nThe voltage leaps up, slowly tires, crashes and recovers, again and again. Under this steady current almost every starting point ends on the same loop: the cell keeps firing in its own rhythm.\n\nFormula: v′ = v − v³/3 − w + 0.5, w′ = 0.08 (v + 0.7 − 0.8w) (FitzHugh–Nagumo)\nSeries: Daily new formulas\n\n#math #mathsounds #neuroscience",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, fitzhugh nagumo, neuron model, limit cycle, differential equations"
+  },
+  "about": {
+   "title": "The FitzHugh–Nagumo Neuron",
+   "math": "v (up) is the voltage of the cell, w (right) its slow recovery. The arrows show where the equations push every state. The path starts beside the resting point, which this current of 0.5 makes unstable, so it leaps away and falls into the loop. Height is the pitch: each spike is a leap in the melody.",
+   "aha": "Fast up, slow along, fast down, slow back: this kind of rhythm, a relaxation oscillation, also describes heartbeats and dripping taps in simple models.",
+   "sources": [
+    {
+     "label": "R. FitzHugh (1961); J. Nagumo et al. (1962), a simpler form of the Hodgkin–Huxley equations",
+     "url": ""
+    }
+   ]
+  }
+ }
+]

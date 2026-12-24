@@ -27,7 +27,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hxz0",
+          "id": "Lmy1ypafx0",
           "name": "Cardioid",
           "enabled": true,
           "type": "polar",
@@ -65,6 +65,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -157,6 +169,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -221,6 +244,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -478,7 +505,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafx0",
           "name": "Three-leaf Clover",
           "enabled": true,
           "type": "polar",
@@ -516,6 +543,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -608,6 +647,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -672,6 +722,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -929,7 +983,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafx0",
           "name": "Flower",
           "enabled": true,
           "type": "polar",
@@ -967,6 +1021,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1059,6 +1125,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -1123,6 +1200,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -1380,7 +1461,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafx0",
           "name": "Cardioid",
           "enabled": true,
           "type": "polar",
@@ -1418,6 +1499,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1510,6 +1603,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -1574,6 +1678,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -1831,7 +1939,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafx0",
           "name": "Infinity Sign",
           "enabled": true,
           "type": "parametric",
@@ -1869,6 +1977,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -1961,6 +2081,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -2025,6 +2156,10 @@
           "tremoloRate": 4,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -2282,7 +2417,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafx0",
           "name": "Spiral",
           "enabled": true,
           "type": "polar",
@@ -2320,6 +2455,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2412,6 +2559,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -2476,6 +2634,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -2733,7 +2895,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafx0",
           "name": "Spiral",
           "enabled": true,
           "type": "polar",
@@ -2771,6 +2933,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -2863,6 +3037,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -2927,6 +3112,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -3184,7 +3373,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafx0",
           "name": "Spiral",
           "enabled": true,
           "type": "polar",
@@ -3222,6 +3411,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3314,6 +3515,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -3378,6 +3590,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -3635,7 +3851,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafy0",
           "name": "Trefoil Knot",
           "enabled": true,
           "type": "parametric",
@@ -3673,6 +3889,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -3765,6 +3993,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -3829,6 +4068,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -4086,7 +4329,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy00",
+          "id": "Lmy1ypafy0",
           "name": "Infinity Sign",
           "enabled": true,
           "type": "parametric",
@@ -4124,6 +4367,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -4216,6 +4471,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -4280,6 +4546,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -4537,7 +4807,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Butterfly",
           "enabled": true,
           "type": "parametric",
@@ -4575,6 +4845,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -4667,6 +4949,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -4731,6 +5024,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -4988,7 +5285,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Spirograph",
           "enabled": true,
           "type": "parametric",
@@ -5026,6 +5323,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5118,6 +5427,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -5182,6 +5502,10 @@
           "tremoloRate": 5,
           "autopan": 0.5,
           "panRate": 0.5
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -5439,7 +5763,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Trefoil Knot",
           "enabled": true,
           "type": "parametric",
@@ -5477,6 +5801,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -5569,6 +5905,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -5633,6 +5980,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -5890,7 +6241,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Butterfly",
           "enabled": true,
           "type": "parametric",
@@ -5928,6 +6279,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -6020,6 +6383,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -6084,6 +6458,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -6341,7 +6719,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Spirograph",
           "enabled": true,
           "type": "parametric",
@@ -6379,6 +6757,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -6471,6 +6861,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -6535,6 +6936,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -6792,7 +7197,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Spirograph",
           "enabled": true,
           "type": "parametric",
@@ -6830,6 +7235,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -6922,6 +7339,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -6986,6 +7414,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -7243,7 +7675,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Star",
           "enabled": true,
           "type": "parametric",
@@ -7281,6 +7713,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7373,6 +7817,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -7437,6 +7892,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -7694,7 +8153,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Gear",
           "enabled": true,
           "type": "polar",
@@ -7732,6 +8191,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -7824,6 +8295,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -7888,6 +8370,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -8145,7 +8631,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Gear",
           "enabled": true,
           "type": "polar",
@@ -8183,6 +8669,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -8275,6 +8773,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -8339,6 +8848,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -8596,7 +9109,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Gear",
           "enabled": true,
           "type": "polar",
@@ -8634,6 +9147,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -8726,6 +9251,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -8790,6 +9326,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -9047,7 +9587,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Lissajous Knot",
           "enabled": true,
           "type": "parametric",
@@ -9085,6 +9625,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -9177,6 +9729,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -9241,6 +9804,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0.55,
@@ -9498,7 +10065,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Spiral",
           "enabled": true,
           "type": "polar",
@@ -9536,6 +10103,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -9628,6 +10207,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -9692,6 +10282,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -9949,7 +10543,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Crown",
           "enabled": true,
           "type": "polar",
@@ -9987,6 +10581,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -10079,6 +10685,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -10143,6 +10760,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -10400,7 +11021,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Three-leaf Clover",
           "enabled": true,
           "type": "polar",
@@ -10438,6 +11059,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -10530,6 +11163,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -10594,6 +11238,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -10851,7 +11499,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Flower",
           "enabled": true,
           "type": "polar",
@@ -10889,6 +11537,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -10981,6 +11641,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -11045,6 +11716,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -11302,7 +11977,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Heart",
           "enabled": true,
           "type": "parametric",
@@ -11340,6 +12015,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -11432,6 +12119,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -11496,6 +12194,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -11753,7 +12455,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy10",
+          "id": "Lmy1ypafy0",
           "name": "Flower",
           "enabled": true,
           "type": "polar",
@@ -11791,6 +12493,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -11883,6 +12597,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -11947,6 +12672,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -12204,7 +12933,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy20",
+          "id": "Lmy1ypafz0",
           "name": "Heart",
           "enabled": true,
           "type": "parametric",
@@ -12242,6 +12971,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -12334,6 +13075,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -12398,6 +13150,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -12655,7 +13411,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy20",
+          "id": "Lmy1ypafz0",
           "name": "Heart",
           "enabled": true,
           "type": "parametric",
@@ -12693,6 +13449,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -12785,6 +13553,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -12849,6 +13628,10 @@
           "tremoloRate": 6,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -13106,7 +13889,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy20",
+          "id": "Lmy1ypafz0",
           "name": "Looped Limaçon",
           "enabled": true,
           "type": "polar",
@@ -13144,6 +13927,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -13236,6 +14031,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -13300,6 +14106,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -13557,7 +14367,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy20",
+          "id": "Lmy1ypafz0",
           "name": "Infinity Sign",
           "enabled": true,
           "type": "parametric",
@@ -13595,6 +14405,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -13687,6 +14509,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -13751,6 +14584,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -14008,7 +14845,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy20",
+          "id": "Lmy1ypafz0",
           "name": "Heart",
           "enabled": true,
           "type": "parametric",
@@ -14046,6 +14883,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -14138,6 +14987,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -14202,6 +15062,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -14459,7 +15323,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy20",
+          "id": "Lmy1ypafz0",
           "name": "Cardioid",
           "enabled": true,
           "type": "polar",
@@ -14497,6 +15361,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -14589,6 +15465,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -14653,6 +15540,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -14910,7 +15801,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy20",
+          "id": "Lmy1ypafz0",
           "name": "Heart",
           "enabled": true,
           "type": "parametric",
@@ -14948,6 +15839,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -15040,6 +15943,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -15104,6 +16018,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -15361,7 +16279,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy30",
+          "id": "Lmy1ypafz0",
           "name": "Three-leaf Clover",
           "enabled": true,
           "type": "polar",
@@ -15399,6 +16317,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -15491,6 +16421,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -15555,6 +16496,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -15812,7 +16757,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy30",
+          "id": "Lmy1ypafz0",
           "name": "Heart",
           "enabled": true,
           "type": "parametric",
@@ -15850,6 +16795,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -15942,6 +16899,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -16006,6 +16974,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -16263,7 +17235,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy30",
+          "id": "Lmy1ypafz0",
           "name": "Flower",
           "enabled": true,
           "type": "polar",
@@ -16301,6 +17273,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -16393,6 +17377,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -16457,6 +17452,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -16714,7 +17713,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy30",
+          "id": "Lmy1ypafz0",
           "name": "Butterfly",
           "enabled": true,
           "type": "parametric",
@@ -16752,6 +17751,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -16844,6 +17855,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -16908,6 +17930,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -17165,7 +18191,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy30",
+          "id": "Lmy1ypafz0",
           "name": "Flower",
           "enabled": true,
           "type": "polar",
@@ -17203,6 +18229,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -17295,6 +18333,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -17359,6 +18408,10 @@
           "tremoloRate": 6,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -17616,7 +18669,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy30",
+          "id": "Lmy1ypafz0",
           "name": "Butterfly",
           "enabled": true,
           "type": "parametric",
@@ -17654,6 +18707,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -17746,6 +18811,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -17810,6 +18886,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -18067,7 +19147,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy30",
+          "id": "Lmy1ypafz0",
           "name": "Star",
           "enabled": true,
           "type": "parametric",
@@ -18105,6 +19185,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -18197,6 +19289,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -18261,6 +19364,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -18518,7 +19625,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypafz0",
           "name": "Gear",
           "enabled": true,
           "type": "polar",
@@ -18556,6 +19663,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -18648,6 +19767,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -18712,6 +19842,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -18969,7 +20103,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypafz0",
           "name": "Pretzel",
           "enabled": true,
           "type": "parametric",
@@ -19007,6 +20141,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -19099,6 +20245,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -19163,6 +20320,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -19420,7 +20581,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypafz0",
           "name": "Flower",
           "enabled": true,
           "type": "polar",
@@ -19458,6 +20619,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -19550,6 +20723,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -19614,6 +20798,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -19871,7 +21059,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypafz0",
           "name": "Heart",
           "enabled": true,
           "type": "parametric",
@@ -19909,6 +21097,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -20001,6 +21201,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -20065,6 +21276,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -20322,7 +21537,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypafz0",
           "name": "Lissajous Knot",
           "enabled": true,
           "type": "parametric",
@@ -20360,6 +21575,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -20452,6 +21679,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -20516,6 +21754,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -20773,7 +22015,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypafz0",
           "name": "Pretzel",
           "enabled": true,
           "type": "parametric",
@@ -20811,6 +22053,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -20903,6 +22157,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -20967,6 +22232,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -21224,7 +22493,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypag00",
           "name": "Lissajous Knot",
           "enabled": true,
           "type": "parametric",
@@ -21262,6 +22531,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -21354,6 +22635,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -21418,6 +22710,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -21675,7 +22971,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypag00",
           "name": "Golden Spiral",
           "enabled": true,
           "type": "polar",
@@ -21713,6 +23009,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -21805,6 +23113,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -21869,6 +23188,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
@@ -22126,7 +23449,7 @@
       },
       "layers": [
         {
-          "id": "Lmy0j7hy40",
+          "id": "Lmy1ypag00",
           "name": "Trefoil Knot",
           "enabled": true,
           "type": "parametric",
@@ -22164,6 +23487,18 @@
           "detune": 0,
           "zMap": "volume",
           "volExpr": "",
+          "motion": {
+            "on": false,
+            "bright": 0.7,
+            "loud": 0.35,
+            "pan": 0.8,
+            "bend": 0.4,
+            "vibrato": 0.4,
+            "sparks": 0.35,
+            "spark": "bell",
+            "sparkOctave": 1,
+            "sparkGap": 0.9
+          },
           "mute": false,
           "solo": false,
           "withPrev": false,
@@ -22256,6 +23591,17 @@
         },
         "tone": "off",
         "exposure": 1,
+        "coords": {
+          "type": "off",
+          "strength": 0.6,
+          "labels": true,
+          "step": 0,
+          "fx": "",
+          "fy": "",
+          "names": "",
+          "floor": null,
+          "size": 0
+        },
         "backdropMotion": "still",
         "loop": "off",
         "loopSecs": 2.5,
@@ -22320,6 +23666,10 @@
           "tremoloRate": 5,
           "autopan": 0,
           "panRate": 0.25
+        },
+        "trip": {
+          "amount": 0,
+          "rate": 0.09
         },
         "pump": {
           "amount": 0,
