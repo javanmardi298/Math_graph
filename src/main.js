@@ -658,7 +658,7 @@ store.on((path) => {
       break;
     case 'visual':
       viz.applySettings();
-      if (['background', 'gridColor', 'axesColor', 'showGrid', 'showAxes', 'showLabels'].includes(second)) viz.buildGrid();
+      if (['background', 'gridColor', 'axesColor', 'showGrid', 'showAxes', 'showLabels', 'coords'].includes(second)) viz.buildGrid();
       if (second === 'marker' && third === 'image') viz.setMarkerImage(store.state.visual.marker.image);
       if (second === 'aspect') applyStageAspect();
       if (second === 'drawMode') clock.snap = true;

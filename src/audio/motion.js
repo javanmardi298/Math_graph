@@ -13,7 +13,7 @@
 import { quantize, useCustomScale } from '../math/music.js';
 
 /** `on: false` leaves a layer exactly as it was. Amounts are 0 … 1. */
-export const MOTION_DEFAULTS = { on: false, bright: 0.7, loud: 0.35, pan: 0.8, bend: 0.4, vibrato: 0.4, sparks: 0.5, spark: 'bell', sparkOctave: 1, sparkGap: 0.3 };
+export const MOTION_DEFAULTS = { on: false, bright: 0.7, loud: 0.35, pan: 0.8, bend: 0.4, vibrato: 0.4, sparks: 0.35, spark: 'bell', sparkOctave: 1, sparkGap: 0.9 };
 
 const N = 1600;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));

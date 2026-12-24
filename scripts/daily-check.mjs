@@ -72,6 +72,12 @@ async function main() {
     if (!p.hook?.text) fail(p, 'no hook line (hook.text)');
     if (DATE >= '2026-12-24') { // the owner's rule from that day on: the movement makes the sound (AGENT_GUIDE section 12)
       if (!(p.audio?.trip?.amount > 0)) fail(p, 'audio.trip.amount is 0: the sound has to be psychedelic');
+      const loud = (p.layers || []).filter((l) => (l.volume ?? 0.6) > 0.01 && !l.mute);
+      if (p.audio?.trip?.amount > 0.5 || p.audio?.delay?.feedback > 0.45) fail(p, 'the sound is too busy: trip.amount at most 0.5, delay.feedback at most 0.45');
+      if (p.mode !== 'circle' && loud.length > 2) fail(p, 'more than two audible layers: too busy');
+      const co = p.mode === 'circle' ? p.circle?.look?.coords : p.visual?.coords;
+      if (!co?.type || co.type === 'off') fail(p, 'no coordinate background (visual.coords, or circle.look.coords)');
+      if (p.mode !== 'circle' && (p.visual?.backdrop ?? 'solid') !== 'solid') fail(p, 'visual.backdrop must be solid behind the coordinates');
       if (p.mode !== 'circle') for (const l of p.layers || []) if ((l.volume ?? 0.6) > 0.01 && !l.mute && !l.motion?.on) fail(p, `layer “${l.name}”: motion.on is off, the sound has to follow the movement`);
     }
     if (!p.youtube?.title || !p.youtube?.description || !p.youtube?.tags) fail(p, 'youtube title, description and tags are all needed');

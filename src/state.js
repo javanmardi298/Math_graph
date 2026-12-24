@@ -5,6 +5,7 @@
 
 import { applyShorts } from './shorts-prefs.js';
 import { defaultCircle } from './circle/sim.js';
+import { COORDS_DEFAULTS } from './render/coords.js';
 import { MOTION_DEFAULTS } from './audio/motion.js';
 import { asText } from './export/youtube.js';
 
@@ -118,6 +119,7 @@ export function defaultState() {
       backdrop: 'solid', backdropColor: '#4f6bff',
       fx: { style: 'off', tail: 0.3, offset: 3.2, strings: 90, stringAlpha: 0.16, hold: 2, intensity: 1, copies: 6 },
       tone: 'off', exposure: 1, // tone: soft = bright overlaps roll off instead of clipping to white
+      coords: { ...COORDS_DEFAULTS }, // coordinate background in the drawing's own units: graph paper, polar, complex plane … (render/coords.js)
       backdropMotion: 'still', // still | drift | spin | breathe | zoom (periodic over the video, loops stay seamless)
       // loop: off | wrap (a lit tail chases itself round a closed curve: start = end) | fade (fades in and out)
       loop: 'off', loopSecs: 2.5,

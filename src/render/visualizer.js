@@ -21,6 +21,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js';
 import { cameraMove } from '../camera-moves.js';
 import { paintBackdrop } from './backdrops.js';
+import { planeCoords, spaceCoords, placementOf } from './coords.js';
 import { FX_PARTS } from './fx-styles.js';
 
 const TRAIL_MAX = 400;
@@ -947,6 +948,7 @@ export class Visualizer {
     this.persp.aspect = this.aspect;
     this.persp.updateProjectionMatrix();
     this.fitOrtho(false);
+    if (this.state && (this.state.visual.coords?.type || 'off') !== 'off') this.buildGrid(); // it fills the frame
   }
 
   /** Fit the 2D camera to the view bounds (keeps user zoom unless reset). */
@@ -1097,6 +1099,7 @@ export class Visualizer {
     const is3d = mode === '3d';
     const sx = niceStep(xMax - xMin), sy = niceStep(yMax - yMin);
     const gridPts = [], axisPts = [];
+    this.buildCoords(is3d);
 
     if (v.showGrid) {
       if (!is3d) {
@@ -1169,6 +1172,53 @@ export class Visualizer {
     }
   }
 
+  /** The coordinate background (visual.coords), in graph units, over the whole frame. */
+  buildCoords(is3d) {
+    const { view, visual: v, params } = this.state, c = v.coords;
+    if (!c || !c.type || c.type === 'off' || (c.type === 'sphere' && !is3d)) return;
+    const { xMin, xMax, yMin, yMax } = view;
+    const cx = (xMin + xMax) / 2, cy = (yMin + yMax) / 2, flow = this.state.layers.find((l) => l.enabled && l.type === 'ode');
+    const o = { ...c, params, fx: c.fx || flow?.exprs.x, fy: c.fy || flow?.exprs.y };
+    // flows and maps are drawn scaled and shifted: work in the formula's own values, then place the lines like the drawing
+    const S = placementOf(this.state.layers.find((l) => l.enabled && (l.type === 'ode' || l.type === 'map'))), k0 = S.scale;
+    const up = S.up === 'z' ? S.cz : S.cy, my = S.up === 'z' ? S.cy : -S.cz;
+    let p, dim = 2;
+    if (is3d) {
+      const half = (yMax - yMin) / 2;
+      const size = c.size > 0 ? c.size : half * 0.6, floor = c.floor ?? cy - half * 0.5;
+      p = spaceCoords(c.type, { size: size / k0, floor: floor / k0 + up, top: (cy + half * 0.6) / k0 + up, mx: S.cx, my }, o);
+      dim = 3;
+      const place = (a, i) => { a[i] = (a[i] - S.cx) * k0; a[i + 1] = (a[i + 1] - up) * k0; a[i + 2] = (a[i + 2] + my) * k0; };
+      for (const a of [p.minor, p.major, p.axes]) for (let i = 0; i < a.length; i += 3) place(a, i);
+      for (const q of p.labels) { q.x = (q.x - S.cx) * k0; q.y = (q.y - up) * k0; q.z = (q.z + my) * k0; }
+    } else {
+      const hh = Math.max((yMax - yMin) / 2, (xMax - xMin) / 2 / this.aspect) * 1.12, hw = hh * this.aspect;
+      const box = (k) => ({ x0: (cx - hw * k) / k0 + S.cx, x1: (cx + hw * k) / k0 + S.cx, y0: (cy - hh * k) / k0 + up, y1: (cy + hh * k) / k0 + up });
+      p = planeCoords(c.type, box(1.35), { ...o, step: c.step > 0 ? c.step : 0, safe: box(0.94) }); // a margin for camera moves
+      for (const a of [p.minor, p.major, p.axes]) for (let i = 0; i < a.length; i += 2) { a[i] = (a[i] - S.cx) * k0; a[i + 1] = (a[i + 1] - up) * k0; }
+      for (const q of p.labels) { q.x = (q.x - S.cx) * k0; q.y = (q.y - up) * k0; }
+    }
+    const lines = (arr, opacity) => {
+      if (!arr.length) return;
+      let pos = arr;
+      if (dim === 2) { pos = []; for (let i = 0; i < arr.length; i += 2) pos.push(arr[i], arr[i + 1], 0); }
+      const geo = new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+      const l = new THREE.LineSegments(geo, new THREE.LineBasicMaterial({ color: v.axesColor, transparent: true, opacity: Math.min(1, opacity * c.strength), depthWrite: false }));
+      l.renderOrder = -10;
+      this.grid.add(l);
+    };
+    lines(p.minor, 0.2); lines(p.major, 0.45); lines(p.axes, 0.9);
+    for (const q of p.labels) {
+      const s = textSprite(q.text, v.axesColor);
+      s.material.opacity = Math.min(1, 0.35 + c.strength);
+      s.position.set(q.x, q.y, q.z || 0);
+      s.userData.offset = [0.4, -0.7];
+      s.userData.size = 32;
+      s.renderOrder = -9;
+      this.grid.add(s);
+    }
+  }
+
   /** Make sure there is exactly one LayerView per visible layer (rebuilding changed ones). */
   syncLayers(layers) {
     const keep = new Set();
@@ -1226,7 +1276,7 @@ export class Visualizer {
     // Labels keep a constant on-screen size.
     for (const s of this.grid.children) {
       if (!s.userData.label) continue;
-      const hpx = 22 * k * wpp;
+      const hpx = (s.userData.size || 22) * k * wpp;
       s.scale.set(hpx * s.userData.aspect, hpx, 1);
       s.center.set(s.userData.offset[0] < 0 ? 1 : 0, 0.5);
       if (!s.userData.base) s.userData.base = s.position.clone();

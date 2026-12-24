@@ -16,6 +16,7 @@ import { FractalTab, FRACTAL_RULES } from './fractal-tab.js';
 import { getBrand, setBrand } from '../brand.js';
 import { saveShorts } from '../shorts-prefs.js';
 import { CAMERA_MOVE_DEFAULTS, ENDINGS } from '../camera-moves.js';
+import { COORDS } from '../render/coords.js';
 import { BACKDROPS, BACKDROP_MOTIONS } from '../render/backdrops.js';
 import { OPENINGS, CLIMAXES, FINALES, filmTracks } from '../anim/film.js';
 import { FX_STYLES } from '../render/fx-styles.js';
@@ -466,6 +467,14 @@ export class Panels {
         toggle('Show axes', p('visual.showAxes')),
         toggle('Tick labels', p('visual.showLabels')),
       ]),
+      group('Coordinate background', [
+        select('System', p('visual.coords.type'), COORDS),
+        slider('Strength', p('visual.coords.strength'), { min: 0.1, max: 1, step: 0.01, fmt: (v) => `${Math.round(v * 100)}%` }),
+        toggle('Numbers', p('visual.coords.labels')),
+        number('Step (0 = automatic)', p('visual.coords.step'), { min: 0, step: 0.25 }),
+        text('Field x′ (empty = the flow layer)', p('visual.coords.fx'), { placeholder: 'e.g.  -y' }),
+        text('Field y′', p('visual.coords.fy'), { placeholder: 'e.g.  x' }),
+      ], { open: false, hint: 'Mathematical paper in the units of the drawing, over the whole frame: graph paper, polar rings, the complex plane, a direction field … In 3D it is the floor, with the upright axis marked. Colour: “Axes & labels”.' }),
       group('Playhead', [
         h('div.ctl', {}, h('span.ctl-label', {}, 'Shape'), segmented({
           get: () => store.get('visual.marker.shape'),

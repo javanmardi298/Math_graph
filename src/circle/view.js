@@ -11,6 +11,7 @@
  * jumping back replays it from its start. Permanent trails and dots are drawn once onto
  * the layer's "ink" canvas, so hundreds of thousands of them cost nothing per frame.
  */
+import { planeCoords } from '../render/coords.js';
 import { cameraMove } from '../camera-moves.js';
 import { CircleSim, DT } from './sim.js';
 import { pixelFrame } from './layout.js';
@@ -178,6 +179,28 @@ export class CircleView {
     return Math.min(1, n / 6);
   }
 
+  /** Coordinate background of the scene (look.coords): 1 unit = the scene's radius, centred on it. */
+  coords(F, L) {
+    const c = L.coords;
+    if (!c?.type || c.type === 'off' || c.type === 'sphere') return;
+    const { g } = this, { w, h, k, R, cx, cy } = F;
+    const box = { x0: -cx / R, x1: (w - cx) / R, y0: -(h - cy) / R, y1: cy / R };
+    const key = JSON.stringify([c, box]);
+    if (this.coordsKey !== key) { this.coordsKey = key; this.coordsGeo = planeCoords(c.type, box, { ...c, step: c.step > 0 ? c.step : 0.5, safe: box }); }
+    const p = this.coordsGeo, col = c.color || '#7f8fc4';
+    g.save();
+    g.strokeStyle = g.fillStyle = col;
+    for (const [arr, a] of [[p.minor, 0.2], [p.major, 0.45], [p.axes, 0.9]]) {
+      g.globalAlpha = Math.min(1, a * (c.strength ?? 0.6)); g.lineWidth = Math.max(1, 1.2 * k);
+      g.beginPath();
+      for (let i = 0; i < arr.length; i += 4) { g.moveTo(cx + arr[i] * R, cy - arr[i + 1] * R); g.lineTo(cx + arr[i + 2] * R, cy - arr[i + 3] * R); }
+      g.stroke();
+    }
+    g.globalAlpha = Math.min(1, 0.35 + (c.strength ?? 0.6)); g.font = `500 ${Math.round(22 * k)}px "JetBrains Mono", ui-monospace, monospace`; g.textBaseline = 'top';
+    for (const q of p.labels) g.fillText(q.text, cx + q.x * R + 6 * k, cy - q.y * R + 6 * k);
+    g.restore();
+  }
+
   background(time, F, pal, L, energy, shown) {
     const { g } = this;
     const { w, h, k, R, cx, cy } = F;
@@ -185,6 +208,7 @@ export class CircleView {
     g.globalAlpha = 1;
     g.fillStyle = L.background || '#060814';
     g.fillRect(0, 0, w, h);
+    this.coords(F, L);
     if (L.ambience === false) return;
     // nebula light: slow drifting clouds that reach the top and the bottom of the frame
     const blob = (x, y, r, color, a) => {
