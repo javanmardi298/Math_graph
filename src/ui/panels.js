@@ -302,6 +302,19 @@ export class Panels {
       h('p.hint', {}, 'Shapes this layer’s loudness along its drawing, from 0 (silent) to 1 (its volume) and up to 1.5. Use x, y, z of the pen, u = 0 … 1 along the layer and t = seconds: u^2 swells, 1 - u fades away, abs(sin(8u)) pulses.'),
     ], { open: false }));
 
+    // motion sound
+    const mo = (k) => ({ get: () => l.motion[k], set: (v) => { l.motion[k] = v; store.emit(`${ev}.sound`); } });
+    const pc = (v) => `${Math.round(v * 100)}%`;
+    card.append(group('Motion sound', [
+      toggle('Sound follows the movement', mo('on')),
+      slider('Speed → brightness', mo('bright'), { min: 0, max: 1, step: 0.01, fmt: pc }),
+      slider('Speed → loudness', mo('loud'), { min: 0, max: 1, step: 0.01, fmt: pc }),
+      slider('Place → left / right', mo('pan'), { min: 0, max: 1, step: 0.01, fmt: pc }),
+      slider('Coming / going → pitch bend', mo('bend'), { min: 0, max: 1, step: 0.01, fmt: pc }),
+      slider('Turns → vibrato', mo('vibrato'), { min: 0, max: 1, step: 0.01, fmt: pc }),
+      slider('Turning points → bells', mo('sparks'), { min: 0, max: 1, step: 0.01, fmt: pc }),
+    ], { open: false, hint: 'The pen plays the layer: fast parts open the sound, sharp turns make it sing, and every top, bottom and side of the drawing rings a bell.' }));
+
     this.showErrors(l.id, this.actions.errorsFor(l.id));
     return card;
   }
@@ -618,6 +631,8 @@ export class Panels {
         slider('Auto-pan (left ↔ right)', p('audio.motion.autopan'), { min: 0, max: 1, step: 0.01, fmt: pct }),
         slider('Pan speed', p('audio.motion.panRate'), { min: 0.05, max: 4, step: 0.05, fmt: hz }),
         slider('Pump (sidechain)', p('audio.pump.amount'), { min: 0, max: 0.95, step: 0.01, fmt: pct }),
+        slider('Trip (psychedelic swirl)', p('audio.trip.amount'), { min: 0, max: 1, step: 0.01, fmt: pct }),
+        slider('Trip speed', p('audio.trip.rate'), { min: 0.02, max: 1, step: 0.01, fmt: hz }),
         select('Pump every', p('audio.pump.rate'), [[0.5, '½ beat'], [1, 'Beat'], [2, '2 beats']]),
       ], { open: false, hint: 'Pump ducks the sound on every beat of the project tempo (Rhythm tab), the “breathing” EDM effect. Auto-pan is best on headphones.' }),
       group('Delay', [

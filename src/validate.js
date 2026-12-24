@@ -99,6 +99,7 @@ export function validateState(state) {
         if (!c.ok) add('error', `layers.${i}.volExpr`, `Loudness formula “${l.volExpr}”: ${c.error}`);
       }
       if (l.wave && !(l.wave in INSTRUMENTS)) add('error', `layers.${i}.wave`, `Unknown instrument “${l.wave}”.`);
+      if (l.motion?.on && l.motion.spark && !(l.motion.spark in INSTRUMENTS)) add('error', `layers.${i}.motion.spark`, `Unknown instrument “${l.motion.spark}”.`);
       if (l.range && !(l.range.max > l.range.min)) add('error', `layers.${i}.range`, 'The range is empty (max is not above min).');
       for (const k of ['start', 'captionStart']) if (l[k] > dur) add('warning', `layers.${i}.${k}`, `Starts at ${fmt(l[k])} s, after the end of the video (${fmt(dur)} s).`);
     });

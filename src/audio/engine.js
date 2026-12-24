@@ -110,6 +110,37 @@ export class AudioEngine {
       node = ap;
     }
     node.connect(this.phaserWet).connect(this.trem);
+    // trip (psychedelic): a deep six-stage phaser with feedback, silent at amount 0
+    this.tripWet = ctx.createGain();
+    this.tripWet.gain.value = 0;
+    this.tripIn = ctx.createGain();
+    this.tripIn.gain.value = 0;
+    this.tripFb = ctx.createGain();
+    this.tripFb.gain.value = 0;
+    this.tripLfo = this.lfo(ctx, 0.09);
+    this.tripDepth = ctx.createGain();
+    this.tripDepth.gain.value = 0;
+    this.tripLfo.connect(this.tripDepth);
+    this.modIn.connect(this.tripIn);
+    node = this.tripIn;
+    for (const f of [320, 480, 720, 1080, 1620, 2430]) {
+      const ap = ctx.createBiquadFilter();
+      ap.type = 'allpass';
+      ap.frequency.value = f;
+      ap.Q.value = 0.6;
+      this.tripDepth.connect(ap.detune); // cents, so every stage sweeps by the same interval
+      node.connect(ap);
+      node = ap;
+    }
+    const loop = ctx.createDelay(0.05); // a feedback loop needs a delay in it
+    loop.delayTime.value = 0.003;
+    node.connect(this.tripFb).connect(loop).connect(this.tripIn);
+    node.connect(this.tripWet).connect(this.trem);
+    // … and tape wobble on the echoes
+    this.wowLfo = this.lfo(ctx, 0.37);
+    this.wowDepth = ctx.createGain();
+    this.wowDepth.gain.value = 0;
+    this.wowLfo.connect(this.wowDepth);
     // tremolo, auto-pan, filter wah and the pump are LFOs on a gain / pan / cutoff
     this.tremDepth = ctx.createGain();
     this.tremLfo = this.lfo(ctx, 5);
@@ -139,6 +170,7 @@ export class AudioEngine {
     this.pump.connect(this.ppIn).connect(this.ppL);
     this.ppL.connect(merge, 0, 0);
     this.ppL.connect(this.ppR);
+    for (const d of [this.delay, this.ppL, this.ppR]) this.wowDepth.connect(d.delayTime);
     this.ppR.connect(merge, 0, 1);
     this.ppR.connect(this.ppFb).connect(this.ppL);
     merge.connect(this.comp);
@@ -289,6 +321,13 @@ export class AudioEngine {
     this.chorusDepthInv.gain.setTargetAtTime(chorus ? -swing : 0, t, tc);
     for (const d of this.chorusDelays) d.fb.gain.setTargetAtTime(type === 'flanger' ? 0.4 * depth + 0.2 : 0, t, tc);
     this.phaserDepth.gain.setTargetAtTime(type === 'phaser' ? 650 * depth : 0, t, tc);
+    const trip = Math.min(1, Math.max(0, a.trip?.amount ?? 0));
+    this.tripIn.gain.setTargetAtTime(trip > 0 ? 1 : 0, t, tc);
+    this.tripWet.gain.setTargetAtTime(0.6 * trip, t, tc);
+    this.tripFb.gain.setTargetAtTime(0.55 * trip, t, tc);
+    this.tripDepth.gain.setTargetAtTime(1500 * trip, t, tc);
+    this.tripLfo.frequency.setTargetAtTime(a.trip?.rate ?? 0.09, t, tc);
+    this.wowDepth.gain.setTargetAtTime(0.0035 * trip, t, tc);
     // tremolo and auto-pan
     const mo = a.motion || {};
     const trem = Math.min(1, mo.tremolo ?? 0);
@@ -336,7 +375,7 @@ export class AudioEngine {
     try { this.post.disconnect(); this.limiter.disconnect(); this.eqLow?.disconnect(); this.eqMid?.disconnect(); this.eqHigh?.disconnect(); this.master.disconnect(); this.comp.disconnect(); this.analyser.disconnect(); } catch { /* already gone */ }
     for (const v of this.voices.values()) { v.stop(t); v.dispose(); }
     for (const pool of this.notePools?.values() || []) for (const v of pool.voices) if (v) { v.stop(t); v.dispose(); }
-    for (const o of [this.chorusLfo, this.phaserLfo, this.tremLfo, this.panLfo, this.filterLfo, this.pumpLfo, ...this.droneOsc.map((d) => d.o)]) { try { o.stop(); } catch { /* not started */ } }
+    for (const o of [this.chorusLfo, this.phaserLfo, this.tripLfo, this.wowLfo, this.tremLfo, this.panLfo, this.filterLfo, this.pumpLfo, ...this.droneOsc.map((d) => d.o)]) { try { o.stop(); } catch { /* not started */ } }
     this.voices = new Map();
     this.notePools = null;
     this.droneActive = false;
@@ -400,7 +439,9 @@ export class AudioEngine {
       const v = this.voices.get(f.id);
       if (!v) continue;
       const audible = opts.playing && f.midi != null && f.gain > 0;
-      if (f.midi != null) v.setFreq(this.freq(f.midi), t, glide);
+      if (f.midi != null) v.setFreq(this.freq(f.midi + (f.bend || 0)), t, glide);
+      if (f.cutoff || v.tone) v.setTone(f.cutoff || 18000, f.reson || 0.7, t);
+      this.spark(f, v, audible, at);
       v.pan.pan.setTargetAtTime(Math.max(-1, Math.min(1, f.pan)), t, 0.03);
       const level = audible ? f.gain * v.gainScale : 0;
       const mode = v.inst.mode || opts.articulation;
@@ -418,6 +459,15 @@ export class AudioEngine {
       }
       if (!audible) v.lastNote = null;
     }
+  }
+
+  /** Motion sound: ring a bell when the pen passes its next turning point (not when it is moved there by hand). */
+  spark(f, v, audible, at) {
+    const s = f.spark;
+    if (!s) { v.sparkN = null; return; }
+    if (!audible) return; // between two steps of the beat grid
+    if (v.sparkN != null && s.n === v.sparkN + 1 && s.midi != null) this.playNote(s.id, s.midi, s.vel * f.gain, at, 0.6, s.pan);
+    v.sparkN = s.n;
   }
 
   /**
@@ -466,7 +516,7 @@ export class AudioEngine {
    * One note on a pooled voice of an instrument (Circle Lab: a note per bounce).
    * Up to 12 notes of the same sound ring at once; the oldest is reused.
    */
-  playNote(id, midi, vel = 0.8, at = null, length = 0.35) {
+  playNote(id, midi, vel = 0.8, at = null, length = 0.35, pan = 0) {
     if (!this.ctx) return;
     this.notePools ||= new Map();
     let pool = this.notePools.get(id);
@@ -476,6 +526,7 @@ export class AudioEngine {
     pool.next = (pool.next + 1) % 12;
     const t = at ?? this.ctx.currentTime;
     v.until = t + Math.max(0.05, length) + 1.5; // rings out by then (release included)
+    if (pan || v.placed) { v.pan.pan.setValueAtTime(pan, t); v.placed = true; }
     v.setFreq(this.freq(midi), t, 0.001);
     v.trigger(vel * 1.6 * v.gainScale, t, at == null);
     v.amp.gain.setTargetAtTime(0, t + Math.max(0.05, length), 0.08);

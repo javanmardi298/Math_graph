@@ -1,6 +1,6 @@
 [
  {
-  "build": "dc68173733",
+  "build": "178310cd7c",
   "files": [
    "analysis/chord.js",
    "analysis/dsp.js",
@@ -40,6 +40,7 @@
    "circle/lab.js",
    "circle/layout.js",
    "circle/motion.js",
+   "circle/number-music.js",
    "circle/palettes.js",
    "circle/pi.js",
    "circle/scenes.js",
@@ -96,7 +97,7 @@
   ]
  },
  {
-  "build": "178310cd7c",
+  "build": "b862ffc22a",
   "files": [
    "analysis/chord.js",
    "analysis/dsp.js",
@@ -120,6 +121,7 @@
    "audio/engine.js",
    "audio/instruments.js",
    "audio/loudness.js",
+   "audio/motion.js",
    "audio/sonify.js",
    "brand.js",
    "camera-moves.js",

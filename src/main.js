@@ -20,6 +20,7 @@ import { layerTiming as seqTiming } from './math/sequence.js';
 import { readoutOf, READOUT_LABELS } from './math/readout.js';
 import { AudioEngine } from './audio/engine.js';
 import { instrumentOf } from './audio/instruments.js';
+import { motionProfile, motionAt, applyMotion, sparkNote } from './audio/motion.js';
 import { voiceFrame, hasSolo, melodyMidi } from './audio/sonify.js';
 import { DrumScanner } from './audio/drum-scanner.js';
 import { BufferAnalyser } from './audio/buffer-analyser.js';
@@ -382,6 +383,19 @@ function volumeAt(l, p, u, t) {
   return Number.isFinite(v) ? Math.min(1.5, Math.max(0, v)) : 1;
 }
 
+/** Motion profiles, one per compiled curve (a new formula or range compiles a new curve). */
+const motionProfiles = new WeakMap();
+/** Shape a layer's voice by how its pen moves (layer.motion, audio/motion.js). */
+function moveVoice(l, c, f, u, time, ctx, solo) {
+  const pen = (s) => { const q = { x: 0, y: 0, z: 0 }; c.at(s, ctx, q); return q; };
+  const secs = l.drawFor || ((l.end || duration()) - (l.start || 0));
+  const key = `${secs}|${l.motion.sparkGap}`;
+  let hit = motionProfiles.get(c);
+  if (hit?.key !== key) motionProfiles.set(c, (hit = { key, prof: motionProfile(pen, secs, { gap: l.motion.sparkGap, jumps: l.type === 'map' }) }));
+  const audio = store.state.audio;
+  applyMotion(f, l, motionAt(pen, u, hit.prof), hit.prof, u, time, audio, (s) => sparkNote(voiceFrame(l, pen(s), store.state, solo).midi ?? 60, audio));
+}
+
 function voicesAt(time) {
   const { layers, transport, rhythm } = store.state;
   const solo = hasSolo(layers);
@@ -398,6 +412,7 @@ function voicesAt(time) {
     const f = voiceFrame(l, p, store.state, solo);
     if (l.volExpr && f.gain > 0) f.gain *= volumeAt(l, p, lt.u, tq);
     if (f.midi != null && l.pitchFrom === 'melody') f.midi = melodyMidi(l, lt.u, store.state.audio) ?? f.midi;
+    if (l.motion?.on && f.midi != null && f.gain > 0) moveVoice(l, c, f, lt.u, time, ctx, solo);
     if (lt.phase !== 'active') f.gain = 0; // in sequence mode only the current layer sounds
     if (g) {
       f.step = g.index;
@@ -430,7 +445,6 @@ function measureCurve() {
       if (!Number.isFinite(p.y)) continue;
       y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y);
       const f = voiceFrame(l, p, store.state, solo);
-    if (l.volExpr && f.gain > 0) f.gain *= volumeAt(l, p, lt.u, tq);
       if (f.midi != null) { low = Math.min(low, f.midi); high = Math.max(high, f.midi); }
     }
   }

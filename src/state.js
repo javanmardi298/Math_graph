@@ -5,6 +5,7 @@
 
 import { applyShorts } from './shorts-prefs.js';
 import { defaultCircle } from './circle/sim.js';
+import { MOTION_DEFAULTS } from './audio/motion.js';
 import { asText } from './export/youtube.js';
 
 let nextId = 1;
@@ -60,6 +61,7 @@ export function createLayer(overrides = {}) {
     detune: 0, // cents between two copies of the sound (0 = one copy): thick, chorus-like
     zMap: 'volume', // what the Z coordinate controls: volume | pan | none
     volExpr: '', // loudness over the drawing as a formula, 0 … 1.5 ('' = none): x y z of the pen, u = 0 … 1 along the layer, t = seconds
+    motion: { ...MOTION_DEFAULTS }, // motion sound: speed, turns, place and turning points of the pen shape the sound (audio/motion.js)
     mute: false,
     solo: false,
     withPrev: false, // in "one after another": play together with the layer above
@@ -74,6 +76,7 @@ export function createLayer(overrides = {}) {
     ...overrides,
   };
   layer.exprs = { ...createLayer.defaults, ...layer.exprs };
+  layer.motion = { ...MOTION_DEFAULTS, ...(overrides.motion || {}) };
   layer.sim = { ...SIM_DEFAULTS, ...(overrides.sim || {}) };
   layer.surf = { ...SURF_DEFAULTS, ...(overrides.surf || {}) };
   return layer;
@@ -144,6 +147,7 @@ export function defaultState() {
       crush: 0, // lo-fi bit reduction 0..1
       mod: { type: 'off', rate: 0.6, depth: 0.5, mix: 0.5 }, // off | chorus | flanger | phaser
       motion: { tremolo: 0, tremoloRate: 5, autopan: 0, panRate: 0.25 },
+      trip: { amount: 0, rate: 0.09 }, // psychedelic: a deep resonant phaser and tape-wobbling echoes that smear and darken, 0 … 1
       pump: { amount: 0, rate: 1 }, // sidechain duck every `rate` beats at the project tempo
       drone: { volume: 0, octave: 2, fifth: true, bright: 0.4 }, // root (+ fifth) held under everything
       delay: { time: 0.28, feedback: 0.3, mix: 0.15, pingpong: false },

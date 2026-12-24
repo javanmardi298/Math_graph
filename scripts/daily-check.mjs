@@ -70,6 +70,10 @@ async function main() {
     if (!p.name?.endsWith(` · ${DATE}`)) fail(p, `the name should end with " · ${DATE}"`);
     if ((p.visual?.aspect || '') !== '9:16') fail(p, 'visual.aspect must be 9:16');
     if (!p.hook?.text) fail(p, 'no hook line (hook.text)');
+    if (DATE >= '2026-12-24') { // the owner's rule from that day on: the movement makes the sound (AGENT_GUIDE section 12)
+      if (!(p.audio?.trip?.amount > 0)) fail(p, 'audio.trip.amount is 0: the sound has to be psychedelic');
+      if (p.mode !== 'circle') for (const l of p.layers || []) if ((l.volume ?? 0.6) > 0.01 && !l.mute && !l.motion?.on) fail(p, `layer “${l.name}”: motion.on is off, the sound has to follow the movement`);
+    }
     if (!p.youtube?.title || !p.youtube?.description || !p.youtube?.tags) fail(p, 'youtube title, description and tags are all needed');
     if (/[؀-ۿ]/.test(JSON.stringify(p))) fail(p, 'Persian text found: app content stays in English');
     for (const x of validateState(p).problems) if (x.level !== 'info') fail(p, `${x.path}: ${x.message}`); else console.log(`  ℹ ${x.message}`);

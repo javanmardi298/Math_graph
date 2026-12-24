@@ -336,6 +336,19 @@ export class Voice {
     return f.key ? Math.min(18000, this.freq * f.key) : f.freq;
   }
 
+  /** Motion sound: a lowpass between the amp and the pan, moved by the pen. Built the first time it is needed. */
+  setTone(cutoff, q, t) {
+    if (!this.tone) {
+      this.tone = this.ctx.createBiquadFilter();
+      this.tone.type = 'lowpass';
+      this.tone.frequency.value = cutoff;
+      this.amp.disconnect();
+      this.amp.connect(this.tone).connect(this.pan);
+    }
+    this.tone.frequency.setTargetAtTime(cutoff, t, 0.05);
+    this.tone.Q.setTargetAtTime(q, t, 0.05);
+  }
+
   setFreq(freq, t, tc) {
     this.freq = freq;
     for (const o of this.oscs) o.osc.frequency.setTargetAtTime(freq * o.mult, t, tc);
@@ -413,7 +426,7 @@ export class Voice {
 
   /** Cut the voice out of the audio graph once it has faded (so it can be collected). */
   dispose() {
-    setTimeout(() => { try { this.amp.disconnect(); this.pan.disconnect(); this.filter?.disconnect(); } catch { /* already gone */ } }, 400);
+    setTimeout(() => { try { this.amp.disconnect(); this.pan.disconnect(); this.filter?.disconnect(); this.tone?.disconnect(); } catch { /* already gone */ } }, 400);
   }
 }
 
