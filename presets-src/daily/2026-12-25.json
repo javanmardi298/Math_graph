@@ -1,0 +1,555 @@
+[
+ {
+  "name": "Three Rods, One Straight Line · 2026-12-25",
+  "mode": "2d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.55,
+   "xMax": 2.55,
+   "yMin": -4.9,
+   "yMax": 4.17
+  },
+  "layers": [
+   {
+    "name": "Watt's curve",
+    "type": "parametric",
+    "exprs": {
+     "x": "(-(sign(cos(s))*sqrt(max(0, 4/((cos((-0.463648 + 1.107149*sin(s))) - 2)^2 + (sin((-0.463648 + 1.107149*sin(s))) + 1)^2) - 1)))*(sin((-0.463648 + 1.107149*sin(s))) + 1))",
+     "y": "((sign(cos(s))*sqrt(max(0, 4/((cos((-0.463648 + 1.107149*sin(s))) - 2)^2 + (sin((-0.463648 + 1.107149*sin(s))) + 1)^2) - 1)))*(cos((-0.463648 + 1.107149*sin(s))) - 2))",
+     "z": "0"
+    },
+    "range": {
+     "min": -1.5707963,
+     "max": 4.712389
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 4000,
+    "width": 4.5,
+    "colorMode": "gradient",
+    "color": "#00e5ff",
+    "color2": "#b388ff",
+    "wave": "choir",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell"
+    },
+    "caption": "|AP| = |PQ| = |QB| = 2\nM = (P + Q)/2"
+   },
+   {
+    "name": "Rods",
+    "type": "parametric",
+    "exprs": {
+     "x": "-2 + clamp((1.5 + 1.5*tri(s)), 0, 1)*(((-(sign(cos((0.2094395*t - 1.5707963)))*sqrt(max(0, 4/((cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) - 2)^2 + (sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + 1)^2) - 1)))*(sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + 1)) - cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963))))) - (-2)) + clamp((1.5 + 1.5*tri(s)) - 1, 0, 1)*2*cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + clamp((1.5 + 1.5*tri(s)) - 2, 0, 1)*(2 - ((-(sign(cos((0.2094395*t - 1.5707963)))*sqrt(max(0, 4/((cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) - 2)^2 + (sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + 1)^2) - 1)))*(sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + 1)) + cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963))))))",
+     "y": "1 + clamp((1.5 + 1.5*tri(s)), 0, 1)*((((sign(cos((0.2094395*t - 1.5707963)))*sqrt(max(0, 4/((cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) - 2)^2 + (sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + 1)^2) - 1)))*(cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) - 2)) - sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963))))) - (1)) + clamp((1.5 + 1.5*tri(s)) - 1, 0, 1)*2*sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + clamp((1.5 + 1.5*tri(s)) - 2, 0, 1)*(-1 - (((sign(cos((0.2094395*t - 1.5707963)))*sqrt(max(0, 4/((cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) - 2)^2 + (sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) + 1)^2) - 1)))*(cos((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963)))) - 2)) + sin((-0.463648 + 1.107149*sin((0.2094395*t - 1.5707963))))))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 60
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 4000,
+    "width": 2.6,
+    "colorMode": "solid",
+    "color": "#ffd166",
+    "color2": "#ffd166",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5f7fb8",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.5,
+    "step": 1
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.07
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Every joint moves in a circle. Can they draw a line?"
+  },
+  "youtube": {
+   "title": "Can three turning rods draw a straight line?",
+   "description": "Can three turning rods draw a straight line?\n\nAlmost. The midpoint of the middle rod draws a figure eight, and one stretch of it is so close to straight that James Watt used it to guide the piston of his steam engine.\n\nFormula: |AP| = |PQ| = |QB| = 2, M = (P + Q)/2 (Watt's linkage)\nSeries: Daily new formulas\n\n#math #mathsounds #engineering",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, watt linkage, watts curve, mechanism, james watt"
+  },
+  "about": {
+   "title": "Watt's Linkage",
+   "math": "Two arms of length 2 turn around fixed pins at A = (−2, 1) and B = (2, −1). A third rod of length 2 joins their ends P and Q. Its midpoint M draws a figure eight of degree six, and one branch through the centre is almost a vertical line.",
+   "aha": "Within 0.7 above and below the centre, the point strays sideways by less than 0.004. Rods can draw a perfectly straight line too, but it takes more of them: Peaucellier did it in 1864 with seven.",
+   "sources": [
+    {
+     "label": "James Watt patented it in 1784 to guide the piston rod of his steam engine",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Roman Surface · 2026-12-25",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.15,
+   "xMax": 2.15,
+   "yMin": -2.3,
+   "yMax": 2.0
+  },
+  "layers": [
+   {
+    "name": "Roman surface",
+    "type": "psurface",
+    "exprs": {
+     "x": "cos(u)*sin(2*v)",
+     "y": "sin(u)*sin(2*v)",
+     "z": "sin(2*u)*cos(v)^2",
+     "pv": "1.3*sin(3*u)"
+    },
+    "range": {
+     "min": 0,
+     "max": 3.1415927
+    },
+    "zMap": "none",
+    "pan": 0,
+    "surf": {
+     "vMin": -1.5708,
+     "vMax": 1.5708,
+     "nu": 120,
+     "nv": 60,
+     "solid": 0.07,
+     "wire": 0.3
+    },
+    "samples": 5000,
+    "width": 3,
+    "colorMode": "gradient",
+    "color": "#ffc2d1",
+    "color2": "#c77dff",
+    "wave": "strings-bowed",
+    "volume": 1.3,
+    "harmony": "fifth",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "kalimba",
+     "vibrato": 0.3
+    },
+    "caption": "x = cos u sin 2v\ny = sin u sin 2v\nz = sin 2u cos²v"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#7a6fae",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.28,
+    "radius": 0.35,
+    "threshold": 0.3
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.5,
+    "size": 1.4,
+    "floor": -1.1,
+    "step": 0.5
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.7,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.09
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Glue every point of a sphere to its opposite"
+  },
+  "youtube": {
+   "title": "What if you glue every point of a sphere to its opposite?",
+   "description": "What if you glue every point of a sphere to its opposite?\n\nYou get a closed surface with only one side. In our space it cannot avoid passing through itself: this one crosses itself along three lines that meet at the centre.\n\nFormula: x = cos u sin 2v, y = sin u sin 2v, z = sin 2u cos²v (Steiner's Roman surface)\nSeries: Daily new formulas\n\n#math #mathsounds #topology",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, roman surface, steiner surface, projective plane, one sided surface"
+  },
+  "about": {
+   "title": "Steiner's Roman Surface",
+   "math": "Take a point (p, q, r) of the unit sphere and multiply its coordinates in pairs: (2qr, 2pr, 2pq), in some order. The opposite point (−p, −q, −r) gives the same products, so opposite points land together. The picture is a model of the projective plane with the symmetry of a tetrahedron.",
+   "aha": "Every closed one-sided surface must cross itself somewhere in ordinary space. This one also has six pinch points, at the ends of its three crossing lines. The pen runs along a closed path on it, and its height is the pitch.",
+   "sources": [
+    {
+     "label": "Jakob Steiner found it during a stay in Rome in 1844",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Why Earth's Magnet Flips · 2026-12-25",
+  "mode": "3d",
+  "transport": {
+   "duration": 30,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -7.8,
+   "xMax": 7.8,
+   "yMin": -8.2,
+   "yMax": 7.4
+  },
+  "layers": [
+   {
+    "name": "Rikitake dynamo",
+    "type": "ode",
+    "exprs": {
+     "x": "1 - y*z",
+     "y": "(x + 5)*z - 2*y",
+     "z": "x*y - 2*z"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": 1.104373,
+     "y0": -0.372382,
+     "z0": -0.143924,
+     "dt": 0.005,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.4
+    },
+    "samples": 10000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#ff6b6b",
+    "color2": "#4dabf7",
+    "wave": "supersaw",
+    "volume": 0.55,
+    "harmony": "octave",
+    "detune": 6,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "bend": 0.25
+    },
+    "caption": "x′ = 1 − yz\ny′ = (x + 5)z − 2y\nz′ = xy − 2z"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5f7396",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.32,
+    "radius": 0.4,
+    "threshold": 0.25
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.5,
+    "size": 5,
+    "floor": -6.2,
+    "step": 2
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.05
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "No one touches it. The magnet turns over anyway."
+  },
+  "youtube": {
+   "title": "Why does Earth's magnetic field flip?",
+   "description": "Why does Earth's magnetic field flip?\n\nIn this small model two spinning discs feed each other's current. The swings grow until the current changes direction by itself, at irregular times. Earth's real field has also reversed many times, at irregular intervals.\n\nFormula: x′ = 1 − yz, y′ = (x + 5)z − 2y, z′ = xy − 2z (Rikitake dynamo)\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, rikitake dynamo, magnetic field reversal, chaos theory, strange attractor"
+  },
+  "about": {
+   "title": "The Rikitake Dynamo",
+   "math": "Height y and depth z are the currents in two coupled disc dynamos, x is the speed of one disc; the other always turns faster by 5. Above the zero level the field points one way, below it the other way. Height is the pitch, so each reversal is a jump between the high and the low half of the melody.",
+   "aha": "The equations stay the same if both currents change sign, so neither direction is preferred. It is a toy model: the real core of the Earth is a flowing metal, far more complex.",
+   "sources": [
+    {
+     "label": "Tsuneji Rikitake (1958), Oscillations of a system of disk dynamos",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
