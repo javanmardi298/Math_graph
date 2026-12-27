@@ -6,6 +6,7 @@
  *   node scripts/daily-render.mjs                 today (UTC date), 3 videos
  *   node scripts/daily-render.mjs 2026-12-12      that date
  *   node scripts/daily-render.mjs --dry           only print the picks
+ *   --file x.json --out dir                        render the presets of any file (try-outs, not in the history)
  *   --shelves                                      ignore the day's new presets, pick from the shelves
  *
  * When presets-src/daily/<date>.json exists (the day's brand-new presets, see presets-src/daily.js),
@@ -39,7 +40,8 @@ const COUNT = +flag('count', 3);
 const FPS = +flag('fps', 30);
 const [W, H] = flag('size', '1080x1920').split('x').map(Number);
 const PORT = +flag('port', 5231);
-const OUT = join(ROOT, 'daily-renders', DATE);
+const FILE = flag('file'); // a try-out file: rendered to --out, never recorded
+const OUT = FILE ? resolve(flag('out', join(ROOT, 'daily-renders', 'try'))) : join(ROOT, 'daily-renders', DATE);
 const HISTORY = join(ROOT, 'daily-renders', 'history.json');
 
 const SLOTS = [
@@ -91,7 +93,7 @@ async function waitForServer(url, tries = 60) {
 async function main() {
   const history = existsSync(HISTORY) ? JSON.parse(await readFile(HISTORY, 'utf8')) : [];
   // the day's own new presets (presets-src/daily/<date>.json) when there are any, else picks from the shelves
-  const dayFile = join(ROOT, 'presets-src', 'daily', `${DATE}.json`);
+  const dayFile = FILE ? resolve(FILE) : join(ROOT, 'presets-src', 'daily', `${DATE}.json`);
   const picks = existsSync(dayFile) && !args.includes('--shelves')
     ? JSON.parse(await readFile(dayFile, 'utf8')).map((preset) => ({ slot: 'New today', source: preset.name, shelf: 'daily', preset, remixed: false }))
     : await plan(DATE, history.filter((h) => h.date !== DATE));
@@ -153,7 +155,7 @@ async function main() {
     if (failed.length) console.log(`FAILED: ${failed.map((p) => p.preset.name).join(', ')}`);
     const rendered = picks.filter((p) => names.includes(p.preset.name));
     const next = [...history.filter((h) => h.date !== DATE), ...rendered.map((p) => ({ date: DATE, source: p.source, name: p.preset.name, slot: p.slot, remixed: p.remixed }))];
-    await writeFile(HISTORY, `${JSON.stringify(next, null, 1)}\n`);
+    if (!FILE) await writeFile(HISTORY, `${JSON.stringify(next, null, 1)}\n`);
   } finally {
     await browser?.close();
     server.kill();

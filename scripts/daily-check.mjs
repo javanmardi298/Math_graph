@@ -4,7 +4,7 @@
  *
  *   node scripts/daily-check.mjs 2026-12-12            checks presets-src/daily/2026-12-12.json
  *   node scripts/daily-check.mjs 2026-12-12 --stills   also renders three stills per preset
- *                                                       (daily-renders/<date>/stills/*.png)
+ *                                                       (daily-renders/<date>/stills/*.png), six from 2026-12-28 on
  *
  * Fails (exit code 1) when a preset does not pass the app's own check (validate.js), a
  * formula does not compile, a name is taken or lacks the date, the video is not 9:16, or a
@@ -76,8 +76,8 @@ async function main() {
       if (p.audio?.trip?.amount > 0.5 || p.audio?.delay?.feedback > 0.45) fail(p, 'the sound is too busy: trip.amount at most 0.5, delay.feedback at most 0.45');
       if (p.mode !== 'circle' && loud.length > 2) fail(p, 'more than two audible layers: too busy');
       const co = p.mode === 'circle' ? p.circle?.look?.coords : p.visual?.coords;
-      if (!co?.type || co.type === 'off') fail(p, 'no coordinate background (visual.coords, or circle.look.coords)');
-      if (p.mode !== 'circle' && (p.visual?.backdrop ?? 'solid') !== 'solid') fail(p, 'visual.backdrop must be solid behind the coordinates');
+      if (!co?.type || co.type === 'off') if (DATE < VARIETY || !MATH_BACKDROPS.has(p.visual?.backdrop)) fail(p, 'no coordinate background (visual.coords, or circle.look.coords)');
+      if (DATE < VARIETY && p.mode !== 'circle' && (p.visual?.backdrop ?? 'solid') !== 'solid') fail(p, 'visual.backdrop must be solid behind the coordinates');
       if (p.mode !== 'circle') for (const l of p.layers || []) if ((l.volume ?? 0.6) > 0.01 && !l.mute && !l.motion?.on) fail(p, `layer “${l.name}”: motion.on is off, the sound has to follow the movement`);
     }
     if (!p.youtube?.title || !p.youtube?.description || !p.youtube?.tags) fail(p, 'youtube title, description and tags are all needed');
@@ -93,12 +93,44 @@ async function main() {
     for (const f of formulas(p)) if (used.has(f)) fail(p, `formula already used by "${used.get(f)}": ${f}`);
     console.log(`  formulas: ${formulas(p).join('  |  ') || '(scene settings only)'}`);
   }
+  if (DATE >= VARIETY) for (const m of variety(day, lib)) { bad++; console.log(`  ✖ ${m}`); }
   if (args.includes('--stills') && !bad) await stills(day);
   console.log(bad ? `${bad} problem(s)` : 'all good');
   process.exitCode = bad ? 1 : 0;
 }
 
-/** Three stills per preset through the export pipeline (mmv.renderStill), to look at before rendering. */
+/** From this day on (the owner's request): every video is its own little film, nothing on repeat (AGENT_GUIDE section 12). */
+const VARIETY = '2026-12-28';
+const MATH_BACKDROPS = new Set(['blueprint', 'hex', 'topo', 'rings', 'horizon']); // these can stand in for visual.coords
+
+/** What repeats within the day, or from the days just before: titles, lengths, camera, backdrop, drawing style. */
+function variety(day, lib) {
+  const out = [], look = (p) => ({ backdrop: p.visual?.backdrop || 'solid', style: p.visual?.fx?.style || 'off', ending: p.camera?.ending || 'auto' });
+  const title = (p) => p.youtube?.title || '', first = (s) => s.toLowerCase().split(/\s+/).slice(0, 2).join(' ');
+  if (day.filter((p) => /\?\s*$/.test(title(p))).length > 1) out.push('titles: at most one of the day may be a question');
+  const dates = [...new Set(lib.map((p) => p.$date).filter((d) => d && d < DATE))].sort();
+  const near = (n) => lib.filter((p) => dates.slice(-n).includes(p.$date));
+  const openers = new Set(near(7).map((p) => first(title(p))));
+  day.forEach((p, i) => {
+    const n = p.name, D = p.transport?.duration, L = look(p), tracks = p.keyframes?.tracks || {}, moving = Object.keys(tracks).filter((k) => new Set(tracks[k].map((x) => JSON.stringify(x.value))).size > 1);
+    if (!(D >= 20 && D <= 60)) out.push(`${n}: ${D} s, the length should be 20 … 60 s`);
+    if (openers.has(first(title(p)))) out.push(`${n}: a title of the last 7 days starts with the same words, “${first(title(p))}”`);
+    if (moving.length < 3 || !moving.some((k) => k.startsWith('camera.')) || !moving.some((k) => !k.startsWith('camera.'))) out.push(`${n}: keyframes need at least 3 moving tracks, the camera and something else (has ${moving.join(', ') || 'none'})`);
+    if (near(2).some((q) => look(q).backdrop === L.backdrop && L.backdrop !== 'solid')) out.push(`${n}: the backdrop “${L.backdrop}” was used in the last 2 days`);
+    if (near(4).some((q) => look(q).backdrop === L.backdrop && look(q).style === L.style)) out.push(`${n}: the pair “${L.backdrop} + ${L.style}” was used in the last 4 days`);
+    for (const q of day.slice(0, i)) {
+      const M = look(q);
+      if (M.backdrop === L.backdrop) out.push(`${n}: same backdrop as “${q.name}” (${L.backdrop})`);
+      if (M.style === L.style) out.push(`${n}: same drawing style as “${q.name}” (${L.style})`);
+      if (M.ending === L.ending) out.push(`${n}: same final shot as “${q.name}” (${L.ending})`);
+      if (Math.abs(q.transport?.duration - D) < 4) out.push(`${n}: nearly the same length as “${q.name}”`);
+      if (first(title(q)) === first(title(p))) out.push(`${n}: its title starts like that of “${q.name}”`);
+    }
+  });
+  return out;
+}
+
+/** Three (later six) stills per preset through the export pipeline (mmv.renderStill), to look at before rendering. */
 async function stills(day) {
   const PORT = 5232, out = join(ROOT, 'daily-renders', DATE, 'stills');
   await mkdir(out, { recursive: true });
@@ -114,11 +146,11 @@ async function stills(day) {
       page.on('pageerror', (e) => console.log(`  page error (${p.name}):`, e.message));
       await page.goto(`http://localhost:${PORT}/`);
       await page.waitForFunction(() => window.mmv, null, { timeout: 60000 });
-      const shots = await page.evaluate(async (p) => {
+      const shots = await page.evaluate(async ({ p, at }) => {
         const m = window.mmv; m.load(p);
         const D = m.get('transport.duration');
-        return [0.2, 0.55, 0.95].map((k) => m.renderStill(D * k, { width: 540, height: 960, lead: 1 }));
-      }, p);
+        return at.map((k) => m.renderStill(D * k, { width: 540, height: 960, lead: 1 }));
+      }, { p, at: DATE >= VARIETY ? [0.05, 0.2, 0.38, 0.55, 0.71, 0.97] : [0.2, 0.55, 0.95] });
       for (const [j, s] of shots.entries()) await writeFile(join(out, `${i + 1}-${j + 1}.png`), Buffer.from(s.split(',')[1], 'base64'));
       console.log(`  stills: ${join(out, `${i + 1}-*.png`)}`);
     }));
