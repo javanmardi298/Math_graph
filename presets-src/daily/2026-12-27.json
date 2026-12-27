@@ -1,0 +1,720 @@
+[
+ {
+  "name": "Three Wheels, Five Petals · 2026-12-27",
+  "mode": "2d",
+  "transport": {
+   "duration": 33,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.1,
+   "xMax": 2.1,
+   "yMin": -4.1,
+   "yMax": 3.37
+  },
+  "layers": [
+   {
+    "name": "Mystery curve",
+    "type": "parametric",
+    "exprs": {
+     "x": "cos(s) + cos(6*s)/2 + sin(14*s)/3",
+     "y": "sin(s) + sin(6*s)/2 + cos(14*s)/3",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2831853
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 6000,
+    "width": 4.2,
+    "colorMode": "gradient",
+    "color": "#ff8a5b",
+    "color2": "#ffd23f",
+    "wave": "theremin",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell"
+    },
+    "caption": "x = cos s + cos 6s/2 + sin 14s/3\ny = sin s + sin 6s/2 + cos 14s/3"
+   },
+   {
+    "name": "Arms",
+    "type": "parametric",
+    "exprs": {
+     "x": "clamp((1.5 + 1.5*tri(s)),0,1)*cos((0.1903996*t)) + clamp((1.5 + 1.5*tri(s))-1,0,1)*cos(6*(0.1903996*t))/2 + clamp((1.5 + 1.5*tri(s))-2,0,1)*sin(14*(0.1903996*t))/3",
+     "y": "clamp((1.5 + 1.5*tri(s)),0,1)*sin((0.1903996*t)) + clamp((1.5 + 1.5*tri(s))-1,0,1)*sin(6*(0.1903996*t))/2 + clamp((1.5 + 1.5*tri(s))-2,0,1)*cos(14*(0.1903996*t))/3",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 60
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 4000,
+    "width": 2.2,
+    "color": "#e2e8f0",
+    "color2": "#e2e8f0",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#6f7fc0",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.4,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": false
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "polar",
+    "strength": 0.5,
+    "step": 0.5
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off"
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.07
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Wheels on wheels: 1, 6 and 14 turns"
+  },
+  "youtube": {
+   "title": "Why does this curve have exactly five petals?",
+   "description": "Why does this curve have exactly five petals?\n\nThe wheels turn 1, 6 and −14 times. Divide each number by 5 and the remainder is always 1. That is why a fifth of the drawing, turned by a fifth of a circle, gives the next fifth.\n\nFormula: x = cos s + cos 6s/2 + sin 14s/3, y = sin s + sin 6s/2 + cos 14s/3\nSeries: Daily new formulas\n\n#math #mathsounds #symmetry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, mystery curve, epicycles, wheels on wheels, five fold symmetry"
+  },
+  "about": {
+   "title": "The Mystery Curve",
+   "math": "In the complex plane the point is e^(is) + e^(6is)/2 + i e^(−14is)/3: three arms of length 1, 1/2 and 1/3, the last one turning backwards. The numbers 1, 6 and −14 all leave the remainder 1 when divided by 5, so moving s on by a fifth of a turn rotates the whole sum by a fifth of a turn. Height is the pitch.",
+   "aha": "Choose any numbers of turns with the same remainder, and the petals are guaranteed.",
+   "sources": [
+    {
+     "label": "Frank A. Farris (1996), Wheels on Wheels on Wheels: Surprising Symmetry, Mathematics Magazine",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Tennis Racket Flip · 2026-12-27",
+  "mode": "3d",
+  "transport": {
+   "duration": 31,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.1,
+   "xMax": 2.1,
+   "yMin": -2.35,
+   "yMax": 1.85
+  },
+  "layers": [
+   {
+    "name": "Middle axis",
+    "type": "ode",
+    "exprs": {
+     "x": "-y*z",
+     "y": "3*z*x",
+     "z": "-2*x*y"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": 0,
+     "y0": 0.9998,
+     "z0": 0.02,
+     "dt": 0.005,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 8600,
+    "width": 4.2,
+    "colorMode": "gradient",
+    "color": "#a3e635",
+    "color2": "#22d3ee",
+    "wave": "choir",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "kalimba",
+     "vibrato": 0.3
+    },
+    "caption": "x′ = −yz\ny′ = 3zx\nz′ = −2xy"
+   },
+   {
+    "name": "Steady spin 1",
+    "type": "ode",
+    "exprs": {
+     "x": "-y*z",
+     "y": "3*z*x",
+     "z": "-2*x*y"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": 0.95,
+     "y0": 0.3122499,
+     "z0": 0,
+     "dt": 0.005,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 8600,
+    "width": 1.6,
+    "color": "#7c8db5",
+    "color2": "#7c8db5",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   },
+   {
+    "name": "Steady spin 2",
+    "type": "ode",
+    "exprs": {
+     "x": "-y*z",
+     "y": "3*z*x",
+     "z": "-2*x*y"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": -0.95,
+     "y0": 0.3122499,
+     "z0": 0,
+     "dt": 0.005,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 8600,
+    "width": 1.6,
+    "color": "#7c8db5",
+    "color2": "#7c8db5",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   },
+   {
+    "name": "Steady spin 3",
+    "type": "ode",
+    "exprs": {
+     "x": "-y*z",
+     "y": "3*z*x",
+     "z": "-2*x*y"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": 0,
+     "y0": 0.3,
+     "z0": 0.9539392,
+     "dt": 0.005,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 8600,
+    "width": 1.6,
+    "color": "#b58d7c",
+    "color2": "#b58d7c",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   },
+   {
+    "name": "Steady spin 4",
+    "type": "ode",
+    "exprs": {
+     "x": "-y*z",
+     "y": "3*z*x",
+     "z": "-2*x*y"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": 0,
+     "y0": 0.3,
+     "z0": -0.9539392,
+     "dt": 0.005,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 8600,
+    "width": 1.6,
+    "color": "#b58d7c",
+    "color2": "#b58d7c",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#5f7f8f",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.3,
+    "radius": 0.35,
+    "threshold": 0.28
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "sphere",
+    "strength": 0.55,
+    "size": 0.99,
+    "floor": -1.01
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.7,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 7,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.05
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Spin it. It turns over all by itself."
+  },
+  "youtube": {
+   "title": "Why does a spinning racket flip over by itself?",
+   "description": "Why does a spinning racket flip over by itself?\n\nEvery solid body has three main axes. Spinning about the longest or the shortest is steady. About the middle one, the smallest wobble grows until the body turns over, and then it happens again.\n\nFormula: x′ = −yz, y′ = 3zx, z′ = −2xy (Euler's equations, moments of inertia 2 : 3 : 4)\nSeries: Daily new formulas\n\n#math #mathsounds #physics",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, tennis racket theorem, dzhanibekov effect, intermediate axis theorem, rigid body"
+  },
+  "about": {
+   "title": "The Tennis Racket Theorem",
+   "math": "The point is the direction of the spin's angular momentum as seen from the body. Its length never changes, so it stays on a sphere. The poles, up and down, are the middle axis. The bright path starts almost at the top, waits there, and swings to the bottom and back. The thin loops circle the other two axes and stay near them. Height is the pitch.",
+   "aha": "Try it with a phone in a safe place over a bed: flat spins and long spins stay clean, the end-over-end toss adds a half twist.",
+   "sources": [
+    {
+     "label": "The effect is also named after the cosmonaut Vladimir Dzhanibekov, who saw a wing nut do it in orbit in 1985",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Gabriel's Horn · 2026-12-27",
+  "mode": "3d",
+  "transport": {
+   "duration": 27,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -3.2,
+   "xMax": 3.2,
+   "yMin": -10.05,
+   "yMax": 1.33
+  },
+  "layers": [
+   {
+    "name": "Paint",
+    "type": "parametric",
+    "exprs": {
+     "x": "cos(20.943951*s)/(1 + 6*(s/6)*sin(2.6179939*s)^2)",
+     "y": "-(1 + 6*(s/6)*sin(2.6179939*s)^2)",
+     "z": "sin(20.943951*s)/(1 + 6*(s/6)*sin(2.6179939*s)^2)"
+    },
+    "range": {
+     "min": 0,
+     "max": 6
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 9000,
+    "width": 2.6,
+    "colorMode": "gradient",
+    "color": "#ffb3c6",
+    "color2": "#ff2e63",
+    "wave": "strings",
+    "volume": 1.15,
+    "harmony": "fifth",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell"
+    },
+    "caption": "r = 1/|y|,   y ≤ −1"
+   },
+   {
+    "name": "Horn",
+    "type": "psurface",
+    "exprs": {
+     "x": "cos(u)/v",
+     "y": "-v",
+     "z": "sin(u)/v",
+     "pv": "1"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2831853
+    },
+    "zMap": "none",
+    "pan": 0,
+    "surf": {
+     "vMin": 1,
+     "vMax": 7.5,
+     "nu": 48,
+     "nv": 60,
+     "solid": 0.07,
+     "wire": 0.22
+    },
+    "samples": 1500,
+    "width": 1.5,
+    "color": "#7a8cc0",
+    "color2": "#7a8cc0",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#05060c",
+   "gridColor": "#121626",
+   "axesColor": "#6a78a8",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.3,
+    "radius": 0.35,
+    "threshold": 0.28
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "backdrop": "solid",
+   "coords": {
+    "type": "polar",
+    "strength": 0.5,
+    "size": 2.2,
+    "floor": -7.6,
+    "step": 1
+   },
+   "tone": "soft",
+   "loop": "fade",
+   "loopSecs": 2.2
+  },
+  "camera": {
+   "ending": "off",
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 40
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.09
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "You can fill it, but you can never paint it"
+  },
+  "youtube": {
+   "title": "Can a shape hold little paint but need endless paint to cover?",
+   "description": "Can a shape hold little paint but need endless paint to cover?\n\nIn mathematics, yes. The horn goes down forever. It holds a volume of exactly π, yet its surface has no limit. Real paint has a thickness, so a real horn would simply get too narrow for it.\n\nFormula: r = 1/|y| for y ≤ −1, turned around the axis; volume = π, area = ∞\nSeries: Daily new formulas\n\n#math #mathsounds #calculus",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, gabriels horn, torricelli trumpet, painters paradox, infinity"
+  },
+  "about": {
+   "title": "Gabriel's Horn",
+   "math": "Turn the curve r = 1/|y| around the vertical axis, from depth 1 downward without end. The volume is the sum of discs π/y², which adds up to π. The area is larger than the sum of 2π/|y|, which grows like a logarithm, without limit. The line dives five times, each time deeper. Height is the pitch.",
+   "aha": "There is no contradiction: volume and area shrink at different speeds as the horn gets thinner. The drawing stops at depth 7.5, where the horn already holds 87 percent of its volume.",
+   "sources": [
+    {
+     "label": "Evangelista Torricelli found it around 1643",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
