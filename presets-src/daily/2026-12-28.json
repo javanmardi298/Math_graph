@@ -1,0 +1,1489 @@
+[
+ {
+  "name": "One Seventh Hides an Ellipse · 2026-12-28",
+  "mode": "2d",
+  "transport": {
+   "duration": 24,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -0.6,
+   "xMax": 9.6,
+   "yMin": -6.2,
+   "yMax": 11.93
+  },
+  "sequence": {
+   "enabled": true,
+   "past": "keep"
+  },
+  "layers": [
+   {
+    "name": "The digits, paired",
+    "type": "parametric",
+    "exprs": {
+     "x": "1 + (3)*clamp((mod(s,6) - 0)*1.7,0,1) + (-2)*clamp((mod(s,6) - 1)*1.7,0,1) + (6)*clamp((mod(s,6) - 2)*1.7,0,1) + (-3)*clamp((mod(s,6) - 3)*1.7,0,1) + (2)*clamp((mod(s,6) - 4)*1.7,0,1) + (-6)*clamp((mod(s,6) - 5)*1.7,0,1)",
+     "y": "4 + (-2)*clamp((mod(s,6) - 0)*1.7,0,1) + (6)*clamp((mod(s,6) - 1)*1.7,0,1) + (-3)*clamp((mod(s,6) - 2)*1.7,0,1) + (2)*clamp((mod(s,6) - 3)*1.7,0,1) + (-6)*clamp((mod(s,6) - 4)*1.7,0,1) + (3)*clamp((mod(s,6) - 5)*1.7,0,1)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 12
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 4800,
+    "width": 7,
+    "colorMode": "solid",
+    "color": "#ffe08a",
+    "color2": "#ffe08a",
+    "wave": "flute-synth",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell"
+    },
+    "caption": "1/7 = 0.142857 142857 …\n(1,4) (4,2) (2,8) (8,5) (5,7) (7,1)"
+   },
+   {
+    "name": "The ellipse",
+    "type": "parametric",
+    "exprs": {
+     "x": "4.5 + 4.01314*cos(s) - 3.38650*sin(s)",
+     "y": "4.5 + 3.57464*sin(s)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 12.5663706
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 3000,
+    "width": 8,
+    "colorMode": "solid",
+    "color": "#ff9ecb",
+    "color2": "#ff9ecb",
+    "wave": "flute-synth",
+    "volume": 0.7,
+    "harmony": "fifth",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell"
+    },
+    "caption": "19x² + 36xy + 41y²\n= 333x + 531y − 1638"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#17352b",
+   "gridColor": "#121626",
+   "axesColor": "#a9cdbb",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.25,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.32,
+    "step": 1
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "chalk",
+   "backdropColor": "#dff5e6",
+   "backdropMotion": "still",
+   "fx": {
+    "style": "sketch",
+    "tail": 1,
+    "hold": 2,
+    "intensity": 1
+   }
+  },
+  "camera": {
+   "ending": "dutch",
+   "endingSecs": 2.5,
+   "zoom": 1
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 2.3,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 2.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 7.5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 11.8,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 12.3,
+      "value": 1.28,
+      "ease": "out"
+     },
+     {
+      "time": 14.5,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 7.5,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.roll": [
+     {
+      "time": 0,
+      "value": -8,
+      "ease": "smooth"
+     },
+     {
+      "time": 7.5,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "layer.0.width": [
+     {
+      "time": 0,
+      "value": 8,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 8,
+      "ease": "smooth"
+     },
+     {
+      "time": 14,
+      "value": 4,
+      "ease": "smooth"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 11.8,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 12.3,
+      "value": 1.5,
+      "ease": "out"
+     },
+     {
+      "time": 14,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.08
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Six digits. One perfect curve."
+  },
+  "youtube": {
+   "title": "1/7 hides a perfect ellipse",
+   "description": "Take the repeating digits of 1/7 and pair each one with the next.\n\nThe six points (1,4), (4,2), (2,8), (8,5), (5,7), (7,1) all lie on one ellipse, exactly. Five points always fix such a curve; the sixth has no reason to be on it, except the symmetry of the digits.\n\nFormula: 19x² + 36xy + 41y² − 333x − 531y + 1638 = 0\nSeries: Daily new formulas\n\n#math #mathsounds #numbers",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, one seventh ellipse, 142857, cyclic number, number patterns"
+  },
+  "about": {
+   "title": "The One-Seventh Ellipse",
+   "math": "1/7 = 0.142857142857… Pair neighbouring digits and read them as points. In this number the digits three places apart add up to 9 (1+8, 4+5, 2+7), so the points come in three pairs that mirror each other through (4.5, 4.5). Six points with such a centre always lie on one conic, and here it is an ellipse. Height is the pitch: first the digits as a tune, then the smooth curve.",
+   "aha": "It works with pairs of two digits as well: (14,42), (42,28), (28,85) and so on lie on another ellipse.",
+   "sources": [
+    {
+     "label": "The one-seventh ellipse, in D. Wells, The Penguin Dictionary of Curious and Interesting Numbers",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Slicing a Donut · 2026-12-28",
+  "mode": "3d",
+  "transport": {
+   "duration": 38,
+   "bpm": 84
+  },
+  "params": {
+   "a": 0,
+   "b": 0,
+   "c": 0,
+   "d": 0
+  },
+  "view": {
+   "xMin": -6.4,
+   "xMax": 6.4,
+   "yMin": -7.6,
+   "yMax": 5.2
+  },
+  "layers": [
+   {
+    "name": "Right cut",
+    "type": "parametric",
+    "exprs": {
+     "x": "sqrt(max(0, (2 + cos(acos(clamp(a - 2,-1,1))*tri(s)))^2 - a^2))",
+     "y": "sin(acos(clamp(a - 2,-1,1))*tri(s))",
+     "z": "a"
+    },
+    "range": {
+     "min": 0,
+     "max": 14
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 8400,
+    "width": 4.5,
+    "colorMode": "solid",
+    "color": "#ffd23f",
+    "color2": "#ffd23f",
+    "wave": "vibrato-lead",
+    "volume": 0.7,
+    "harmony": "fifth",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "kalimba",
+     "vibrato": 0.3
+    },
+    "caption": "(√(x² + a²) − 2)² + y² = 1"
+   },
+   {
+    "name": "Left cut",
+    "type": "parametric",
+    "exprs": {
+     "x": "-sqrt(max(0, (2 + cos(acos(clamp(a - 2,-1,1))*tri(s)))^2 - a^2))",
+     "y": "sin(acos(clamp(a - 2,-1,1))*tri(s))",
+     "z": "a"
+    },
+    "range": {
+     "min": 0,
+     "max": 14
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 8400,
+    "width": 4.5,
+    "color": "#ffd23f",
+    "color2": "#ffd23f",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   },
+   {
+    "name": "Knife",
+    "type": "parametric",
+    "exprs": {
+     "x": "3.4*clamp(2*tri(s),-1,1)",
+     "y": "1.45*clamp(2*tri(s + 0.25),-1,1)",
+     "z": "a"
+    },
+    "range": {
+     "min": 0,
+     "max": 38
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 6000,
+    "width": 0.8,
+    "color": "#9aa3d0",
+    "color2": "#9aa3d0",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   },
+   {
+    "name": "Donut",
+    "type": "psurface",
+    "exprs": {
+     "x": "(2 + cos(v))*cos(u)",
+     "y": "sin(v)",
+     "z": "(2 + cos(v))*sin(u)",
+     "pv": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2831853
+    },
+    "zMap": "none",
+    "pan": 0,
+    "surf": {
+     "vMin": 0,
+     "vMax": 6.2831853,
+     "nu": 72,
+     "nv": 28,
+     "solid": 0.06,
+     "wire": 0.2
+    },
+    "samples": 600,
+    "width": 0.8,
+    "color": "#ff8fb8",
+    "color2": "#ff8fb8",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#1b1038",
+   "gridColor": "#121626",
+   "axesColor": "#8d84c9",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.25,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.45,
+    "size": 3.6,
+    "floor": -1.5,
+    "step": 1
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "nebula",
+   "backdropColor": "#7a4dff",
+   "backdropMotion": "drift",
+   "fx": {
+    "style": "tube",
+    "tail": 1,
+    "hold": 0,
+    "intensity": 0.7
+   }
+  },
+  "camera": {
+   "ending": "pushin",
+   "endingSecs": 3,
+   "autoRotate": true,
+   "rotateSpeed": 0.8,
+   "fov": 42
+  },
+  "keyframes": {
+   "tracks": {
+    "params.a": [
+     {
+      "time": 0,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 0.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 15.5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 24,
+      "value": 1.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 29.5,
+      "value": 2.7,
+      "ease": "smooth"
+     },
+     {
+      "time": 34.5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 38,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 1.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 6,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 13,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.5,
+      "value": 1.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 1.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 29.5,
+      "value": 1.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 34.5,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.rotateSpeed": [
+     {
+      "time": 0,
+      "value": 2.2,
+      "ease": "smooth"
+     },
+     {
+      "time": 7,
+      "value": 0.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 14,
+      "value": -0.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": -1.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 28,
+      "value": -0.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 34,
+      "value": 0.8,
+      "ease": "smooth"
+     }
+    ],
+    "visual.bloom.strength": [
+     {
+      "time": 14,
+      "value": 0.16,
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": 0.34,
+      "ease": "smooth"
+     },
+     {
+      "time": 19,
+      "value": 0.16,
+      "ease": "smooth"
+     },
+     {
+      "time": 33,
+      "value": 0.16,
+      "ease": "smooth"
+     },
+     {
+      "time": 35,
+      "value": 0.28,
+      "ease": "smooth"
+     },
+     {
+      "time": 38,
+      "value": 0.2,
+      "ease": "smooth"
+     }
+    ],
+    "layer.0.color": [
+     {
+      "time": 14,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": "#4ff0d0",
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": "#4ff0d0",
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 33,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 35,
+      "value": "#4ff0d0",
+      "ease": "smooth"
+     }
+    ],
+    "layer.1.color": [
+     {
+      "time": 14,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": "#4ff0d0",
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": "#4ff0d0",
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 33,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 35,
+      "value": "#4ff0d0",
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.06
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Move the knife. Watch infinity appear."
+  },
+  "youtube": {
+   "title": "Cut a donut in the right place and you get infinity",
+   "description": "A flat knife slides through a donut.\n\nThrough the middle it cuts two circles. Exactly where it touches the inside of the hole, the two loops meet in a figure eight: for this donut it is Bernoulli's lemniscate, the infinity sign. Further out they melt into one oval.\n\nFormula: (√(x² + a²) − 2)² + y² = 1, the knife at distance a from the middle\nSeries: Daily new formulas\n\n#math #mathsounds #geometry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, torus slices, spiric section, lemniscate, donut math"
+  },
+  "about": {
+   "title": "Spiric Sections",
+   "math": "The donut has a tube of radius 1 around a circle of radius 2. A knife parallel to its axis, at distance a from the middle, cuts it in the curve (√(x² + a²) − 2)² + y² = 1. For a below 1 there are two loops, at a = 1 they touch, up to a = 3 there is one. When the knife's distance equals the tube's radius the cut is a Cassini oval, and since the big radius is twice the small one, here it is the lemniscate. Height is the pitch.",
+   "aha": "A tilted knife can do something stranger: at the right angle it cuts the donut in two perfect circles that cross.",
+   "sources": [
+    {
+     "label": "Perseus, a Greek geometer, studied these curves about 150 BC",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The War Nobody Wins · 2026-12-28",
+  "mode": "2d",
+  "transport": {
+   "duration": 50,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.08,
+   "xMax": 1.08,
+   "yMin": -2.25,
+   "yMax": 1.59
+  },
+  "layers": [
+   {
+    "name": "Balance of power",
+    "type": "ode",
+    "exprs": {
+     "x": "0.8660254*(((1 + 1.7320508*x - y)/3)*(((1 + 2*y)/3) - 1.3*((1 - 1.7320508*x - y)/3) - (-0.3*(((1 + 2*y)/3)*((1 - 1.7320508*x - y)/3) + ((1 - 1.7320508*x - y)/3)*((1 + 1.7320508*x - y)/3) + ((1 + 1.7320508*x - y)/3)*((1 + 2*y)/3)))) - ((1 - 1.7320508*x - y)/3)*(((1 + 1.7320508*x - y)/3) - 1.3*((1 + 2*y)/3) - (-0.3*(((1 + 2*y)/3)*((1 - 1.7320508*x - y)/3) + ((1 - 1.7320508*x - y)/3)*((1 + 1.7320508*x - y)/3) + ((1 + 1.7320508*x - y)/3)*((1 + 2*y)/3)))))",
+     "y": "((1 + 2*y)/3)*(((1 - 1.7320508*x - y)/3) - 1.3*((1 + 1.7320508*x - y)/3) - (-0.3*(((1 + 2*y)/3)*((1 - 1.7320508*x - y)/3) + ((1 - 1.7320508*x - y)/3)*((1 + 1.7320508*x - y)/3) + ((1 + 1.7320508*x - y)/3)*((1 + 2*y)/3)))) - 0.5*(((1 - 1.7320508*x - y)/3)*(((1 + 1.7320508*x - y)/3) - 1.3*((1 + 2*y)/3) - (-0.3*(((1 + 2*y)/3)*((1 - 1.7320508*x - y)/3) + ((1 - 1.7320508*x - y)/3)*((1 + 1.7320508*x - y)/3) + ((1 + 1.7320508*x - y)/3)*((1 + 2*y)/3)))) + ((1 + 1.7320508*x - y)/3)*(((1 + 2*y)/3) - 1.3*((1 - 1.7320508*x - y)/3) - (-0.3*(((1 + 2*y)/3)*((1 - 1.7320508*x - y)/3) + ((1 - 1.7320508*x - y)/3)*((1 + 1.7320508*x - y)/3) + ((1 + 1.7320508*x - y)/3)*((1 + 2*y)/3)))))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "sim": {
+     "x0": 0.12,
+     "y0": 0,
+     "z0": 0,
+     "dt": 0.02,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.5
+    },
+    "samples": 6000,
+    "width": 3.4,
+    "colorMode": "solid",
+    "color": "#4fc3ff",
+    "color2": "#ffffff",
+    "wave": "supersaw",
+    "volume": 0.55,
+    "harmony": "octave",
+    "detune": 6,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "bend": 0.25
+    },
+    "caption": "r′ = r (s − 1.3p − f)\ns′ = s (p − 1.3r − f)\np′ = p (r − 1.3s − f)"
+   },
+   {
+    "name": "The three corners",
+    "type": "parametric",
+    "exprs": {
+     "x": "(-0.8660254*clamp(mod(s,3),0,1) + 1.7320508*clamp(mod(s,3) - 1,0,1) - 0.8660254*clamp(mod(s,3) - 2,0,1))",
+     "y": "(1 - 1.5*clamp(mod(s,3),0,1) + 1.5*clamp(mod(s,3) - 2,0,1))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 300
+    },
+    "zMap": "none",
+    "pan": 0,
+    "samples": 9000,
+    "width": 0.8,
+    "color": "#b8a890",
+    "color2": "#e8dcc8",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-",
+    "colorMode": "solid"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#0b2440",
+   "gridColor": "#121626",
+   "axesColor": "#b9a58c",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.25,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "triangular",
+    "strength": 0.4,
+    "labels": false
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "embers",
+   "backdropColor": "#ff9a4a",
+   "backdropMotion": "drift",
+   "fx": {
+    "style": "pulse",
+    "tail": 1,
+    "hold": 0,
+    "intensity": 0.9
+   }
+  },
+  "camera": {
+   "ending": "blackout",
+   "endingSecs": 4
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 3.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 6,
+      "value": 3,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 1.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 44,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 50,
+      "value": 1.1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.roll": [
+     {
+      "time": 0,
+      "value": 24,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.shake": [
+     {
+      "time": 0,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 40,
+      "value": 0.25,
+      "ease": "smooth"
+     },
+     {
+      "time": 46,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "layer.0.color": [
+     {
+      "time": 0.0,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 0.77,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 1.27,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 2.11,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 2.61,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 3.45,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 3.95,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 4.81,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 5.31,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 6.17,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 6.67,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 7.55,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 8.05,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 8.97,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 9.47,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 10.41,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 10.91,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 11.9,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 12.4,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 13.46,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 13.96,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 15.11,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 15.61,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 16.88,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 17.38,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 18.82,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 19.32,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 20.98,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 21.48,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 23.46,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 23.96,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 26.32,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 26.82,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 29.73,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 30.23,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 33.81,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     },
+     {
+      "time": 34.31,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 38.79,
+      "value": "#4fc3ff",
+      "ease": "smooth"
+     },
+     {
+      "time": 39.29,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 44.95,
+      "value": "#ffd23f",
+      "ease": "smooth"
+     },
+     {
+      "time": 45.45,
+      "value": "#ff5a4f",
+      "ease": "smooth"
+     }
+    ],
+    "visual.background": [
+     {
+      "time": 0.0,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 0.77,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 1.27,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 2.11,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 2.61,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 3.45,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 3.95,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 4.81,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 5.31,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 6.17,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 6.67,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 7.55,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 8.05,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 8.97,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 9.47,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 10.41,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 10.91,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 11.9,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 12.4,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 13.46,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 13.96,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 15.11,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 15.61,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 16.88,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 17.38,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 18.82,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 19.32,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 20.98,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 21.48,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 23.46,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 23.96,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 26.32,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 26.82,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 29.73,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 30.23,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 33.81,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     },
+     {
+      "time": 34.31,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 38.79,
+      "value": "#0b2440",
+      "ease": "smooth"
+     },
+     {
+      "time": 39.29,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 44.95,
+      "value": "#33260a",
+      "ease": "smooth"
+     },
+     {
+      "time": 45.45,
+      "value": "#3a0f14",
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.05
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Rock rules. Then paper. Then scissors. Forever."
+  },
+  "youtube": {
+   "title": "Rock, paper, scissors: every king rules longer than the last",
+   "description": "Three rivals share one world. Rock beats scissors, scissors beat paper, paper beats rock.\n\nIf losing costs a little more than winning brings, the balance spirals outward. One side takes almost everything, then falls to the next, and every reign lasts longer than the one before. In these equations nobody ever quite dies out.\n\nFormula: r′ = r (s − 1.3p − f), s′ = s (p − 1.3r − f), p′ = p (r − 1.3s − f), f = the average payoff\nSeries: Daily new formulas\n\n#math #mathsounds #gametheory",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, rock paper scissors, evolutionary game theory, replicator equation, population dynamics"
+  },
+  "about": {
+   "title": "Rock, Paper, Scissors as an Equation",
+   "math": "r, s and p are the shares of the three rivals and always add up to 1, so every state is a point in a triangle: top corner all rock, left all scissors, right all paper. A share grows when it does better than the average f. A win brings 1, a loss costs 1.3. The colour shows who is largest: red rock, yellow scissors, blue paper. Height is the pitch.",
+   "aha": "In a real population, which is made of whole individuals, one side would die out when it gets this rare, and then the war has a winner after all. Side-blotched lizards in California play a real version of this game with three throat colours.",
+   "sources": [
+    {
+     "label": "R. May and W. Leonard (1975); B. Sinervo and C. Lively (1996), The rock–paper–scissors game and the evolution of alternative male strategies, Nature",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
