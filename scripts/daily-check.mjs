@@ -76,7 +76,8 @@ async function main() {
       if (p.audio?.trip?.amount > 0.5 || p.audio?.delay?.feedback > 0.45) fail(p, 'the sound is too busy: trip.amount at most 0.5, delay.feedback at most 0.45');
       if (p.mode !== 'circle' && loud.length > 2) fail(p, 'more than two audible layers: too busy');
       const co = p.mode === 'circle' ? p.circle?.look?.coords : p.visual?.coords;
-      if (!co?.type || co.type === 'off') if (DATE < VARIETY || !MATH_BACKDROPS.has(p.visual?.backdrop)) fail(p, 'no coordinate background (visual.coords, or circle.look.coords)');
+      const plane = p.mode === 'circle' && p.circle?.rule === 'fractal'; // the picture itself is the complex plane and fills the frame
+      if (!plane && (!co?.type || co.type === 'off')) if (DATE < VARIETY || !MATH_BACKDROPS.has(p.visual?.backdrop)) fail(p, 'no coordinate background (visual.coords, or circle.look.coords)');
       if (DATE < VARIETY && p.mode !== 'circle' && (p.visual?.backdrop ?? 'solid') !== 'solid') fail(p, 'visual.backdrop must be solid behind the coordinates');
       if (p.mode !== 'circle') for (const l of p.layers || []) if ((l.volume ?? 0.6) > 0.01 && !l.mute && !l.motion?.on) fail(p, `layer “${l.name}”: motion.on is off, the sound has to follow the movement`);
     }
@@ -105,7 +106,8 @@ const MATH_BACKDROPS = new Set(['blueprint', 'hex', 'topo', 'rings', 'horizon'])
 
 /** What repeats within the day, or from the days just before: titles, lengths, camera, backdrop, drawing style. */
 function variety(day, lib) {
-  const out = [], look = (p) => ({ backdrop: p.visual?.backdrop || 'solid', style: p.visual?.fx?.style || 'off', ending: p.camera?.ending || 'auto' });
+  // a Circle Lab scene or fractal paints its own picture: the scene itself counts as its look
+  const out = [], lab = (p) => p.mode === 'circle' && `scene ${p.circle?.rule}`, look = (p) => ({ backdrop: lab(p) || p.visual?.backdrop || 'solid', style: lab(p) || p.visual?.fx?.style || 'off', ending: p.camera?.ending || 'auto' });
   const title = (p) => p.youtube?.title || '', first = (s) => s.toLowerCase().split(/\s+/).slice(0, 2).join(' ');
   if (day.filter((p) => /\?\s*$/.test(title(p))).length > 1) out.push('titles: at most one of the day may be a question');
   const dates = [...new Set(lib.map((p) => p.$date).filter((d) => d && d < DATE))].sort();
