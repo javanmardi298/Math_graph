@@ -1,0 +1,1132 @@
+[
+ {
+  "name": "A Mountain Made of Tents · 2026-12-30",
+  "mode": "2d",
+  "transport": {
+   "duration": 28,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -0.07,
+   "xMax": 1.07,
+   "yMin": -1.06,
+   "yMax": 0.967
+  },
+  "layers": [
+   {
+    "name": "The mountain",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.5 - 0.5*tri(s/2 + 0.25))",
+     "y": "abs(1*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(1*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/1*clamp(floor(s) + 1 - 0,0,1) + abs(2*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(2*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/2*clamp(floor(s) + 1 - 1,0,1) + abs(4*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(4*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/4*clamp(floor(s) + 1 - 2,0,1) + abs(8*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(8*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/8*clamp(floor(s) + 1 - 3,0,1) + abs(16*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(16*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/16*clamp(floor(s) + 1 - 4,0,1) + abs(32*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(32*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/32*clamp(floor(s) + 1 - 5,0,1) + abs(64*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(64*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/64*clamp(floor(s) + 1 - 6,0,1) + abs(128*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(128*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/128*clamp(floor(s) + 1 - 7,0,1)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 8
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "gradient",
+    "samples": 24000,
+    "width": 4.5,
+    "color": "#7a4fd0",
+    "color2": "#ffe9b8",
+    "wave": "theremin",
+    "volume": 0.7,
+    "harmony": "octave",
+    "detune": 4,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "vibrato": 0.2
+    },
+    "caption": "y = d(x) + d(2x)/2 + d(4x)/4 + …"
+   },
+   {
+    "name": "The next tent",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.5 - 0.5*tri(s/2 + 0.25))",
+     "y": "-0.3 + 0.42*abs(2^floor(s)*(0.5 - 0.5*tri(s/2 + 0.25)) - floor(2^floor(s)*(0.5 - 0.5*tri(s/2 + 0.25)) + 0.5))/2^floor(s)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 8
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 16000,
+    "width": 1.6,
+    "color": "#c79bb0",
+    "color2": "#c79bb0",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#2b1f3f",
+   "gridColor": "#121626",
+   "axesColor": "#b79cc4",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.35,
+    "step": 0.25,
+    "labels": false
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "dusk",
+   "backdropColor": "#e08a6a",
+   "backdropMotion": "drift",
+   "fx": {
+    "style": "ink",
+    "tail": 1,
+    "hold": 2,
+    "intensity": 1
+   }
+  },
+  "camera": {
+   "ending": "crash",
+   "endingSecs": 2.5
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 1.7,
+      "ease": "smooth"
+     },
+     {
+      "time": 3.5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 14,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 19,
+      "value": 2.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 22.5,
+      "value": 3.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 0.7,
+      "ease": "smooth"
+     },
+     {
+      "time": 3.5,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 14,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 17,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 22.5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.roll": [
+     {
+      "time": 14,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": -9,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "layer.0.width": [
+     {
+      "time": 0,
+      "value": 8,
+      "ease": "smooth"
+     },
+     {
+      "time": 14,
+      "value": 5.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 22.5,
+      "value": 6,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 4,
+      "ease": "smooth"
+     }
+    ],
+    "visual.background": [
+     {
+      "time": 0,
+      "value": "#2b1f3f",
+      "ease": "smooth"
+     },
+     {
+      "time": 14,
+      "value": "#3b1f3f",
+      "ease": "smooth"
+     },
+     {
+      "time": 26,
+      "value": "#4a2a35",
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 5,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.07
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Only straight lines. Watch the slopes disappear."
+  },
+  "youtube": {
+   "title": "No tangent anywhere: a mountain made of tents",
+   "description": "Start with one tent. Add two tents of half the size, then four of a quarter, and so on.\n\nEvery step uses straight lines only, yet the finished mountain has no slope at any point. Even so, its top is exactly 2/3 high and the area under it is exactly 1/2.\n\nFormula: y = Σ d(2ⁿx) / 2ⁿ, where d is the distance to the nearest whole number\nSeries: Daily new formulas\n\n#math #mathsounds #calculus",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, blancmange curve, takagi curve, nowhere differentiable, fractal curve"
+  },
+  "about": {
+   "title": "The Blancmange Curve",
+   "math": "d(x) is the distance from x to the nearest whole number: a row of tents half a unit high. Each pass of the point adds the next row, twice as narrow and half as high (the thin line below shows it). The video adds eight rows; the true curve adds infinitely many. It never jumps, but it has a tangent nowhere. Height is the pitch, so the melody trembles more with every pass.",
+   "aha": "The area is easy: the rows add 1/4, 1/8, 1/16, … which makes 1/2.",
+   "sources": [
+    {
+     "label": "Teiji Takagi (1901), A simple example of a continuous function without derivative",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Three Rings, No Pair · 2026-12-30",
+  "mode": "3d",
+  "transport": {
+   "duration": 36,
+   "bpm": 84
+  },
+  "params": {
+   "a": 0,
+   "b": 0,
+   "c": 0,
+   "d": 0
+  },
+  "view": {
+   "xMin": -5.2,
+   "xMax": 5.2,
+   "yMin": -6.2,
+   "yMax": 4.2
+  },
+  "layers": [
+   {
+    "name": "Ring one",
+    "type": "parametric",
+    "exprs": {
+     "x": "0",
+     "y": "2*cos(s) + 1.3*b",
+     "z": "cos(s - pi/2)"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.6991
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 7200,
+    "width": 24,
+    "color": "#f0b429",
+    "color2": "#f0b429",
+    "wave": "brass",
+    "volume": 0.7,
+    "harmony": "fifth",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "vibrato": 0.2
+    },
+    "caption": "three ellipses, 2 long and 1 wide"
+   },
+   {
+    "name": "Ring three",
+    "type": "parametric",
+    "exprs": {
+     "x": "2*cos(3.14159265*(1 - a)*tri(s/6.2831853)) + 60*floor(a)",
+     "y": "sin(3.14159265*(1 - a)*tri(s/6.2831853))",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.6991
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 7200,
+    "width": 24,
+    "color": "#e8485c",
+    "color2": "#e8485c",
+    "wave": "warm-pad",
+    "volume": 0.4,
+    "harmony": "off",
+    "motion": {
+     "on": true,
+     "spark": "kalimba"
+    },
+    "caption": "-"
+   },
+   {
+    "name": "Ring two",
+    "type": "parametric",
+    "exprs": {
+     "x": "cos(s - pi/2)",
+     "y": "-1.5*b",
+     "z": "2*cos(s)"
+    },
+    "range": {
+     "min": 0,
+     "max": 37.6991
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 7200,
+    "width": 24,
+    "color": "#35a9dd",
+    "color2": "#35a9dd",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#163a40",
+   "gridColor": "#121626",
+   "axesColor": "#5f9a9a",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.3,
+    "size": 3,
+    "floor": -2.5,
+    "step": 1,
+    "labels": false
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "hex",
+   "backdropColor": "#4fb8a8",
+   "backdropMotion": "breathe",
+   "fx": {
+    "style": "off",
+    "tail": 1,
+    "hold": 0,
+    "intensity": 1
+   }
+  },
+  "camera": {
+   "ending": "whirl",
+   "endingSecs": 3,
+   "autoRotate": true,
+   "rotateSpeed": 1,
+   "fov": 40
+  },
+  "keyframes": {
+   "tracks": {
+    "params.a": [
+     {
+      "time": 0,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 19,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 23,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 36,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "params.b": [
+     {
+      "time": 0,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 13.2,
+      "value": 0.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 14.4,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 15.6,
+      "value": 0.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.8,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 24,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 36,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 2.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 6,
+      "value": 1.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 1.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 15,
+      "value": 1.45,
+      "ease": "smooth"
+     },
+     {
+      "time": 18.5,
+      "value": 1.45,
+      "ease": "smooth"
+     },
+     {
+      "time": 24,
+      "value": 1.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0.9,
+      "ease": "smooth"
+     }
+    ],
+    "camera.rotateSpeed": [
+     {
+      "time": 0,
+      "value": 7,
+      "ease": "smooth"
+     },
+     {
+      "time": 6,
+      "value": 5,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 0.3,
+      "ease": "smooth"
+     },
+     {
+      "time": 19,
+      "value": 0.3,
+      "ease": "smooth"
+     },
+     {
+      "time": 24,
+      "value": -1.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": -1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.shake": [
+     {
+      "time": 12,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 13.2,
+      "value": 0.35,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.8,
+      "value": 0.35,
+      "ease": "smooth"
+     },
+     {
+      "time": 18,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 18.6,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 19.4,
+      "value": 1.5,
+      "ease": "out"
+     },
+     {
+      "time": 21.5,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "layer.1.volume": [
+     {
+      "time": 0,
+      "value": 0.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 19,
+      "value": 0.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 22,
+      "value": 0.0001,
+      "ease": "smooth"
+     },
+     {
+      "time": 36,
+      "value": 0.0001,
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 0,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.05
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Pull as hard as you like. Now cut the red one."
+  },
+  "youtube": {
+   "title": "Three rings hold together, yet no two are linked",
+   "description": "Look at any two of these rings and forget the third: they are not linked at all.\n\nStill, the three cannot be pulled apart. Cut a single one, no matter which, and the other two simply slide away from each other.\n\nFormula: (0, 2cos s, sin s), (sin s, 0, 2cos s), (2cos s, sin s, 0)\nSeries: Daily new formulas\n\n#math #mathsounds #topology",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, borromean rings, knot theory, linked rings, topology"
+  },
+  "about": {
+   "title": "The Borromean Rings",
+   "math": "Each ring is an ellipse, 2 long and 1 wide to the sides, in one of the three coordinate planes. Gold goes round the outside of red, red goes round the outside of blue, blue goes round the outside of gold, so no two are linked, but all three together are locked. Height is the pitch: when the gold ring floats up at the end, its melody goes up with it.",
+   "aha": "It cannot be done with three perfect circles, whatever their sizes. At least one ring has to be bent or stretched.",
+   "sources": [
+    {
+     "label": "M. Freedman and R. Skora (1987): the Borromean rings are not made of round circles",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The House With Four Wings · 2026-12-30",
+  "mode": "3d",
+  "transport": {
+   "duration": 50,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -4.4,
+   "xMax": 4.4,
+   "yMin": -5.6,
+   "yMax": 3.2
+  },
+  "layers": [
+   {
+    "name": "Four wings",
+    "type": "ode",
+    "exprs": {
+     "x": "0.2*x + y*z",
+     "y": "0.01*x - 0.4*y - x*z",
+     "z": "-z - x*y"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "gradient",
+    "sim": {
+     "x0": -0.3005,
+     "y0": 0.0281,
+     "z0": 0.0105,
+     "dt": 0.02,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.45
+    },
+    "samples": 15000,
+    "width": 3,
+    "color": "#7ef0c4",
+    "color2": "#c08bff",
+    "wave": "choir",
+    "volume": 0.9,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "bend": 0.2
+    },
+    "caption": "x′ = 0.2x + yz\ny′ = 0.01x − 0.4y − xz\nz′ = −z − xy"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#12364a",
+   "gridColor": "#121626",
+   "axesColor": "#5f8fa8",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "cartesian",
+    "strength": 0.35,
+    "size": 2.4,
+    "floor": -2.2,
+    "step": 1,
+    "labels": false
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "aurora",
+   "backdropColor": "#3fd8a0",
+   "backdropMotion": "drift",
+   "fx": {
+    "style": "rainbow",
+    "tail": 1,
+    "hold": 4,
+    "intensity": 0.7
+   }
+  },
+  "camera": {
+   "ending": "reveal",
+   "endingSecs": 4,
+   "autoRotate": true,
+   "rotateSpeed": 0.5,
+   "fov": 42,
+   "track": 0
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 2.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 9,
+      "value": 1.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.2,
+      "value": 1.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 21.2,
+      "value": 1.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 27.2,
+      "value": 1.05,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 0.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 9,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.2,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 21.2,
+      "value": 0.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 27.2,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.fov": [
+     {
+      "time": 0,
+      "value": 62,
+      "ease": "smooth"
+     },
+     {
+      "time": 9,
+      "value": 42,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.2,
+      "value": 42,
+      "ease": "smooth"
+     },
+     {
+      "time": 21.2,
+      "value": 58,
+      "ease": "smooth"
+     },
+     {
+      "time": 27.2,
+      "value": 42,
+      "ease": "smooth"
+     }
+    ],
+    "camera.rotateSpeed": [
+     {
+      "time": 0,
+      "value": 0.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 0.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 44,
+      "value": 1.6,
+      "ease": "smooth"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 1.4,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 1.9,
+      "value": 1.45,
+      "ease": "out"
+     },
+     {
+      "time": 3.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 19.6,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 20.1,
+      "value": 1.45,
+      "ease": "out"
+     },
+     {
+      "time": 22.1,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 22.200000000000003,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 21.2,
+      "value": 1.45,
+      "ease": "out"
+     },
+     {
+      "time": 23.2,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "visual.fx.intensity": [
+     {
+      "time": 0,
+      "value": 0.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 46,
+      "value": 0.75,
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.05
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "One corridor. Four wings. It never says where next."
+  },
+  "youtube": {
+   "title": "The path through these four wings never repeats",
+   "description": "One point follows three simple equations. It circles in one wing for a while, drops back to the middle and swings out again.\n\nIt finds all four wings, but the order never settles into a pattern: the equations contain no chance at all, and still nobody can tell the next wing far ahead.\n\nFormula: x′ = 0.2x + yz, y′ = 0.01x − 0.4y − xz, z′ = −z − xy\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, four wing attractor, strange attractor, chaos theory, butterfly effect"
+  },
+  "about": {
+   "title": "A Four-Wing Attractor",
+   "math": "The famous Lorenz butterfly has two wings; this flow has four, one in each quarter of the x–y plane. The point leaves the middle along the x direction, spirals, and falls back. A difference too small to measure decides which wing comes next. The picture flashes when the point enters a wing for the first time. Height (y) is the pitch.",
+   "aha": "The equations use only three products, yz, xz and xy, and three simple linear terms with one tiny extra: 0.01x.",
+   "sources": [
+    {
+     "label": "Z. Wang, Y. Sun, B. J. van Wyk, G. Qi, M. A. van Wyk (2009), A 3-D four-wing attractor and its analysis",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
