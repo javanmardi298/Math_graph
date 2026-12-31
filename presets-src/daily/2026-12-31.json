@@ -1,0 +1,1598 @@
+[
+ {
+  "name": "Fireworks Have a Roof · 2026-12-31",
+  "mode": "2d",
+  "transport": {
+   "duration": 26,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -2.2,
+   "xMax": 2.2,
+   "yMin": -5.55,
+   "yMax": 2.27
+  },
+  "layers": [
+   {
+    "name": "Spark 75°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.258819*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.965926*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 4,
+    "color": "#defa55",
+    "color2": "#defa55",
+    "wave": "flute-breath",
+    "volume": 0.75,
+    "harmony": "fifth",
+    "detune": 4,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "bend": 0.3
+    },
+    "caption": "y = x tan θ − x² / (2 cos² θ)"
+   },
+   {
+    "name": "The roof",
+    "type": "parametric",
+    "exprs": {
+     "x": "(-1.95 + 3.9*clamp((s - 0.35769)*3.61111,0,1))",
+     "y": "0.5 - (-1.95 + 3.9*clamp((s - 0.35769)*3.61111,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 5000,
+    "width": 6,
+    "color": "#fff3c4",
+    "color2": "#fff3c4",
+    "wave": "vibrato-lead",
+    "volume": 0.0001,
+    "harmony": "octave",
+    "detune": 4,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "vibrato": 0.25
+    },
+    "caption": "roof:  y = ½ − x²/2"
+   },
+   {
+    "name": "All sparks at one moment",
+    "type": "parametric",
+    "exprs": {
+     "x": "(2.1*clamp(t/9,0,1) - 2.1*clamp((t - 17)*50,0,1) + 2.1*clamp((t - 17)/7,0,1))*cos(6.2831853*s)",
+     "y": "(2.1*clamp(t/9,0,1) - 2.1*clamp((t - 17)*50,0,1) + 2.1*clamp((t - 17)/7,0,1))*sin(6.2831853*s) - (2.1*clamp(t/9,0,1) - 2.1*clamp((t - 17)*50,0,1) + 2.1*clamp((t - 17)/7,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 60
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 9000,
+    "width": 1.6,
+    "color": "#9ad7ff",
+    "color2": "#9ad7ff",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 15°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.965926*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.258819*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fab555",
+    "color2": "#fab555",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 35°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.819152*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.573576*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fae055",
+    "color2": "#fae055",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 55°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.573576*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.819152*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#f2fa55",
+    "color2": "#f2fa55",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 95°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.087156*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.996195*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#dafa55",
+    "color2": "#dafa55",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 115°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.422618*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.906308*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#e6fa55",
+    "color2": "#e6fa55",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 135°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.707107*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.707107*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#faf355",
+    "color2": "#faf355",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 155°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.906308*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.422618*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#facb55",
+    "color2": "#facb55",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 175°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.996195*(2.1*clamp(2.888889*s,0,1))",
+     "y": "0.087156*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa9d55",
+    "color2": "#fa9d55",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 195°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.965926*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.258819*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa6d55",
+    "color2": "#fa6d55",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 215°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.819152*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.573576*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa5569",
+    "color2": "#fa5569",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 235°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.573576*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.819152*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa558b",
+    "color2": "#fa558b",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 255°",
+    "type": "parametric",
+    "exprs": {
+     "x": "-0.258819*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.965926*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa55a0",
+    "color2": "#fa55a0",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 275°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.087156*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.996195*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa55a4",
+    "color2": "#fa55a4",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 295°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.422618*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.906308*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa5598",
+    "color2": "#fa5598",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 315°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.707107*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.707107*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa557c",
+    "color2": "#fa557c",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 335°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.906308*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.422618*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa5655",
+    "color2": "#fa5655",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Spark 355°",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.996195*(2.1*clamp(2.888889*s,0,1))",
+     "y": "-0.087156*(2.1*clamp(2.888889*s,0,1)) - (2.1*clamp(2.888889*s,0,1))^2/2",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 900,
+    "width": 3,
+    "color": "#fa8555",
+    "color2": "#fa8555",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#0d1030",
+   "gridColor": "#121626",
+   "axesColor": "#6f7fc0",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "parabolic",
+    "strength": 0.25,
+    "labels": false
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "bokeh",
+   "backdropColor": "#ff9d5c",
+   "backdropMotion": "drift",
+   "fx": {
+    "style": "tube",
+    "tail": 1,
+    "hold": 0,
+    "intensity": 0.7
+   }
+  },
+  "camera": {
+   "ending": "flare",
+   "endingSecs": 2.5
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 3.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 1.2,
+      "value": 3.2,
+      "ease": "smooth"
+     },
+     {
+      "time": 8,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 17,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 17.6,
+      "value": 1.12,
+      "ease": "out"
+     },
+     {
+      "time": 24,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 2.5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 8,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 26,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.shake": [
+     {
+      "time": 0,
+      "value": 0.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 1.4,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 17,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 17.3,
+      "value": 0.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 18.4,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 0,
+      "value": 1.9,
+      "ease": "out"
+     },
+     {
+      "time": 1.6,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 9.3,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 17,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 17.2,
+      "value": 1.6,
+      "ease": "out"
+     },
+     {
+      "time": 18.6,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "layer.0.volume": [
+     {
+      "time": 0,
+      "value": 0.75,
+      "ease": "smooth"
+     },
+     {
+      "time": 8.6,
+      "value": 0.75,
+      "ease": "smooth"
+     },
+     {
+      "time": 9.6,
+      "value": 0.0001,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.9,
+      "value": 0.0001,
+      "ease": "smooth"
+     }
+    ],
+    "layer.1.volume": [
+     {
+      "time": 0,
+      "value": 0.0001,
+      "ease": "smooth"
+     },
+     {
+      "time": 8.8,
+      "value": 0.0001,
+      "ease": "smooth"
+     },
+     {
+      "time": 9.8,
+      "value": 0.75,
+      "ease": "smooth"
+     }
+    ],
+    "visual.background": [
+     {
+      "time": 0,
+      "value": "#2a1540",
+      "ease": "smooth"
+     },
+     {
+      "time": 9,
+      "value": "#0d1030",
+      "ease": "smooth"
+     },
+     {
+      "time": 17,
+      "value": "#241040",
+      "ease": "smooth"
+     },
+     {
+      "time": 26,
+      "value": "#0d1030",
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.07
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Light it. Not one spark gets over the line."
+  },
+  "youtube": {
+   "title": "Fireworks never cross this curve",
+   "description": "A firework bursts and throws its sparks in every direction with the same speed.\n\nAt every moment the sparks sit on one perfect circle, which grows while it falls. And all of them stay under a single parabola, however long you watch: that is the roof of the firework.\n\nFormula: y = x tan θ − x² / (2 cos² θ), roof: y = ½ − x²/2 (no air, speed 1, gravity 1)\nSeries: Daily new formulas\n\n#math #mathsounds #physics",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, fireworks math, parabola of safety, projectile motion, new year math"
+  },
+  "about": {
+   "title": "The Parabola of Safety",
+   "math": "Without air every spark flies on a parabola: x = t cos θ, y = t sin θ − t²/2. At time t all sparks lie on a circle of radius t whose centre has dropped by t²/2 (the thin blue ring). All the parabolas touch one more parabola from below, y = ½ − x²/2, and no spark can ever pass it. The focus of the roof is exactly the point of the burst. Height is the pitch.",
+   "aha": "Real sparks are slowed by the air, so they stay even lower.",
+   "sources": [
+    {
+     "label": "Evangelista Torricelli, De motu (1644), the envelope of all shots",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Eleven Meetings Before Midnight · 2026-12-31",
+  "mode": "2d",
+  "transport": {
+   "duration": 44,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.95,
+   "xMax": 1.95,
+   "yMin": -4.17,
+   "yMax": 2.76
+  },
+  "layers": [
+   {
+    "name": "The pen on the hands",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.95*sin(s) + 0.8*sin(12*s)",
+     "y": "0.95*cos(s) + 0.8*cos(12*s)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2831853
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "gradient",
+    "samples": 9000,
+    "width": 4.5,
+    "color": "#ff8a5c",
+    "color2": "#8affd2",
+    "wave": "church-organ",
+    "volume": 0.6,
+    "harmony": "octave",
+    "detune": 4,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "vibrato": 0.15
+    },
+    "caption": "x = 0.95 sin t + 0.8 sin 12t\ny = 0.95 cos t + 0.8 cos 12t"
+   },
+   {
+    "name": "The hands",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.95*clamp((1 + tri(s)),0,1)*sin(0.1427997*t) + 0.8*clamp((1 + tri(s)) - 1,0,1)*sin(12*0.1427997*t)",
+     "y": "0.95*clamp((1 + tri(s)),0,1)*cos(0.1427997*t) + 0.8*clamp((1 + tri(s)) - 1,0,1)*cos(12*0.1427997*t)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 88
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 5000,
+    "width": 5,
+    "color": "#f6ead0",
+    "color2": "#f6ead0",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#2a1c14",
+   "gridColor": "#121626",
+   "axesColor": "#c9a46a",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "polar",
+    "strength": 0.45,
+    "labels": false,
+    "step": 0.5
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "rings",
+   "backdropColor": "#d8a24a",
+   "backdropMotion": "breathe",
+   "fx": {
+    "style": "string",
+    "tail": 1,
+    "hold": 3,
+    "intensity": 0.85,
+    "strings": 120,
+    "stringAlpha": 0.1
+   }
+  },
+  "camera": {
+   "ending": "spin",
+   "endingSecs": 3
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 2.2,
+      "ease": "smooth"
+     },
+     {
+      "time": 4,
+      "value": 1.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 36,
+      "value": 1.35,
+      "ease": "smooth"
+     },
+     {
+      "time": 41,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 0.7,
+      "ease": "smooth"
+     },
+     {
+      "time": 4,
+      "value": 0.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.roll": [
+     {
+      "time": 0,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 28,
+      "value": -18,
+      "ease": "smooth"
+     },
+     {
+      "time": 41,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 3.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 4.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 4.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 7.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 8.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 8.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 11.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 12.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 12.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 15.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 16.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 19.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 20.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 20.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 23.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 24.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 24.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 27.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 28.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 28.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 31.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 32.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 32.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 35.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 36.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 36.9,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 39.7,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 40.0,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 40.9,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "visual.fx.stringAlpha": [
+     {
+      "time": 0,
+      "value": 0.05,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 42,
+      "value": 0.22,
+      "ease": "smooth"
+     }
+    ],
+    "visual.letterbox": [
+     {
+      "time": 36,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 41,
+      "value": 0.06,
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 0,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.05
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Count the flashes until midnight."
+  },
+  "youtube": {
+   "title": "Clock hands meet eleven times, not twelve",
+   "description": "Fix the minute hand to the tip of the hour hand, put a pen on its end and let twelve hours pass.\n\nThe pen draws a flower with eleven petals. Each petal tip is a moment when the two hands point the same way, and that happens every 65 minutes and 27 seconds: eleven times in twelve hours, not twelve.\n\nFormula: x = 0.95 sin t + 0.8 sin 12t, y = 0.95 cos t + 0.8 cos 12t\nSeries: Daily new formulas\n\n#math #mathsounds #clock",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, clock math, clock hands overlap, new year countdown, epicycloid"
+  },
+  "about": {
+   "title": "When Do the Hands Meet?",
+   "math": "In twelve hours the hour hand turns once and the minute hand twelve times, so the minute hand gains eleven rounds and meets the hour hand eleven times. The meetings are 12/11 of an hour apart, 1 h 5 min 27.3 s. In the drawing the minute hand is carried by the hour hand: the pen is farthest out exactly when both point the same way, and the picture flashes. Height is the pitch.",
+   "aha": "The last meeting before midnight is at about 10:54:33, so in the final hour of the year the hands meet only at midnight itself.",
+   "sources": [
+    {
+     "label": "A classic puzzle of clock arithmetic",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "2027 in One Thread · 2026-12-31",
+  "mode": "3d",
+  "transport": {
+   "duration": 56,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -5.6,
+   "xMax": 5.6,
+   "yMin": -6.9,
+   "yMax": 4.3
+  },
+  "layers": [
+   {
+    "name": "The thread",
+    "type": "parametric",
+    "exprs": {
+     "x": "(2 + 0.95*cos(27*s))*cos(20*s)",
+     "y": "0.95*sin(27*s)",
+     "z": "(2 + 0.95*cos(27*s))*sin(20*s)"
+    },
+    "range": {
+     "min": 0,
+     "max": 6.2831853
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "gradient",
+    "samples": 20000,
+    "width": 3.2,
+    "color": "#ff5fa2",
+    "color2": "#5cc8ff",
+    "wave": "supersaw",
+    "volume": 0.55,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "kalimba",
+     "bend": 0.2
+    },
+    "caption": "x = (2 + cos 27t) cos 20t\ny = sin 27t\nz = (2 + cos 27t) sin 20t"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#1a1440",
+   "gridColor": "#121626",
+   "axesColor": "#7a78c8",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "polar",
+    "strength": 0.35,
+    "size": 3.2,
+    "floor": -1.7,
+    "step": 1,
+    "labels": false
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "tunnel",
+   "backdropColor": "#8a6cff",
+   "backdropMotion": "zoom",
+   "fx": {
+    "style": "pulse",
+    "tail": 1,
+    "hold": 5,
+    "intensity": 0.8
+   }
+  },
+  "camera": {
+   "ending": "rise",
+   "endingSecs": 4,
+   "autoRotate": true,
+   "rotateSpeed": 0.6,
+   "fov": 45
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 2.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 8,
+      "value": 1.7,
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 34,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 41,
+      "value": 1.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 49,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 0.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 8,
+      "value": 0.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 34,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 38,
+      "value": 0.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 44,
+      "value": 0.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 49,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.fov": [
+     {
+      "time": 0,
+      "value": 64,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 45,
+      "ease": "smooth"
+     },
+     {
+      "time": 34,
+      "value": 45,
+      "ease": "smooth"
+     },
+     {
+      "time": 41,
+      "value": 62,
+      "ease": "smooth"
+     },
+     {
+      "time": 49,
+      "value": 45,
+      "ease": "smooth"
+     }
+    ],
+    "camera.rotateSpeed": [
+     {
+      "time": 0,
+      "value": 0.3,
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": 1.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 34,
+      "value": 0.4,
+      "ease": "smooth"
+     },
+     {
+      "time": 49,
+      "value": 2.4,
+      "ease": "smooth"
+     }
+    ],
+    "visual.fx.intensity": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0.7,
+      "ease": "smooth"
+     },
+     {
+      "time": 56,
+      "value": 0.6,
+      "ease": "smooth"
+     }
+    ],
+    "layer.0.width": [
+     {
+      "time": 0,
+      "value": 5,
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": 3.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 49,
+      "value": 2.6,
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "hirajoshi",
+   "root": 7,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.06
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "20 times round. 27 times through. One thread."
+  },
+  "youtube": {
+   "title": "2027 tied into a single knot",
+   "description": "The new year as a shape: a thread goes 20 times round a ring while it winds 27 times through the hole.\n\n20 and 27 have no common divisor, so it is one single thread that closes only at the very end. With 20 and 26 it would fall apart into two separate threads.\n\nFormula: x = (2 + cos 27t) cos 20t, y = sin 27t, z = (2 + cos 27t) sin 20t\nSeries: Daily new formulas\n\n#math #mathsounds #knots",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, 2027 math, torus knot, knot theory, happy new year math"
+  },
+  "about": {
+   "title": "The (20, 27) Torus Knot",
+   "math": "The thread lies on a ring: 20 rounds the long way while it winds 27 times through the hole. Because 20 and 27 share no divisor, it passes through every one of its strands before it comes home. Height is the pitch: one wave for each time through the hole, 27 in all.",
+   "aha": "2027 itself is a prime number, and so is 2029: twin primes. The next twin primes after them are 2081 and 2083.",
+   "sources": [
+    {
+     "label": "Torus knots, in C. Adams, The Knot Book",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
