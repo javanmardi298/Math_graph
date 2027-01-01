@@ -1,0 +1,1960 @@
+[
+ {
+  "name": "Seven Beads That Never Let Go · 2027-01-01",
+  "mode": "2d",
+  "transport": {
+   "duration": 32,
+   "bpm": 84
+  },
+  "params": {
+   "a": 0,
+   "b": 0,
+   "c": 0,
+   "d": 0
+  },
+  "view": {
+   "xMin": -1.22,
+   "xMax": 1.22,
+   "yMin": -2.62,
+   "yMax": 1.72
+  },
+  "layers": [
+   {
+    "name": "A dot on one bead",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*s) - 0.302593*sin(1.374447*s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*s) + 0.302593*cos(1.374447*s)))^2 + (a*(0.697407*sin(0.589049*s) - 0.302593*sin(1.374447*s)))^2)",
+     "y": "(((0.697407*cos(0.589049*s) + 0.302593*cos(1.374447*s)) + a)*(1 + a*(0.697407*cos(0.589049*s) + 0.302593*cos(1.374447*s))) + a*(0.697407*sin(0.589049*s) - 0.302593*sin(1.374447*s))^2)/((1 + a*(0.697407*cos(0.589049*s) + 0.302593*cos(1.374447*s)))^2 + (a*(0.697407*sin(0.589049*s) - 0.302593*sin(1.374447*s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 32
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 6000,
+    "width": 2,
+    "color": "#9d8cf0",
+    "color2": "#9d8cf0",
+    "wave": "flute-synth",
+    "volume": 0.7,
+    "harmony": "fifth",
+    "detune": 4,
+    "motion": {
+     "on": true,
+     "spark": "kalimba",
+     "bend": 0.25
+    },
+    "caption": "w = (z + a) / (1 + a z)"
+   },
+   {
+    "name": "Outer ring",
+    "type": "parametric",
+    "exprs": {
+     "x": "(1.000000*sin(s))*(1 - a^2)/((1 + a*(1.000000*cos(s)))^2 + (a*(1.000000*sin(s)))^2)",
+     "y": "(((1.000000*cos(s)) + a)*(1 + a*(1.000000*cos(s))) + a*(1.000000*sin(s))^2)/((1 + a*(1.000000*cos(s)))^2 + (a*(1.000000*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 3,
+    "color": "#f2e8ff",
+    "color2": "#f2e8ff",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Inner ring",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.394813*sin(s))*(1 - a^2)/((1 + a*(0.394813*cos(s)))^2 + (a*(0.394813*sin(s)))^2)",
+     "y": "(((0.394813*cos(s)) + a)*(1 + a*(0.394813*cos(s))) + a*(0.394813*sin(s))^2)/((1 + a*(0.394813*cos(s)))^2 + (a*(0.394813*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 3,
+    "color": "#f2e8ff",
+    "color2": "#f2e8ff",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Bead 1",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*t + 0.000000) + 0.302593*sin(s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*t + 0.000000) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 0.000000) + 0.302593*sin(s)))^2)",
+     "y": "(((0.697407*cos(0.589049*t + 0.000000) + 0.302593*cos(s)) + a)*(1 + a*(0.697407*cos(0.589049*t + 0.000000) + 0.302593*cos(s))) + a*(0.697407*sin(0.589049*t + 0.000000) + 0.302593*sin(s))^2)/((1 + a*(0.697407*cos(0.589049*t + 0.000000) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 0.000000) + 0.302593*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 5,
+    "color": "#fa4b6b",
+    "color2": "#fa4b6b",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Bead 2",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*t + 0.897598) + 0.302593*sin(s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*t + 0.897598) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 0.897598) + 0.302593*sin(s)))^2)",
+     "y": "(((0.697407*cos(0.589049*t + 0.897598) + 0.302593*cos(s)) + a)*(1 + a*(0.697407*cos(0.589049*t + 0.897598) + 0.302593*cos(s))) + a*(0.697407*sin(0.589049*t + 0.897598) + 0.302593*sin(s))^2)/((1 + a*(0.697407*cos(0.589049*t + 0.897598) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 0.897598) + 0.302593*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 5,
+    "color": "#fac24b",
+    "color2": "#fac24b",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Bead 3",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*t + 1.795196) + 0.302593*sin(s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*t + 1.795196) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 1.795196) + 0.302593*sin(s)))^2)",
+     "y": "(((0.697407*cos(0.589049*t + 1.795196) + 0.302593*cos(s)) + a)*(1 + a*(0.697407*cos(0.589049*t + 1.795196) + 0.302593*cos(s))) + a*(0.697407*sin(0.589049*t + 1.795196) + 0.302593*sin(s))^2)/((1 + a*(0.697407*cos(0.589049*t + 1.795196) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 1.795196) + 0.302593*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 5,
+    "color": "#9dfa4b",
+    "color2": "#9dfa4b",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Bead 4",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*t + 2.692794) + 0.302593*sin(s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*t + 2.692794) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 2.692794) + 0.302593*sin(s)))^2)",
+     "y": "(((0.697407*cos(0.589049*t + 2.692794) + 0.302593*cos(s)) + a)*(1 + a*(0.697407*cos(0.589049*t + 2.692794) + 0.302593*cos(s))) + a*(0.697407*sin(0.589049*t + 2.692794) + 0.302593*sin(s))^2)/((1 + a*(0.697407*cos(0.589049*t + 2.692794) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 2.692794) + 0.302593*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 5,
+    "color": "#4bfa90",
+    "color2": "#4bfa90",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Bead 5",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*t + 3.590392) + 0.302593*sin(s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*t + 3.590392) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 3.590392) + 0.302593*sin(s)))^2)",
+     "y": "(((0.697407*cos(0.589049*t + 3.590392) + 0.302593*cos(s)) + a)*(1 + a*(0.697407*cos(0.589049*t + 3.590392) + 0.302593*cos(s))) + a*(0.697407*sin(0.589049*t + 3.590392) + 0.302593*sin(s))^2)/((1 + a*(0.697407*cos(0.589049*t + 3.590392) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 3.590392) + 0.302593*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 5,
+    "color": "#4bcffa",
+    "color2": "#4bcffa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Bead 6",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*t + 4.487990) + 0.302593*sin(s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*t + 4.487990) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 4.487990) + 0.302593*sin(s)))^2)",
+     "y": "(((0.697407*cos(0.589049*t + 4.487990) + 0.302593*cos(s)) + a)*(1 + a*(0.697407*cos(0.589049*t + 4.487990) + 0.302593*cos(s))) + a*(0.697407*sin(0.589049*t + 4.487990) + 0.302593*sin(s))^2)/((1 + a*(0.697407*cos(0.589049*t + 4.487990) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 4.487990) + 0.302593*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 5,
+    "color": "#5e4bfa",
+    "color2": "#5e4bfa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Bead 7",
+    "type": "parametric",
+    "exprs": {
+     "x": "(0.697407*sin(0.589049*t + 5.385587) + 0.302593*sin(s))*(1 - a^2)/((1 + a*(0.697407*cos(0.589049*t + 5.385587) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 5.385587) + 0.302593*sin(s)))^2)",
+     "y": "(((0.697407*cos(0.589049*t + 5.385587) + 0.302593*cos(s)) + a)*(1 + a*(0.697407*cos(0.589049*t + 5.385587) + 0.302593*cos(s))) + a*(0.697407*sin(0.589049*t + 5.385587) + 0.302593*sin(s))^2)/((1 + a*(0.697407*cos(0.589049*t + 5.385587) + 0.302593*cos(s)))^2 + (a*(0.697407*sin(0.589049*t + 5.385587) + 0.302593*sin(s)))^2)",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 31.4159265
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 4000,
+    "width": 5,
+    "color": "#f34bfa",
+    "color2": "#f34bfa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#22123a",
+   "gridColor": "#121626",
+   "axesColor": "#8a6fb8",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "polar",
+    "strength": 0.5,
+    "labels": false,
+    "step": 0.25
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "gradient",
+   "backdropColor": "#ff7f9f",
+   "backdropMotion": "breathe",
+   "fx": {
+    "style": "ants",
+    "tail": 1,
+    "hold": 2.5,
+    "intensity": 0.6
+   }
+  },
+  "camera": {
+   "ending": "drop",
+   "endingSecs": 2.5
+  },
+  "keyframes": {
+   "tracks": {
+    "params.a": [
+     {
+      "time": 0,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 6,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 11,
+      "value": 0.55,
+      "ease": "smooth"
+     },
+     {
+      "time": 15,
+      "value": 0.55,
+      "ease": "smooth"
+     },
+     {
+      "time": 21,
+      "value": -0.55,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": -0.55,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 2.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 15,
+      "value": 1.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 19,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 32,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 0.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 15,
+      "value": 0.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 19,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.roll": [
+     {
+      "time": 0,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 15,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 21,
+      "value": 14,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 14,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "visual.fx.style": [
+     {
+      "time": 0,
+      "value": "ants",
+      "ease": "hold"
+     },
+     {
+      "time": 29,
+      "value": "echo",
+      "ease": "hold"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 28.8,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 29.2,
+      "value": 1.35,
+      "ease": "out"
+     },
+     {
+      "time": 31,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "visual.background": [
+     {
+      "time": 0,
+      "value": "#22123a",
+      "ease": "smooth"
+     },
+     {
+      "time": 11,
+      "value": "#3a1430",
+      "ease": "smooth"
+     },
+     {
+      "time": 21,
+      "value": "#122a48",
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": "#22123a",
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "insen",
+   "root": 4,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.06
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Squeeze the ring. Every bead still touches."
+  },
+  "youtube": {
+   "title": "Seven beads squeezed in a ring and no gap ever opens",
+   "description": "Seven circles sit between two rings, each touching both rings and both neighbours.\n\nPush the inner ring off centre with one formula and the beads change size, but every touch survives. And wherever the first bead starts, the chain always closes with exactly seven.\n\nFormula: w = (z + a) / (1 + a z)\nSeries: Daily new formulas\n\n#math #mathsounds #geometry",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, steiner chain, steiner porism, mobius transformation, circle inversion"
+  },
+  "about": {
+   "title": "Steiner's Porism",
+   "math": "Between two circles with one centre it is easy to fit seven equal beads: the ratio of the rings must be (1 + sin(π/7)) / (1 − sin(π/7)) ≈ 2.53. The map w = (z + a)/(1 + a z) keeps the outer ring in place, pushes the inner one aside and turns circles into circles, so touching beads stay touching. The height of a dot rolling on one bead is the pitch.",
+   "aha": "Because it closes in the even picture from any starting angle, it closes in every squeezed one too: either always or never.",
+   "sources": [
+    {
+     "label": "Jakob Steiner, 1826; see H. S. M. Coxeter, Introduction to Geometry",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "The Planet That Walks Backwards · 2027-01-01",
+  "mode": "3d",
+  "transport": {
+   "duration": 46,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -1.75,
+   "xMax": 1.75,
+   "yMin": -2.1,
+   "yMax": 1.4
+  },
+  "layers": [
+   {
+    "name": "The planet",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.91775*((0.76604*sin(1.5707963*s))*cos(6.2831853*clamp((s - 16)/30,0,1)) + (cos(1.5707963*s)^2 + 0.64279*sin(1.5707963*s)^2)*sin(6.2831853*clamp((s - 16)/30,0,1))) - 0.39715*(-0.35721*sin(1.5707963*s)*cos(1.5707963*s))",
+     "y": "0.39715*((0.76604*sin(1.5707963*s))*cos(6.2831853*clamp((s - 16)/30,0,1)) + (cos(1.5707963*s)^2 + 0.64279*sin(1.5707963*s)^2)*sin(6.2831853*clamp((s - 16)/30,0,1))) + 0.91775*(-0.35721*sin(1.5707963*s)*cos(1.5707963*s))",
+     "z": "((cos(1.5707963*s)^2 + 0.64279*sin(1.5707963*s)^2)*cos(6.2831853*clamp((s - 16)/30,0,1)) - (0.76604*sin(1.5707963*s))*sin(6.2831853*clamp((s - 16)/30,0,1)))"
+    },
+    "range": {
+     "min": 0,
+     "max": 46
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "gradient",
+    "samples": 12000,
+    "width": 5,
+    "color": "#ffd27a",
+    "color2": "#ff6f91",
+    "wave": "glass-pad",
+    "volume": 0.75,
+    "harmony": "octave",
+    "detune": 5,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "vibrato": 0.2
+    },
+    "caption": "x = sin α sin t\ny = (cos α − 1) sin t cos t\nz = cos² t + cos α sin² t"
+   },
+   {
+    "name": "Inner sphere",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.91775*((0.76604*sin(s))*cos(6.2831853*clamp((t - 16)/30,0,1)) + (cos(1.5707963*t)*cos(s) + 0.64279*sin(1.5707963*t)*sin(s))*sin(6.2831853*clamp((t - 16)/30,0,1))) - 0.39715*(0.64279*cos(1.5707963*t)*sin(s) - sin(1.5707963*t)*cos(s))",
+     "y": "0.39715*((0.76604*sin(s))*cos(6.2831853*clamp((t - 16)/30,0,1)) + (cos(1.5707963*t)*cos(s) + 0.64279*sin(1.5707963*t)*sin(s))*sin(6.2831853*clamp((t - 16)/30,0,1))) + 0.91775*(0.64279*cos(1.5707963*t)*sin(s) - sin(1.5707963*t)*cos(s))",
+     "z": "((cos(1.5707963*t)*cos(s) + 0.64279*sin(1.5707963*t)*sin(s))*cos(6.2831853*clamp((t - 16)/30,0,1)) - (0.76604*sin(s))*sin(6.2831853*clamp((t - 16)/30,0,1)))"
+    },
+    "range": {
+     "min": 0,
+     "max": 150
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 9000,
+    "width": 1.6,
+    "color": "#7fd0ff",
+    "color2": "#7fd0ff",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Outer sphere",
+    "type": "parametric",
+    "exprs": {
+     "x": "0.91775*((0)*cos(6.2831853*clamp((t - 16)/30,0,1)) + (cos(s))*sin(6.2831853*clamp((t - 16)/30,0,1))) - 0.39715*(sin(s))",
+     "y": "0.39715*((0)*cos(6.2831853*clamp((t - 16)/30,0,1)) + (cos(s))*sin(6.2831853*clamp((t - 16)/30,0,1))) + 0.91775*(sin(s))",
+     "z": "((cos(s))*cos(6.2831853*clamp((t - 16)/30,0,1)) - (0)*sin(6.2831853*clamp((t - 16)/30,0,1)))"
+    },
+    "range": {
+     "min": 0,
+     "max": 150
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "samples": 9000,
+    "width": 1.4,
+    "color": "#9a8cff",
+    "color2": "#9a8cff",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#07142b",
+   "gridColor": "#121626",
+   "axesColor": "#5a78b8",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "sphere",
+    "strength": 0.45,
+    "labels": false,
+    "size": 1
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "cosmos",
+   "backdropColor": "#4f7dff",
+   "backdropMotion": "drift",
+   "fx": {
+    "style": "comet",
+    "tail": 0.16,
+    "hold": 4,
+    "intensity": 0.8
+   }
+  },
+  "camera": {
+   "ending": "cinema",
+   "endingSecs": 4,
+   "autoRotate": true,
+   "rotateSpeed": 0.2,
+   "fov": 45
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 1.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 1.15,
+      "ease": "smooth"
+     },
+     {
+      "time": 14,
+      "value": 1.15,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 34,
+      "value": 1.3,
+      "ease": "smooth"
+     },
+     {
+      "time": 40,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.track": [
+     {
+      "time": 0,
+      "value": 0.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 34,
+      "value": 0.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 40,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "camera.rotateSpeed": [
+     {
+      "time": 0,
+      "value": 0.15,
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": 0.3,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0.9,
+      "ease": "smooth"
+     },
+     {
+      "time": 46,
+      "value": 0.3,
+      "ease": "smooth"
+     }
+    ],
+    "visual.fx.tail": [
+     {
+      "time": 0,
+      "value": 0.1,
+      "ease": "smooth"
+     },
+     {
+      "time": 16,
+      "value": 0.16,
+      "ease": "smooth"
+     },
+     {
+      "time": 30,
+      "value": 0.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 40,
+      "value": 0.8,
+      "ease": "smooth"
+     }
+    ],
+    "visual.fx.style": [
+     {
+      "time": 0,
+      "value": "comet",
+      "ease": "hold"
+     },
+     {
+      "time": 40,
+      "value": "tube",
+      "ease": "hold"
+     }
+    ],
+    "visual.fx.intensity": [
+     {
+      "time": 0,
+      "value": 0.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 39,
+      "value": 0.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 41,
+      "value": 0.4,
+      "ease": "smooth"
+     }
+    ],
+    "layer.0.width": [
+     {
+      "time": 0,
+      "value": 5,
+      "ease": "smooth"
+     },
+     {
+      "time": 38,
+      "value": 5,
+      "ease": "smooth"
+     },
+     {
+      "time": 41,
+      "value": 2,
+      "ease": "smooth"
+     }
+    ],
+    "layer.1.width": [
+     {
+      "time": 0,
+      "value": 1.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 1.6,
+      "ease": "smooth"
+     },
+     {
+      "time": 36,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 15.6,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 16.2,
+      "value": 1.5,
+      "ease": "out"
+     },
+     {
+      "time": 18,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "iwato",
+   "root": 9,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.05
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Two turning spheres make a planet walk backwards."
+  },
+  "youtube": {
+   "title": "A planet walks backwards, explained 2400 years ago",
+   "description": "Put a planet on a sphere that turns inside another sphere, at the same speed but the other way round, with the axes tilted.\n\nThe two turns do not cancel: the planet draws a figure eight. Let the sky carry that eight around and the planet stops, walks back and goes on, just like Mars does.\n\nFormula: x = sin α sin t, y = (cos α − 1) sin t cos t, z = cos² t + cos α sin² t (α = 50°)\nSeries: Daily new formulas\n\n#math #mathsounds #astronomy",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, hippopede, eudoxus, retrograde motion, spherical geometry"
+  },
+  "about": {
+   "title": "The Hippopede of Eudoxus",
+   "math": "One sphere turns, a second one inside it turns back equally fast about an axis tilted by α = 50°. A point on the inner equator then stays on a figure eight, the curve where the sphere meets a thin cylinder touching it from inside. From 16 s on, a third turn carries the eight once round the sky: where the eight runs backwards faster than it is carried, the planet reverses. Height is the pitch.",
+   "aha": "Hippopede means horse fetter: the shape of the rope tied round a horse's feet. Today we know the backward walk is the Earth overtaking the planet.",
+   "sources": [
+    {
+     "label": "Eudoxus of Cnidus, 4th century BC, as reconstructed by G. Schiaparelli, 1875",
+     "url": ""
+    }
+   ]
+  }
+ },
+ {
+  "name": "Fivefold Islands · 2027-01-01",
+  "mode": "2d",
+  "transport": {
+   "duration": 38,
+   "bpm": 84
+  },
+  "view": {
+   "xMin": -15,
+   "xMax": 15,
+   "yMin": -32.3,
+   "yMax": 21
+  },
+  "layers": [
+   {
+    "name": "The hopper",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": 6.680255,
+     "y0": -1.86335,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 96,
+    "style": "dots",
+    "width": 7,
+    "color": "#ffffff",
+    "color2": "#ffffff",
+    "wave": "vibraphone",
+    "volume": 0.8,
+    "harmony": "fifth",
+    "detune": 3,
+    "motion": {
+     "on": true,
+     "spark": "bell",
+     "bend": 0.1
+    },
+    "caption": "u ← (u + K sin v) cos 72° + v sin 72°\nv ← v cos 72° − (u + K sin v) sin 72°"
+   },
+   {
+    "name": "Start 1",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -0.376548,
+     "y0": 1.49873,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 0.0,
+    "color": "#47fafa",
+    "color2": "#47fafa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 2",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -2.219684,
+     "y0": -0.436448,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 0.9,
+    "color": "#47d3fa",
+    "color2": "#47d3fa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 3",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -2.312456,
+     "y0": -2.515871,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 1.8,
+    "color": "#47abfa",
+    "color2": "#47abfa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 4",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -2.855548,
+     "y0": 3.185418,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 2.7,
+    "color": "#4784fa",
+    "color2": "#4784fa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 5",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": 3.600388,
+     "y0": -3.29051,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 3.6,
+    "color": "#475dfa",
+    "color2": "#475dfa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 6",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -2.421929,
+     "y0": -5.322673,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 4.5,
+    "color": "#5747fa",
+    "color2": "#5747fa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 7",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -5.477097,
+     "y0": -1.976666,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 5.4,
+    "color": "#7f47fa",
+    "color2": "#7f47fa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 8",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -5.8584,
+     "y0": 3.613613,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 6.3,
+    "color": "#a647fa",
+    "color2": "#a647fa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 9",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -6.094497,
+     "y0": -5.245706,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 7.2,
+    "color": "#cd47fa",
+    "color2": "#cd47fa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 10",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": 4.956285,
+     "y0": 6.186781,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 8.1,
+    "color": "#f447fa",
+    "color2": "#f447fa",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 11",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": 9.145823,
+     "y0": -0.199502,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 9.0,
+    "color": "#fa47d8",
+    "color2": "#fa47d8",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 12",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -0.8763,
+     "y0": 10.93939,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 9.9,
+    "color": "#fa47b1",
+    "color2": "#fa47b1",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 13",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": 8.631441,
+     "y0": 9.841656,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 10.8,
+    "color": "#fa478a",
+    "color2": "#fa478a",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 14",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -11.155033,
+     "y0": -6.124975,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 11.7,
+    "color": "#fa4762",
+    "color2": "#fa4762",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 15",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -13.782714,
+     "y0": -11.142338,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 12.6,
+    "color": "#fa5247",
+    "color2": "#fa5247",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 16",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": 0.421244,
+     "y0": -15.720251,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 13.5,
+    "color": "#fa7947",
+    "color2": "#fa7947",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "Start 17",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": -18.095555,
+     "y0": -6.541166,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 9000,
+    "width": 3.4,
+    "start": 14.4,
+    "color": "#faa047",
+    "color2": "#faa047",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   },
+   {
+    "name": "The sea",
+    "type": "map",
+    "exprs": {
+     "x": "(x + 0.7*sin(y))*0.309016994 + y*0.951056516",
+     "y": "-(x + 0.7*sin(y))*0.951056516 + y*0.309016994",
+     "z": "0"
+    },
+    "range": {
+     "min": 0,
+     "max": 1
+    },
+    "zMap": "none",
+    "pan": 0,
+    "colorMode": "solid",
+    "sim": {
+     "x0": 9.445169,
+     "y0": 10.053937,
+     "z0": 0,
+     "dt": 0.01,
+     "skip": 0,
+     "scale": 1,
+     "cx": 0,
+     "cy": 0,
+     "cz": 0,
+     "up": "y",
+     "alpha": 0.9
+    },
+    "samples": 16000,
+    "width": 1.7,
+    "start": 20,
+    "color": "#b9c8e8",
+    "color2": "#b9c8e8",
+    "wave": "warm-pad",
+    "volume": 0.0001,
+    "caption": "-"
+   }
+  ],
+  "visual": {
+   "aspect": "9:16",
+   "background": "#0a1f24",
+   "gridColor": "#121626",
+   "axesColor": "#4f8f8a",
+   "showGrid": false,
+   "showAxes": false,
+   "showLabels": false,
+   "drawMode": "trace",
+   "bloom": {
+    "enabled": true,
+    "strength": 0.2,
+    "radius": 0.4,
+    "threshold": 0.22
+   },
+   "trail": {
+    "enabled": true,
+    "count": 120,
+    "size": 4
+   },
+   "marker": {
+    "shape": "circle",
+    "size": 22,
+    "smoothing": 0,
+    "cursorLine": false
+   },
+   "coords": {
+    "type": "polar",
+    "strength": 0.3,
+    "labels": false,
+    "step": 5
+   },
+   "tone": "soft",
+   "loop": "off",
+   "backdrop": "topo",
+   "backdropColor": "#2fb7a3",
+   "backdropMotion": "drift",
+   "fx": {
+    "style": "beads",
+    "tail": 1,
+    "hold": 2,
+    "intensity": 0.8,
+    "offset": 2
+   }
+  },
+  "camera": {
+   "ending": "zoomout",
+   "endingSecs": 3
+  },
+  "keyframes": {
+   "tracks": {
+    "camera.zoom": [
+     {
+      "time": 0,
+      "value": 2.3,
+      "ease": "smooth"
+     },
+     {
+      "time": 5,
+      "value": 2,
+      "ease": "smooth"
+     },
+     {
+      "time": 12,
+      "value": 1.5,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 28.5,
+      "value": 1.8,
+      "ease": "smooth"
+     },
+     {
+      "time": 33,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "camera.roll": [
+     {
+      "time": 0,
+      "value": -24,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 25,
+      "value": 0,
+      "ease": "smooth"
+     },
+     {
+      "time": 28.5,
+      "value": 10,
+      "ease": "smooth"
+     },
+     {
+      "time": 33,
+      "value": 0,
+      "ease": "smooth"
+     }
+    ],
+    "visual.exposure": [
+     {
+      "time": 0,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 19.8,
+      "value": 1,
+      "ease": "smooth"
+     },
+     {
+      "time": 20.3,
+      "value": 1.5,
+      "ease": "out"
+     },
+     {
+      "time": 22.5,
+      "value": 1,
+      "ease": "smooth"
+     }
+    ],
+    "audio.filter.cutoff": [
+     {
+      "time": 0,
+      "value": 3000,
+      "ease": "smooth"
+     },
+     {
+      "time": 20,
+      "value": 6500,
+      "ease": "smooth"
+     },
+     {
+      "time": 38,
+      "value": 4500,
+      "ease": "smooth"
+     }
+    ]
+   }
+  },
+  "audio": {
+   "master": 0.9,
+   "scale": "kumoi",
+   "root": 2,
+   "noteLow": 36,
+   "noteHigh": 60,
+   "glide": 90,
+   "articulation": "legato",
+   "eq": {
+    "low": 1,
+    "mid": 0,
+    "high": -1
+   },
+   "trip": {
+    "amount": 0.4,
+    "rate": 0.07
+   },
+   "drone": {
+    "volume": 0.25,
+    "octave": 2,
+    "fifth": true,
+    "bright": 0.25
+   },
+   "delay": {
+    "time": 0.536,
+    "feedback": 0.42,
+    "mix": 0.28,
+    "pingpong": true
+   },
+   "mod": {
+    "type": "chorus",
+    "rate": 0.45,
+    "depth": 0.5,
+    "mix": 0.3
+   },
+   "reverb": {
+    "decay": 5,
+    "mix": 0.36,
+    "tone": 0.55,
+    "preDelay": 0.03
+   },
+   "filter": {
+    "type": "lowpass",
+    "cutoff": 7000,
+    "q": 0.7,
+    "lfo": 0,
+    "lfoRate": 0.5
+   }
+  },
+  "overlay": {
+   "layout": 4,
+   "name": {
+    "enabled": false
+   },
+   "formulas": {
+    "enabled": true,
+    "x": 0.5,
+    "y": 0.1,
+    "size": 1.0,
+    "fit": true
+   },
+   "texts": []
+  },
+  "hook": {
+   "text": "Turn. Kick. Repeat. No one drew these islands."
+  },
+  "youtube": {
+   "title": "One kick, one turn, and a fivefold pattern appears",
+   "description": "Take a point. Kick it sideways a little, turn the plane by 72 degrees, and repeat thousands of times.\n\nEach start point stays on its own ring of islands, and together they build a picture with the fivefold order of a quasicrystal, which no wallpaper pattern can have.\n\nFormula: u ← (u + K sin v) cos 72° + v sin 72°, v ← v cos 72° − (u + K sin v) sin 72°, K = 0.7\nSeries: Daily new formulas\n\n#math #mathsounds #chaos",
+   "tags": "math sounds, sound of math, math music, sonification, math visualization, math art, zaslavsky map, stochastic web, quasicrystal, fivefold symmetry"
+  },
+  "about": {
+   "title": "Zaslavsky's Web Map",
+   "math": "The rule models a charged particle circling in a magnetic field that gets a kick five times per turn. Each colour is one starting point, followed for thousands of steps: calm points hop from island to island in turn, and the grey one wanders in the chaotic sea between them. The white hopper takes about two and a half steps a second, and the height of each landing is the note.",
+   "aha": "With 90° or 60° turns the same rule makes an ordinary repeating pattern; 72° cannot repeat, because no lattice has fivefold symmetry.",
+   "sources": [
+    {
+     "label": "G. M. Zaslavsky, R. Z. Sagdeev and others, Weak Chaos and Quasi-Regular Patterns, 1991",
+     "url": ""
+    }
+   ]
+  }
+ }
+]
